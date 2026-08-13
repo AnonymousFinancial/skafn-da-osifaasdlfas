@@ -1,0 +1,223 @@
+{
+  "id": "building-construction-chapter-14",
+  "title": "Chapter 14",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 14 – Non-Fire Building Collapse",
+  "cards": [
+    {
+      "id": "building-construction-chapter-14-card-1",
+      "front": "Why are poured-in-place concrete structures especially vulnerable to temporary building-frame weakness during construction?",
+      "back": "Because concrete requires time to cure and develop its ultimate design strength."
+    },
+    {
+      "id": "building-construction-chapter-14-card-2",
+      "front": "What can happen if construction progresses too quickly in a poured-in-place concrete structure?",
+      "back": "The supporting elements may not have sufficient strength to support the new load."
+    },
+    {
+      "id": "building-construction-chapter-14-card-3",
+      "front": "What is a landslide?",
+      "back": "The movement of rock, earth, or debris down a slope."
+    },
+    {
+      "id": "building-construction-chapter-14-card-5",
+      "front": "What safeguards are required to ensure a building has adequate structural durability?",
+      "back": "Adequate structural design, quality construction, code compliance, inspection, and proper maintenance."
+    },
+    {
+      "id": "building-construction-chapter-14-card-6",
+      "front": "How can a change in building use result in collapse?",
+      "back": "A new occupancy may impose higher live and dead loads than the structure can accommodate, which can eventually lead to structural failure; these changes often occur without the knowledge of the building staff or the fire department."
+    },
+    {
+      "id": "building-construction-chapter-14-card-7",
+      "front": "What are the ways that collapse can occur due to construction defects?",
+      "back": "Poor design, substandard materials, improper construction techniques, inadequate inspections, or failure to follow plans and specifications."
+    },
+    {
+      "id": "building-construction-chapter-14-card-8",
+      "front": "What is the difference between piecemeal demolition and controlled-collapse demolition?",
+      "back": "Piecemeal demolition uses hand tools and machines to gradually decrease the height of the structure; controlled-collapse demolition uses large machinery and equipment to reduce an entire structure to ground level."
+    },
+    {
+      "id": "building-construction-chapter-14-card-9",
+      "front": "List four common sources of explosions in buildings.",
+      "back": "Boiler furnaces, flammable gas leaks, gasoline vapors, and finely powdered dust. (The book also lists fireworks/blasting agents, industrial processes, terrorist/crime-related activity, illicit laboratories, and oil extraction using flammable liquids and gases.)"
+    },
+    {
+      "id": "building-construction-chapter-14-card-10",
+      "front": "What is the difference between vacant and abandoned buildings?",
+      "back": "Vacant buildings are unoccupied structures not currently a residence or place of business; the owner can be contacted and is responsible for upkeep and paying taxes, though the property may be neglected. Abandoned buildings have no confirmed occupants and unpaid taxes, and are more likely to deteriorate and be prone to collapse."
+    },
+    {
+      "id": "building-construction-chapter-14-card-11",
+      "front": "What should be done to vacant and abandoned buildings to prevent unauthorized access?",
+      "back": "They should be secured to prevent unauthorized access (e.g., locking, boarding, or fencing that restricts entry)."
+    },
+    {
+      "id": "building-construction-chapter-14-card-12",
+      "front": "Why are neglected buildings prone to collapse and/or unsafe to enter?",
+      "back": "Building neglect can lead to deterioration or building instability, which potentially results in structures that are prone to collapse or unsafe."
+    },
+    {
+      "id": "building-construction-chapter-14-card-13",
+      "front": "What should be included in a fire department's emergency response plan for seismic events?",
+      "back": "Procedures for search and rescue, utility control, damage assessment, communication, resource management, and mutual aid."
+    },
+    {
+      "id": "building-construction-chapter-14-card-14",
+      "front": "What is the difference between landslides and land subsidence?",
+      "back": "A landslide is the movement of rock, earth, or debris down a slope; land subsidence is a condition in which the ground gives way, usually in the form of gradual sinking."
+    },
+    {
+      "id": "building-construction-chapter-14-card-15",
+      "front": "What are sinkholes?",
+      "back": "An extreme form of subsidence that usually develops quickly. The primary cause is collapse of the ground surface into an underground cavity created when groundwater dissolves water-soluble rock formations like limestone; they can also result from underground mining or, in urban areas, water-main breaks."
+    },
+    {
+      "id": "building-construction-chapter-14-card-16",
+      "front": "How do current model codes address wind-related hazards?",
+      "back": "Current model building codes include wind loads in their structural design requirements; the codes specify minimum wind speeds to be included in the design analysis."
+    },
+    {
+      "id": "building-construction-chapter-14-card-17",
+      "front": "How do current model codes address snow and water loads?",
+      "back": "Model building codes require that snow and rain loads be incorporated into the building's structural design; roof drains are required to aid the drainage of water from flat roofs."
+    },
+    {
+      "id": "building-construction-chapter-14-card-18",
+      "front": "What are ways that floods damage buildings?",
+      "back": "Floods can undermine foundations, causing partial or total collapse; in coastal storm surges, a structure can be swept off its foundation and moved substantial distances from its original location."
+    },
+    {
+      "id": "building-construction-chapter-14-card-19",
+      "front": "What energy and communication utilities may be affected by a wide area incident?",
+      "back": "Clean water availability and distribution, natural gas distribution, electrical energy distribution, public communication services (landline, public radio, cellular), emergency services communications, and voice and data transmission services including Voice over Internet Protocol (VoIP)."
+    },
+    {
+      "id": "building-construction-chapter-14-card-20",
+      "front": "What precautions should be taken when responding to a wide area incident?",
+      "back": "Consider the effects of structural collapse, ground instability, and potential flooding on apparatus placement; stage equipment in a safe place to evaluate resources; conduct in-person surveys of infrastructure to determine availability of roads and bridges; conduct postincident surveys; and prepare for pre-evacuation of civilians from the danger area."
+    },
+    {
+      "id": "building-construction-chapter-14-card-21",
+      "front": "What is an aftershock?",
+      "back": "A smaller seismic event that occurs in the same area and similar time frame as a larger seismic event."
+    },
+    {
+      "id": "building-construction-chapter-14-card-22",
+      "front": "What is Voice over Internet Protocol (VoIP)?",
+      "back": "Communication services that utilize an Internet connection to transmit telephone signals."
+    },
+    {
+      "id": "building-construction-chapter-14-card-23",
+      "front": "What are the human-related causes of building collapse?",
+      "back": "Inadequate structural designs, change in building use, substandard construction management and techniques, unsafe demolition methods, explosions, vacant and abandoned buildings, neglected buildings, and other human causes."
+    },
+    {
+      "id": "building-construction-chapter-14-card-24",
+      "front": "What considerations do architects and engineers weigh during the design phase to ensure structural durability?",
+      "back": "Building code requirements; engineering standards and practices; local weather, seismic activity, and flood data; and relevant redundancies and safeguards."
+    },
+    {
+      "id": "building-construction-chapter-14-card-25",
+      "front": "What is a breakaway (shear) bolt and what does it do?",
+      "back": "A safeguard designed to shear under excess force, such as high winds, which reduces the severity of the forces' impact on the structure."
+    },
+    {
+      "id": "building-construction-chapter-14-card-26",
+      "front": "What three types of defects fall under substandard construction management and techniques?",
+      "back": "Temporary loads, building frame weakness, and building frame instability."
+    },
+    {
+      "id": "building-construction-chapter-14-card-27",
+      "front": "How can temporary loads cause collapse during or following construction?",
+      "back": "Collapse can result when loads on the structural members exceed the load the building is designed to support, such as from mismanagement like stockpiling roof decking before structural framing is complete."
+    },
+    {
+      "id": "building-construction-chapter-14-card-28",
+      "front": "Who is responsible for identifying and providing temporary bracing during construction?",
+      "back": "The structural engineer or contractor; temporary bracing is common in all building construction types to prevent building element instability."
+    },
+    {
+      "id": "building-construction-chapter-14-card-29",
+      "front": "How does the required rescue response differ between piecemeal and controlled collapse demolition?",
+      "back": "During piecemeal demolition, an unexpected collapse likely requires a rescue response because workers are on and/or inside the structure. During controlled collapse demolition, workers should only be in spaces approved in the safety plan."
+    },
+    {
+      "id": "building-construction-chapter-14-card-30",
+      "front": "What factors contribute to the extent of structural damage and collapse caused by a seismic event?",
+      "back": "A structure's proximity to fault lines, its proximity to the epicenter, the use of lightweight materials in the structure, and ground conditions such as the potential for liquefaction in loose, sandy soil."
+    },
+    {
+      "id": "building-construction-chapter-14-card-31",
+      "front": "Why do aftershocks threaten firefighting operations after an earthquake?",
+      "back": "Buildings damaged by the initial seismic event may not be repaired before the next aftershock; even a building that has not collapsed may shift further during aftershocks, threatening search and rescue operations."
+    },
+    {
+      "id": "building-construction-chapter-14-card-32",
+      "front": "What are predictable causes of landslides?",
+      "back": "Urban expansion that undermines hillsides or develops areas with less stable soil, substantial sudden weather changes between wet and dry extremes, and seismic events."
+    },
+    {
+      "id": "building-construction-chapter-14-card-33",
+      "front": "What are indicators of potential landslides?",
+      "back": "Damage to underground utilities, roadway cracks, minor slides, heavy rainfall following wildfires in the burn scar area, and addition of groundwater through landscape watering or a broken water main."
+    },
+    {
+      "id": "building-construction-chapter-14-card-34",
+      "front": "What is the primary cause of land subsidence?",
+      "back": "The removal of large amounts of underground water or oil over many years beneath built-up areas; subsidence is usually gradual and fairly uniform when the cause is removal of an underground liquid."
+    },
+    {
+      "id": "building-construction-chapter-14-card-35",
+      "front": "What event prompted southern Florida to adopt more stringent construction requirements, and when?",
+      "back": "Hurricane Andrew in 1992; significant structural damage over a large area can be expected from major windstorms, tornadoes, and hurricanes."
+    },
+    {
+      "id": "building-construction-chapter-14-card-36",
+      "front": "What is the primary cause of wide area incidents, and how long can service disruptions persist?",
+      "back": "Natural forces are the primary cause of wide area incidents; service disruptions may persist for days or weeks."
+    },
+    {
+      "id": "building-construction-chapter-14-card-37",
+      "front": "What utility hazards must the fire department account for when utilities are lost or damaged in a wide area incident?",
+      "back": "Damaged electric power systems may ignite combustible materials or energize conductive materials; ruptured natural gas systems may leak into an enclosed area and create an ignition hazard; ruptured water systems may flood low-grade spaces and/or deplete water supplies."
+    },
+    {
+      "id": "building-construction-chapter-14-card-38",
+      "front": "What key infrastructure elements do fire departments often receive calls about during wide area incidents?",
+      "back": "Destruction or disruption of multiple buildings and roads, trapped occupants requiring rescue, impairment of building life-safety systems, fires from accumulation/ignition of vapors from ruptured natural gas systems, fires when utilities are restored (especially electrical), insurance not covering property damage from arson fires, and hazardous material or debris removal."
+    },
+    {
+      "id": "building-construction-chapter-14-card-39",
+      "front": "What happened in the Hard Rock Hotel collapse, and what caused it?",
+      "back": "On October 12, 2019, the Hard Rock Hotel in New Orleans collapsed during construction due to building frame weakness when structural steel connections did not support the structure. Three workers were killed and 18 workers were injured."
+    },
+    {
+      "id": "building-construction-chapter-14-card-40",
+      "front": "What happened in the Dollar General truss collapse in Orange City, Florida?",
+      "back": "Roof trusses partially collapsed at a Dollar General under construction. Two employees fell approximately 12 feet onto a concrete floor and were injured; one employee on the ground was struck by falling trusses and died instantly. OSHA determined the trusses failed due to inadequate bracing."
+    },
+    {
+      "id": "building-construction-chapter-14-card-41",
+      "front": "What were the effects of Tropical Storm Alex in June 2022?",
+      "back": "Tropical Storm Alex hit western Cuba and caused flooding that resulted in 148 landslides; 750 homes were damaged and 3 people were killed. Approximately 40% of homes were in poor or fair condition, and much of the damage occurred in Havana."
+    },
+    {
+      "id": "building-construction-chapter-14-card-42",
+      "front": "What is controlled collapse demolition (Key Term)?",
+      "back": "Deliberate demolition that uses large machinery and equipment to reduce an entire structure to ground level."
+    },
+    {
+      "id": "building-construction-chapter-14-card-43",
+      "front": "What is piecemeal demolition (Key Term)?",
+      "back": "A demolition process that uses hand tools and machines to gradually decrease the height of the structure."
+    },
+    {
+      "id": "building-construction-chapter-14-card-44",
+      "front": "What is a seismic event (Key Term)?",
+      "back": "A sudden release of energy in the Earth's crust that creates seismic forces that shake and sometimes disrupt the ground. Seismic events are associated with volcanic activity, landslides, and tsunamis."
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "id": "building-construction-chapter-11",
+  "title": "Chapter 11",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 11 – Roofs",
+  "cards": [
+    {
+      "id": "building-construction-chapter-11-card-1",
+      "front": "Why are roofs generally not as strong as floors?",
+      "back": "Because they are typically designed to support lighter loads."
+    },
+    {
+      "id": "building-construction-chapter-11-card-2",
+      "front": "Why can it be difficult to determine how far a fire has spread in some roof systems?",
+      "back": "Many types of roof construction contain concealed spaces between the ceiling and roof deck, such as attic spaces and knee walls."
+    },
+    {
+      "id": "building-construction-chapter-11-card-3",
+      "front": "How can rooftop additions affect structural safety?",
+      "back": "Loads such as HVAC equipment and solar panels may be added to roofs that were not originally designed to support them."
+    },
+    {
+      "id": "building-construction-chapter-11-card-4",
+      "front": "Why should roofs be treated cautiously during firefighting operations?",
+      "back": "Roofs create a fall hazard during firefighting operations, especially during inclement weather."
+    },
+    {
+      "id": "building-construction-chapter-11-card-5",
+      "front": "Why is roof maintenance important to firefighter safety?",
+      "back": "Poorly maintained roofs or supporting structures may not support operations."
+    },
+    {
+      "id": "building-construction-chapter-11-card-6",
+      "front": "What is a common drainage problem associated with flat roofs?",
+      "back": "Pools of water can form if the roof is not constructed to drain properly."
+    },
+    {
+      "id": "building-construction-chapter-11-card-7",
+      "front": "Why are large flat roofs especially vulnerable to water accumulation?",
+      "back": "Flat roofs may handle heavy rainfall but not the cumulative water from a major storm."
+    },
+    {
+      "id": "building-construction-chapter-11-card-8",
+      "front": "Why should firefighters be concerned about water accumulation on flat roofs?",
+      "back": "The added weight of accumulated water can overload the roof structure and cause collapse."
+    },
+    {
+      "id": "building-construction-chapter-11-card-9",
+      "front": "Why can flat roofs create a false sense of security for firefighters?",
+      "back": "They are often the easiest roofs to work on despite having significant collapse hazards."
+    },
+    {
+      "id": "building-construction-chapter-11-card-10",
+      "front": "What is the primary purpose of a pitched roof?",
+      "back": "To shed water and snow."
+    },
+    {
+      "id": "building-construction-chapter-11-card-11",
+      "front": "Why does a pitched roof present a major fall hazard to firefighters?",
+      "back": "The slope can cause firefighters to lose footing and fall from the roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-12",
+      "front": "Why can roof coverings increase the fall hazard on pitched roofs?",
+      "back": "Loose or granular roof coverings and broken roof tiles can be slippery and may slide off the roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-13",
+      "front": "What is considered a low-pitched roof?",
+      "back": "A roof with a slope of up to 3/12."
+    },
+    {
+      "id": "building-construction-chapter-11-card-14",
+      "front": "What is considered a medium- to high-pitched roof?",
+      "back": "A roof with a slope between 4/12 and 12/12."
+    },
+    {
+      "id": "building-construction-chapter-11-card-15",
+      "front": "What roof slope is generally considered too steep to work from a roof ladder?",
+      "back": "18/12 or greater."
+    },
+    {
+      "id": "building-construction-chapter-11-card-16",
+      "front": "What is often a safer alternative for operating on extremely steep roofs?",
+      "back": "An aerial apparatus or ground ladder."
+    },
+    {
+      "id": "building-construction-chapter-11-card-17",
+      "front": "What is a butterfly roof?",
+      "back": "A roof style that slopes in two directions, with two shed roofs meeting at their lower eaves to form a valley."
+    },
+    {
+      "id": "building-construction-chapter-11-card-18",
+      "front": "What is a gable roof?",
+      "back": "A roof style consisting of two inclined surfaces that meet at their high side to form a ridge."
+    },
+    {
+      "id": "building-construction-chapter-11-card-19",
+      "front": "What is a gambrel roof?",
+      "back": "A roof that slopes in two directions and has a break in the slope on each side."
+    },
+    {
+      "id": "building-construction-chapter-11-card-20",
+      "front": "What advantage does a gambrel roof provide?",
+      "back": "The space beneath it can be used as an attic or living area."
+    },
+    {
+      "id": "building-construction-chapter-11-card-21",
+      "front": "What is a hip roof?",
+      "back": "A roof style that slopes in four directions and has a degree of slope similar to a gable roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-22",
+      "front": "What is a mansard roof?",
+      "back": "A roof style that has a break in the slope on all four sides."
+    },
+    {
+      "id": "building-construction-chapter-11-card-23",
+      "front": "What is a monitor roof?",
+      "back": "A roof style designed to provide light and ventilation, featuring a raised central section above the surrounding roof surface."
+    },
+    {
+      "id": "building-construction-chapter-11-card-25",
+      "front": "What is a common firefighting concern with monitor roofs?",
+      "back": "The raised section and associated void spaces can conceal fire spread."
+    },
+    {
+      "id": "building-construction-chapter-11-card-26",
+      "front": "What is a sawtooth roof?",
+      "back": "A roof style with a series of parallel ridges used on industrial buildings for light and ventilation."
+    },
+    {
+      "id": "building-construction-chapter-11-card-27",
+      "front": "Why are the glass sections of a sawtooth roof oriented toward the north?",
+      "back": "Because northern light is more constant throughout the day and reduces sun glare."
+    },
+    {
+      "id": "building-construction-chapter-11-card-28",
+      "front": "What is a shed roof?",
+      "back": "A roof style that slopes in only one direction."
+    },
+    {
+      "id": "building-construction-chapter-11-card-29",
+      "front": "Why are mansard fronts considered a fire hazard?",
+      "back": "They contain concealed spaces without fire stops that can allow fire to spread horizontally and vertically."
+    },
+    {
+      "id": "building-construction-chapter-11-card-30",
+      "front": "Why do false mansard fronts increase the risk of building collapse?",
+      "back": "They add decorative load to the front of a building and are often anchored to the wall."
+    },
+    {
+      "id": "building-construction-chapter-11-card-31",
+      "front": "What additional collapse hazards are associated with false mansard fronts?",
+      "back": "Fastener failure and the false mansard pulling down parapet walls."
+    },
+    {
+      "id": "building-construction-chapter-11-card-32",
+      "front": "Why are dormers commonly added to pitched-roof buildings?",
+      "back": "To increase available natural light, ventilation, and living space in an attic."
+    },
+    {
+      "id": "building-construction-chapter-11-card-33",
+      "front": "Why can false dormers create problems for firefighters?",
+      "back": "They create a false impression of increased living space and may mislead firefighters into thinking interior spaces are finished and occupied, challenging ventilation and search/rescue decisions."
+    },
+    {
+      "id": "building-construction-chapter-11-card-35",
+      "front": "What structural systems commonly support flat roofs?",
+      "back": "Open web joists and steel beams."
+    },
+    {
+      "id": "building-construction-chapter-11-card-36",
+      "front": "What is the simplest flat-roof support system?",
+      "back": "Ordinary wood joists supported at either end by load-bearing walls."
+    },
+    {
+      "id": "building-construction-chapter-11-card-37",
+      "front": "What structural members may be used to support roof joists in larger flat-roof systems?",
+      "back": "Solid or laminated beams, walls, and columns."
+    },
+    {
+      "id": "building-construction-chapter-11-card-38",
+      "front": "Why are I-joists vulnerable to failure during a fire?",
+      "back": "The thin web portion of plywood I-joists can fail early in a fire."
+    },
+    {
+      "id": "building-construction-chapter-11-card-39",
+      "front": "Why are lightweight open web trusses susceptible to fire damage?",
+      "back": "Their relatively slender components can fail early when exposed to fire."
+    },
+    {
+      "id": "building-construction-chapter-11-card-40",
+      "front": "Why do open web truss joists allow rapid fire spread?",
+      "back": "Their open design allows fire to spread freely through the interconnected truss members."
+    },
+    {
+      "id": "building-construction-chapter-11-card-41",
+      "front": "How should lightweight open web truss joists be expected to perform in a fire?",
+      "back": "They should be expected to fail quickly, depending on the fuel load within the occupancy."
+    },
+    {
+      "id": "building-construction-chapter-11-card-42",
+      "front": "What are the primary components of conventional roof framing?",
+      "back": "Rafters, collar ties, ridge boards, ceiling joists, and rafter ties."
+    },
+    {
+      "id": "building-construction-chapter-11-card-43",
+      "front": "What are rafters?",
+      "back": "Sloped structural members that support the roof covering and transfer roof loads to supporting walls."
+    },
+    {
+      "id": "building-construction-chapter-11-card-44",
+      "front": "What is the purpose of a collar tie?",
+      "back": "To help resist separation of opposing rafters and provide stability to the roof structure."
+    },
+    {
+      "id": "building-construction-chapter-11-card-45",
+      "front": "What is a ridge board?",
+      "back": "A board located at the peak of a roof that provides a connection point for opposing rafters."
+    },
+    {
+      "id": "building-construction-chapter-11-card-46",
+      "front": "What is the purpose of a rafter tie?",
+      "back": "To resist the outward thrust of rafters and help keep exterior walls from spreading."
+    },
+    {
+      "id": "building-construction-chapter-11-card-47",
+      "front": "What roof styles are most commonly constructed with conventional framing?",
+      "back": "Shed, hip, mansard, gable, and gambrel roofs."
+    },
+    {
+      "id": "building-construction-chapter-11-card-48",
+      "front": "Why are parapet walls on bowstring truss buildings a concern for firefighters?",
+      "back": "Parapet walls can conceal the presence of bowstring trusses, giving the building the appearance of a flat roof despite a different roof structure behind the wall."
+    },
+    {
+      "id": "building-construction-chapter-11-card-49",
+      "front": "Why is preincident planning especially important for buildings with parapet walls?",
+      "back": "Because parapet walls may hide bowstring trusses and make roof construction difficult to identify."
+    },
+    {
+      "id": "building-construction-chapter-11-card-51",
+      "front": "What structural system is commonly used for the roof in a multistory building with a flat roof?",
+      "back": "The same structural system used for the floors."
+    },
+    {
+      "id": "building-construction-chapter-11-card-52",
+      "front": "What type of roof system is usually found in a building with wood-joisted floors?",
+      "back": "A wood-joisted roof system."
+    },
+    {
+      "id": "building-construction-chapter-11-card-53",
+      "front": "What type of roof system is usually found in a steel-framed building?",
+      "back": "A steel roof system."
+    },
+    {
+      "id": "building-construction-chapter-11-card-54",
+      "front": "What is the primary purpose of a roofing membrane?",
+      "back": "To provide a waterproof barrier that keeps rain and snow from entering a building."
+    },
+    {
+      "id": "building-construction-chapter-11-card-55",
+      "front": "What are the three general categories of membrane roof coverings?",
+      "back": "Built-up membranes, single-ply membranes, and fluid-applied membranes."
+    },
+    {
+      "id": "building-construction-chapter-11-card-56",
+      "front": "What is a built-up membrane roof?",
+      "back": "A roof system made of several overlapping layers of roofing felt saturated with tar or asphalt and bonded together."
+    },
+    {
+      "id": "building-construction-chapter-11-card-57",
+      "front": "How does the number of felt layers affect a built-up roof?",
+      "back": "More layers generally make the roof more durable."
+    },
+    {
+      "id": "building-construction-chapter-11-card-58",
+      "front": "What is a single-ply membrane roof?",
+      "back": "A roof system consisting of a single waterproof membrane laid in sheets over the roof deck."
+    },
+    {
+      "id": "building-construction-chapter-11-card-59",
+      "front": "What is the typical thickness range of single-ply roofing membranes?",
+      "back": "Approximately 0.03 to 0.10 inches (0.75 to 2.5 mm)."
+    },
+    {
+      "id": "building-construction-chapter-11-card-60",
+      "front": "What is the most common material used in single-ply roofing membranes?",
+      "back": "EPDM (ethylene propylene diene monomer) synthetic rubber."
+    },
+    {
+      "id": "building-construction-chapter-11-card-61",
+      "front": "Why can single-ply membranes contribute to rapid roof fire spread?",
+      "back": "Fire can spread underneath the membrane, causing the roof covering to adhere to the roof and allowing burning material to drop through openings."
+    },
+    {
+      "id": "building-construction-chapter-11-card-62",
+      "front": "When are fluid-applied membranes most useful?",
+      "back": "On buildings with curved roof surfaces that are difficult to cover with other materials."
+    },
+    {
+      "id": "building-construction-chapter-11-card-63",
+      "front": "How are fluid-applied membranes installed?",
+      "back": "As a liquid coating that is allowed to cure."
+    },
+    {
+      "id": "building-construction-chapter-11-card-64",
+      "front": "What is the purpose of a drainage layer in a roof system?",
+      "back": "To allow rainwater to move freely to roof drains."
+    },
+    {
+      "id": "building-construction-chapter-11-card-65",
+      "front": "What is a wear course?",
+      "back": "The top protective layer of a roof covering that protects the waterproofing materials beneath it."
+    },
+    {
+      "id": "building-construction-chapter-11-card-66",
+      "front": "Why are built-up roofs with gravel wear courses common?",
+      "back": "Gravel protects the wear course from mechanical abrasion and helps reduce fire spread from adjacent buildings."
+    },
+    {
+      "id": "building-construction-chapter-11-card-67",
+      "front": "Why may roofs used for pedestrian traffic have increased wear-course thickness?",
+      "back": "To provide additional protection against wear and damage."
+    },
+    {
+      "id": "building-construction-chapter-11-card-68",
+      "front": "Why are asphalt shingles manufactured with a granule surface?",
+      "back": "To reduce the risk of ignition and allow their use under building code provisions."
+    },
+    {
+      "id": "building-construction-chapter-11-card-69",
+      "front": "Why can clay, slate, and concrete tile roofs create hazards for firefighters operating on them?",
+      "back": "Tiles can become loose and fall from the roof, creating hazards below."
+    },
+    {
+      "id": "building-construction-chapter-11-card-70",
+      "front": "What surface hazard do tile roofs present to firefighters?",
+      "back": "The roof surface can become slippery, increasing the risk of falls."
+    },
+    {
+      "id": "building-construction-chapter-11-card-71",
+      "front": "Why do broken roof tiles present a hazard to firefighters?",
+      "back": "Thin pieces of tile can be brittle and have sharp edges."
+    },
+    {
+      "id": "building-construction-chapter-11-card-72",
+      "front": "What are the characteristics of clay roof tiles?",
+      "back": "They are dense, hard, non-absorbent, and durable."
+    },
+    {
+      "id": "building-construction-chapter-11-card-73",
+      "front": "What are curved clay roof tiles commonly called?",
+      "back": "Mission tiles."
+    },
+    {
+      "id": "building-construction-chapter-11-card-74",
+      "front": "What is the expected service life of a slate roof?",
+      "back": "Approximately 150 years."
+    },
+    {
+      "id": "building-construction-chapter-11-card-75",
+      "front": "Why may additional framing be required when a normal roof is covered with slate?",
+      "back": "Because slate is a heavy roofing material that adds significant weight to the roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-76",
+      "front": "What is a major advantage of concrete roof tiles?",
+      "back": "They generally have a longer service life than wood tiles or wood shakes."
+    },
+    {
+      "id": "building-construction-chapter-11-card-77",
+      "front": "Why is roofing felt placed between metal roofing and wood decking?",
+      "back": "Because it acts as an insulating layer and protects the wood deck from the heat of external exposing fires."
+    },
+    {
+      "id": "building-construction-chapter-11-card-78",
+      "front": "Why can rain roofs make ventilation operations more difficult?",
+      "back": "The presence of two separate roofs can impede rapid and effective ventilation."
+    },
+    {
+      "id": "building-construction-chapter-11-card-79",
+      "front": "Why can fires in the void space of a rain roof be difficult to manage?",
+      "back": "Combustion in the void space may be difficult to detect, access, and extinguish."
+    },
+    {
+      "id": "building-construction-chapter-11-card-80",
+      "front": "What entrapment hazard can occur with rain roofs?",
+      "back": "Small spaces between the two roofs can create an entrapment hazard for firefighters."
+    },
+    {
+      "id": "building-construction-chapter-11-card-81",
+      "front": "Why must firefighters use caution when operating on a rain roof?",
+      "back": "The rain roof may not be structurally sound enough to support the weight of firefighting operations."
+    },
+    {
+      "id": "building-construction-chapter-11-card-83",
+      "front": "What are cool roofs?",
+      "back": "Reflective roofing systems designed to reduce heat absorption and improve energy efficiency."
+    },
+    {
+      "id": "building-construction-chapter-11-card-84",
+      "front": "Why can green-design roofs create structural concerns?",
+      "back": "The added vegetation and soil increase the weight of the roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-85",
+      "front": "How can added roof loads affect a building during a fire?",
+      "back": "The increased load can accelerate structural failure, especially if the roof is combustible."
+    },
+    {
+      "id": "building-construction-chapter-11-card-86",
+      "front": "How can green-design roof systems affect firefighting operations?",
+      "back": "They can interfere with ventilation practices and indicators of fire location and spread."
+    },
+    {
+      "id": "building-construction-chapter-11-card-87",
+      "front": "What additional dead load can a green roof add to a roof system?",
+      "back": "Approximately 20 to 150 pounds per square foot (110 to 830 kg/m²), depending on the depth of the growing medium."
+    },
+    {
+      "id": "building-construction-chapter-11-card-88",
+      "front": "What are the hazards presented by translucent corrugated roof panels?",
+      "back": "They may appear capable of supporting weight but are often fragile and can fail under firefighters, creating a fall hazard."
+    },
+    {
+      "id": "building-construction-chapter-11-card-89",
+      "front": "What is clean energy?",
+      "back": "Energy sources that meet current needs without compromising future resources; also known as sustainable energy."
+    },
+    {
+      "id": "building-construction-chapter-11-card-90",
+      "front": "What is a collar tie?",
+      "back": "A horizontal roof framing member in the top third of the framing system that braces the roof framing against uplift forces. (Note: the chapter body also describes collar ties as resisting separation of opposing rafters.)"
+    },
+    {
+      "id": "building-construction-chapter-11-card-91",
+      "front": "What are common trusses?",
+      "back": "Trusses arranged with all of the chords and diagonal members in the same plane; also known as a monoplanar truss."
+    },
+    {
+      "id": "building-construction-chapter-11-card-92",
+      "front": "What is nailability?",
+      "back": "The property of a material that allows it to accept a fastener such as a nail."
+    },
+    {
+      "id": "building-construction-chapter-11-card-93",
+      "front": "Key Term: What is a photovoltaic (PV) system?",
+      "back": "An arrangement of components that convey electrical power to an energy system by converting solar energy into direct current (DC) electricity."
+    },
+    {
+      "id": "building-construction-chapter-11-card-94",
+      "front": "Why are photovoltaic (PV) roofs a hazard to firefighters?",
+      "back": "The energy from PV cells cannot be readily isolated or shut off — even with building power cut, the cells continue to generate power and must be assumed live; panels may not be identifiable on flat roofs; they impede roof access, travel, and ventilation; and raised panels create traction, tripping, and fall hazards and can conceal void spaces."
+    },
+    {
+      "id": "building-construction-chapter-11-card-95",
+      "front": "Why are solar shingles especially hazardous to firefighters?",
+      "back": "They look like standard shingles and may not be recognized as photovoltaic; they remain energized in place of ordinary roof covering. Risks include electric shock, slippery surfaces, and difficult vertical ventilation."
+    },
+    {
+      "id": "building-construction-chapter-11-card-96",
+      "front": "What are the terms for solar collector components (cell, module, panel, array)?",
+      "back": "A single unit is a cell; a self-contained series of cells is a panel or module; a system of solar panels or shingles is called an array."
+    },
+    {
+      "id": "building-construction-chapter-11-card-97",
+      "front": "Key Term: What is a purlin?",
+      "back": "A horizontal member between trusses that supports the roof."
+    },
+    {
+      "id": "building-construction-chapter-11-card-98",
+      "front": "Key Term: What is a green (vegetative) roof?",
+      "back": "A roof that is partially or completely covered with vegetation and a growing medium, planted over waterproof roofing elements; the term can also indicate green design systems such as photovoltaics and reflective surfaces."
+    },
+    {
+      "id": "building-construction-chapter-11-card-99",
+      "front": "What structural planning does a green roof require, and what soil depth is typical?",
+      "back": "The roof structural system must support the added dead load; a structural engineer provides for this load in new construction, and existing roofs must be analyzed for adequacy. Soil depth can range from a few inches (millimeters) to a few feet (meters)."
+    },
+    {
+      "id": "building-construction-chapter-11-card-100",
+      "front": "What NIOSH-documented hazard do translucent corrugated roof panels present?",
+      "back": "They are made from lightweight thermoplastic and cannot be walked or stood on; a NIOSH report documented a line-of-duty death (LODD) from falling through such panels. They are difficult to identify — firefighters should notify incident commanders and other firefighters when they identify them. Do not stand or walk on them."
+    },
+    {
+      "id": "building-construction-chapter-11-card-101",
+      "front": "What are the two general types of roof openings?",
+      "back": "Penthouses and skylights."
+    },
+    {
+      "id": "building-construction-chapter-11-card-102",
+      "front": "What is a penthouse (roof structure)?",
+      "back": "A structure erected on the main roof of a building for purposes such as a stairway enclosure, elevator machinery enclosure, mechanical equipment storage, or additional living space; a rooftop penthouse with a stairwell can give firefighters rapid access to the roof from inside the building."
+    },
+    {
+      "id": "building-construction-chapter-11-card-103",
+      "front": "Why must firefighters never stand on a skylight?",
+      "back": "A skylight may not be able to support the weight of a firefighter; falling through a skylight may result in serious injury or death. Skylights are also hard to see at night, under snow cover, or in smoky conditions."
+    },
+    {
+      "id": "building-construction-chapter-11-card-104",
+      "front": "How can skylights function as smoke and heat ventilation?",
+      "back": "They may be engineered to open automatically (e.g., via a fusible link) or with tools; glass can be broken or the skylight housing pried up and pushed aside. Fusible-link skylights may open with great force and without warning under fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-11-card-105",
+      "front": "What is a geodesic dome?",
+      "back": "A curved roof created using spherical triangulation, in which triangles are arranged in three dimensions to form a nearly spherical surface; it can be built from various materials."
+    },
+    {
+      "id": "building-construction-chapter-11-card-106",
+      "front": "How do the structural forces in a dome roof differ from an arch?",
+      "back": "A dome can be thought of as an arch rotated 360 degrees on its top point (keystone); the forces in a dome are exerted around a complete circle instead of just one plane."
+    },
+    {
+      "id": "building-construction-chapter-11-card-107",
+      "front": "What is a bowstring truss and why is it dangerous under fire?",
+      "back": "A truss with a curved top chord connected to a flat horizontal bottom chord through web members; the top chord works in compression and the bottom chord in tension. Failure of any single element can lead to catastrophic collapse; a failed wood bowstring truss may only partially fall, creating outward horizontal force that can collapse the supporting wall. Common in buildings from 1900–1950 for large open spans."
+    },
+    {
+      "id": "building-construction-chapter-11-card-108",
+      "front": "What are the two common truss styles used for pitched roofs?",
+      "back": "Fink-style and Pratt-style trusses (fabricated from steel as well as wood)."
+    },
+    {
+      "id": "building-construction-chapter-11-card-109",
+      "front": "What is the purpose of a tie rod in a roof arch, and why is it a fire concern?",
+      "back": "A steel tie rod runs between the two ends of the arch to resist the outward thrust; failure of the tie rod allows the arches to spread outward and the roof to collapse. The tie rods extend through the interior of the building and are usually unprotected."
+    },
+    {
+      "id": "building-construction-chapter-11-card-110",
+      "front": "What is the function of a roof deck?",
+      "back": "It is the portion of roof construction to which the roof covering material is applied; through the deck, the loads on the roof are transmitted to the roof supporting members."
+    },
+    {
+      "id": "building-construction-chapter-11-card-111",
+      "front": "What materials are used to construct roof decks?",
+      "back": "Plywood or manufactured wood structural panels, wood planks, corrugated steel, precast or poured-in-place gypsum, precast or poured-in-place concrete, and cement planks containing wood fiber."
+    },
+    {
+      "id": "building-construction-chapter-11-card-112",
+      "front": "Why might a rain roof (overbuild) be installed over an existing roof?",
+      "back": "To cover deteriorated roofing elements, change the profile of the building, update architectural design/appearance, and spend less than the cost of replacing the original roof (or lessen disruption to building operations)."
+    },
+    {
+      "id": "building-construction-chapter-11-card-113",
+      "front": "Which rigid-roof insulating materials are flammable versus fire-resistant (Table 11.1)?",
+      "back": "Flammable: polystyrene foam board and polyurethane foam board. Fire-resistant: cellular glass board, perlite board, and polyisocyanurate foam board (best when combined with materials to increase fire resistance)."
+    },
+    {
+      "id": "building-construction-chapter-11-card-114",
+      "front": "What is the difference between wood shingles and wood shakes?",
+      "back": "Wood shingles are thin, tapered slabs sawn from pieces of a tree trunk; shakes are manually or machine-split from the wood and are thicker than shingles. Both are made in North America from red cedar, cypress, or redwood."
+    },
+    {
+      "id": "building-construction-chapter-11-card-115",
+      "front": "What is the most common size of asphalt shingle, and how do asphalt shingles behave in fire?",
+      "back": "The most common size is 12 x 36 inches (300 x 900 mm); modern asphalt shingles are fiberglass-based and tend to drip and run when they burn, producing heavy black smoke."
+    },
+    {
+      "id": "building-construction-chapter-11-card-116",
+      "front": "Key Term: What is a vapor barrier?",
+      "back": "A continuous sheet of material resistant to the passage of water vapor, designed to reduce diffusion of interior moisture into the insulation layer (e.g., plastic, aluminum foil, kraft paper laminated with asphalt, or asphalt-saturated roofing felt)."
+    }
+  ]
+}

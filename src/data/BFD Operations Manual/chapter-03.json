@@ -1,0 +1,140 @@
+{
+  "id": "bfd-operations-manual-chapter-3-cond",
+  "title": "Operations Manual - Chapter 3 Standard Dispatch Packages (Condensed)",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 3 - Standard Dispatch Packages",
+  "cards": [
+    {
+      "id": "bfd-om-c03-001",
+      "front": "What is the purpose of the Standard Dispatch Packages guideline?",
+      "back": "To establish predetermined dispatched resource packages based on the nature of the reported incident and occupancy type."
+    },
+    {
+      "id": "bfd-om-c03-002",
+      "front": "What are dispatch packages intended to support, and what is their standing?",
+      "back": "They provide an appropriate initial allocation of resources to support initial action plans or timely requests for more resources. They are default configurations for dispatch purposes only."
+    },
+    {
+      "id": "bfd-om-c03-003",
+      "front": "What authority does the Incident Commander retain over dispatch packages?",
+      "back": "Full authority to modify, expand, or reduce resource assignments based on size-up, risk assessment, and incident conditions."
+    },
+
+    {
+      "id": "bfd-om-c03-010",
+      "front": "Define a Still Alarm.",
+      "back": "A single (1) unit response to a reported emergency."
+    },
+    {
+      "id": "bfd-om-c03-011",
+      "front": "What incident types typically receive a Still Alarm?",
+      "back": "Fire alarms, medical calls, public assists, auto-crash notifications, and similar events not requiring a full assignment."
+    },
+
+    {
+      "id": "bfd-om-c03-020",
+      "front": "Define a Box Alarm.",
+      "back": "A multi-unit response to a reported fire in a residential occupancy, or other incidents easily controlled by one full attack team."
+    },
+    {
+      "id": "bfd-om-c03-021",
+      "front": "Recite the complete Box Alarm assignment.",
+      "back": "4 Engine Companies, 1 Truck/Ladder Company, 1 Ambulance, 1 Battalion Chief, 1 Safety Officer/EMS2."
+    },
+
+    {
+      "id": "bfd-om-c03-030",
+      "front": "Define a Heavy Box Alarm.",
+      "back": "A full multi-unit response to a reported fire in higher-risk or larger occupancies — apartment buildings or complexes, commercial structures, strip malls, or other structures with significant hazards or high life-safety concerns."
+    },
+    {
+      "id": "bfd-om-c03-031",
+      "front": "What are the three Heavy Box Alarm dispatch categories?",
+      "back": "Commercial, High Life Hazard, and High-Rise."
+    },
+    {
+      "id": "bfd-om-c03-032",
+      "front": "Recite the complete Heavy Box Alarm assignment.",
+      "back": "4 Engine Companies, 2 Truck/Ladder Companies, 2 Ambulances, 1 Battalion Chief, 1 Safety Officer/EMS2."
+    },
+    {
+      "id": "bfd-om-c03-033",
+      "front": "What exactly differs between a Box Alarm and a Heavy Box Alarm?",
+      "back": "Only the trucks and ambulances double: Heavy Box adds a second Truck/Ladder and a second Ambulance. Engines (4), Battalion Chief (1), and Safety Officer/EMS2 (1) are identical."
+    },
+
+    {
+      "id": "bfd-om-c03-040",
+      "front": "When is a Second Alarm used?",
+      "back": "When a standard Box or Heavy Box assignment is insufficient to mitigate the incident — to support extended operations, reinforce exhausted crews, or address greater complexity or magnitude."
+    },
+    {
+      "id": "bfd-om-c03-041",
+      "front": "Recite the complete Second Alarm assignment.",
+      "back": "2 Engine Companies, 1 Truck/Ladder Company, 1 Ambulance, 1 Battalion Chief, 1 Safety Officer, plus recall of predetermined BFD administrative staff."
+    },
+    {
+      "id": "bfd-om-c03-042",
+      "front": "Where do recalled administrative staff report, and to do what?",
+      "back": "Directly to the Command Post, to support the Incident Commander and assist with expanded incident management functions."
+    },
+
+    {
+      "id": "bfd-om-c03-050",
+      "front": "Recite the Additional Alarm assignment.",
+      "back": "1 Engine Company, 1 Truck/Ladder Company, 1 Ambulance."
+    },
+    {
+      "id": "bfd-om-c03-051",
+      "front": "What is NOT dispatched on alarms after a Second Alarm?",
+      "back": "No additional Battalion Chief and no additional Safety Officer."
+    },
+    {
+      "id": "bfd-om-c03-052",
+      "front": "What must Command recognize about requesting additional alarms?",
+      "back": "Local resources within the city will quickly become exhausted."
+    },
+    {
+      "id": "bfd-om-c03-053",
+      "front": "Who supplies resources once alarms escalate beyond city capacity?",
+      "back": "College Station Fire Department and/or County departments."
+    },
+    {
+      "id": "bfd-om-c03-054",
+      "front": "What limitation must Command account for with mutual-aid resources?",
+      "back": "They may arrive with limited staffing or personnel holding varying levels of qualifications, which must factor into task assignment and the Incident Action Plan."
+    },
+
+    {
+      "id": "bfd-om-c03-060",
+      "front": "What four actions shall Dispatch initiate when Command declares a Working Fire?",
+      "back": "Assign one additional engine company; assign MIH2; send an Administrative Page (information only); notify the Fire Marshal and request response."
+    },
+    {
+      "id": "bfd-om-c03-061",
+      "front": "At which alarm types can a Working Fire be declared?",
+      "back": "At either a Box Alarm or a Heavy Box Alarm."
+    },
+    {
+      "id": "bfd-om-c03-062",
+      "front": "How many additional engines are added on a Working Fire declaration?",
+      "back": "One (1)."
+    },
+
+    {
+      "id": "bfd-om-c03-070",
+      "front": "ALARM LADDER — how many engines on Box, Heavy Box, Second, and Additional alarms?",
+      "back": "Box 4, Heavy Box 4, Second 2, Additional 1."
+    },
+    {
+      "id": "bfd-om-c03-071",
+      "front": "ALARM LADDER — how many trucks and ambulances on Box, Heavy Box, Second, and Additional alarms?",
+      "back": "Trucks: 1 / 2 / 1 / 1. Ambulances: 1 / 2 / 1 / 1."
+    },
+    {
+      "id": "bfd-om-c03-072",
+      "front": "ALARM LADDER — which alarms include a Battalion Chief and Safety Officer?",
+      "back": "Box, Heavy Box, and Second Alarm each include 1 BC and 1 Safety Officer. Additional Alarms include neither."
+    }
+  ]
+}

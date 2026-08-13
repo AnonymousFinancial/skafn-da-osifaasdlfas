@@ -1,0 +1,773 @@
+{
+  "id": "bc-chapter-3",
+  "title": "Chapter 3",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 3 - Structural Design Features of Buildings",
+  "cards": [
+    {
+      "id": "bc3-001",
+      "front": "What do loads create in structural systems?",
+      "back": "Forces."
+    },
+    {
+      "id": "bc3-002",
+      "front": "Why are loads categorized and calculated?",
+      "back": "To determine the structural supports needed to allow a building to withstand common forces."
+    },
+    {
+      "id": "bc3-003",
+      "front": "What are reactions in a structural system?",
+      "back": "The forces from loads acting on the interior structural members that resist the applied loads."
+    },
+    {
+      "id": "bc3-004",
+      "front": "What are the forces within a structural support system that resist applied loads called?",
+      "back": "Reactions (R)."
+    },
+    {
+      "id": "bc3-005",
+      "front": "What occurs when a structural support system can support a load equal to or greater than the applied loads?",
+      "back": "Equilibrium."
+    },
+    {
+      "id": "bc3-006",
+      "front": "What is the most common load imposed on a structure?",
+      "back": "The force of gravity (G)."
+    },
+    {
+      "id": "bc3-007",
+      "front": "How does gravity impose loads on a structure?",
+      "back": "Through the weight of the structure's components, contents, and occupancy-related activity."
+    },
+    {
+      "id": "bc3-008",
+      "front": "How can changes in how forces interact with a structure affect the building?",
+      "back": "They can increase the load supported by the building's supports and the soil beneath the structure."
+    },
+    {
+      "id": "bc3-009",
+      "front": "What are natural sources of vibration that affect structures?",
+      "back": "Wind and seismic activity."
+    },
+    {
+      "id": "bc3-010",
+      "front": "What are building-related sources of vibration?",
+      "back": "Ventilation system motors and occupants."
+    },
+    {
+      "id": "bc3-011",
+      "front": "What are external sources of vibration that affect structures?",
+      "back": "Vehicular traffic and trains."
+    },
+    {
+      "id": "bc3-012",
+      "front": "How can temperature changes affect a building?",
+      "back": "They can cause peripheral structural members to expand and contract at a rate different from internal members held at a more constant temperature."
+    },
+    {
+      "id": "bc3-013",
+      "front": "Why can temperature changes alter the direction of forces within structural elements?",
+      "back": "Because internal structural members are held at a more constant temperature than peripheral members."
+    },
+    {
+      "id": "bc3-014",
+      "front": "What is shrinkage in structural materials?",
+      "back": "The reduction in dimensions of wooden structural components as lumber dries over time."
+    },
+    {
+      "id": "bc3-015",
+      "front": "How can shrinkage affect structural components?",
+      "back": "It can affect the direction of forces within structural components."
+    },
+    {
+      "id": "bc3-016",
+      "front": "How can firefighting operations affect the load on a building?",
+      "back": "Water from firefighting operations can add a live load to a building."
+    },
+    {
+      "id": "bc3-017",
+      "front": "Why is water load from firefighting operations considered dangerous?",
+      "back": "Because the load may be dynamic (like fire movement) or static (like accumulated water weight)."
+    },
+    {
+      "id": "bc3-018",
+      "front": "How much does water weigh?",
+      "back": "62.4 pounds per cubic foot (1 g/cm³), or 8.33 lbs per gallon (1 kg/L)."
+    },
+    {
+      "id": "bc3-019",
+      "front": "What is the impact force of a stream discharging 250 gallons per minute (946 L/min)?",
+      "back": "2,082 pounds of water per minute (944.3 kg/min)."
+    },
+    {
+      "id": "bc3-020",
+      "front": "What is a dead load?",
+      "back": "A load that is fixed in location and quantifiable."
+    },
+    {
+      "id": "bc3-021",
+      "front": "What is an example of a dead load?",
+      "back": "A building's permanent structural elements."
+    },
+    {
+      "id": "bc3-022",
+      "front": "Can dead loads increase or decrease over time?",
+      "back": "Yes."
+    },
+    {
+      "id": "bc3-023",
+      "front": "Why is a rooftop air conditioning unit considered a dead load?",
+      "back": "Because it is a permanent, fixed installation on the roof of the building."
+    },
+    {
+      "id": "bc3-024",
+      "front": "What can changes in dead load size, weight, and placement create in a structure?",
+      "back": "New stresses on the existing supports."
+    },
+    {
+      "id": "bc3-025",
+      "front": "What is a live load?",
+      "back": "A load that is not fixed or permanent."
+    },
+    {
+      "id": "bc3-026",
+      "front": "Why are live loads difficult to predict precisely?",
+      "back": "Because the actual weight and distribution of live loads are often not precisely quantifiable."
+    },
+    {
+      "id": "bc3-027",
+      "front": "What do building codes specify regarding live loads?",
+      "back": "Minimum live loads based on historic experience for different occupancy types."
+    },
+    {
+      "id": "bc3-028",
+      "front": "When must the actual live load be used in design calculations?",
+      "back": "When the actual live load for a given occupancy is known and exceeds the code values."
+    },
+    {
+      "id": "bc3-029",
+      "front": "When is an axial load considered a concentric load?",
+      "back": "When the axial load is applied through the center of gravity of the member."
+    },
+    {
+      "id": "bc3-030",
+      "front": "What type of stress results when a concentric load is applied through the center of gravity?",
+      "back": "Uniform stress within the structural member."
+    },
+    {
+      "id": "bc3-031",
+      "front": "What type of loads are rain and snow loads classified as?",
+      "back": "Transient loads."
+    },
+    {
+      "id": "bc3-032",
+      "front": "What is ponding?",
+      "back": "Water accumulation that can occur on large flat roofs that are not uniformly level."
+    },
+    {
+      "id": "bc3-033",
+      "front": "What is direct pressure from wind?",
+      "back": "Straight-line winds applying force to a surface."
+    },
+    {
+      "id": "bc3-034",
+      "front": "What is drag in relation to wind forces?",
+      "back": "Wind flowing around an object may catch (drag) along a building's surface."
+    },
+    {
+      "id": "bc3-035",
+      "front": "What is negative pressure caused by wind?",
+      "back": "Wind may produce a suction effect on the downwind or leeward sides of a building, and uplift pressure on roofs or horizontal surfaces, resulting in outward and upward negative pressures."
+    },
+    {
+      "id": "bc3-036",
+      "front": "What is clean-off in relation to wind forces?",
+      "back": "Wind may dislodge or move objects from a building's surface."
+    },
+    {
+      "id": "bc3-037",
+      "front": "What are the primary considerations when designing buildings to withstand wind forces?",
+      "back": "Direct and negative pressures."
+    },
+    {
+      "id": "bc3-038",
+      "front": "What are lateral loads?",
+      "back": "Loads that create horizontal motion."
+    },
+    {
+      "id": "bc3-039",
+      "front": "What is the most significant force generated by an earthquake?",
+      "back": "Lateral loads."
+    },
+    {
+      "id": "bc3-040",
+      "front": "Why do shear forces develop between the upper and lower portions of a building during seismic waves?",
+      "back": "Because seismic waves may cause the lower portion of a building to move while the upper portion remains in place initially, creating shear stress between the sections."
+    },
+    {
+      "id": "bc3-041",
+      "front": "What do damping mechanisms absorb during structural movement?",
+      "back": "Resonant energy."
+    },
+    {
+      "id": "bc3-042",
+      "front": "Where are damping mechanisms typically installed in a structure?",
+      "back": "At the connections between columns and beams."
+    },
+    {
+      "id": "bc3-043",
+      "front": "What is base isolation?",
+      "back": "A method that isolates the building from the horizontal movement of the earth's surface."
+    },
+    {
+      "id": "bc3-044",
+      "front": "What is the most common base isolation method?",
+      "back": "A shear system that places elastomeric bearings in a layer between the building and the foundation."
+    },
+    {
+      "id": "bc3-045",
+      "front": "How do elastomeric bearings help protect buildings during seismic activity?",
+      "back": "By changing the fundamental period of the building."
+    },
+    {
+      "id": "bc3-046",
+      "front": "What is the sliding system method of base isolation?",
+      "back": "A system that uses special plates that slide on each other to isolate the building from horizontal shear force."
+    },
+    {
+      "id": "bc3-047",
+      "front": "What is structural stiffening?",
+      "back": "A strategy used to harden a structure against expected loads."
+    },
+    {
+      "id": "bc3-048",
+      "front": "What load is structural stiffening particularly effective against?",
+      "back": "Seismic loads."
+    },
+    {
+      "id": "bc3-049",
+      "front": "What methods provide structural stiffening accommodations?",
+      "back": "Shear walls, cross bracing (or braced frames), and redundancy of structural supports."
+    },
+    {
+      "id": "bc3-050",
+      "front": "Why is sand content in soil particularly relevant in areas with high seismic activity?",
+      "back": "Because seismic activity may lead to soil liquefaction."
+    },
+    {
+      "id": "bc3-051",
+      "front": "What is soil liquefaction?",
+      "back": "A condition in which relatively loose saturated sandy soil tries to quickly consolidate due to seismic vibrations, reducing the soil's ability to support a structure."
+    },
+    {
+      "id": "bc3-052",
+      "front": "Why is soil liquefaction important in confined space and trench rescue operations?",
+      "back": "Because it can reduce soil stability and structural support."
+    },
+    {
+      "id": "bc3-053",
+      "front": "What part of an I-beam typically carries compressive stresses?",
+      "back": "The top flange of the beam."
+    },
+    {
+      "id": "bc3-054",
+      "front": "What part of an I-beam typically carries tensile stresses?",
+      "back": "The bottom flange of the beam."
+    },
+    {
+      "id": "bc3-055",
+      "front": "What is the center horizontal line of the web called?",
+      "back": "The neutral axis."
+    },
+    {
+      "id": "bc3-056",
+      "front": "Where are tension and compression stresses zero in a beam?",
+      "back": "At the neutral axis."
+    },
+    {
+      "id": "bc3-057",
+      "front": "What type of shear stress occurs at the neutral axis?",
+      "back": "Maximum shear stress."
+    },
+    {
+      "id": "bc3-058",
+      "front": "What is a simply supported beam?",
+      "back": "A beam supported beneath both ends and free to rotate."
+    },
+    {
+      "id": "bc3-059",
+      "front": "What is a restrained beam?",
+      "back": "A beam rigidly supported at each end."
+    },
+    {
+      "id": "bc3-060",
+      "front": "How does the load-bearing ability of a restrained beam compare to a simply supported beam?",
+      "back": "A restrained beam may retain its load-bearing ability longer than a simply supported beam."
+    },
+    {
+      "id": "bc3-061",
+      "front": "What is a cantilever beam?",
+      "back": "A beam supported at one end that must be able to resist a vertical load, in addition to resisting flexural or bending stresses."
+    },
+    {
+      "id": "bc3-062",
+      "front": "What do cantilever beams often support?",
+      "back": "Balconies."
+    },
+    {
+      "id": "bc3-063",
+      "front": "What is an overhanging beam?",
+      "back": "A beam similar to a cantilever beam but with additional support."
+    },
+    {
+      "id": "bc3-064",
+      "front": "What is a continuous beam?",
+      "back": "A beam that may span several supports."
+    },
+    {
+      "id": "bc3-065",
+      "front": "Why may beams be shaped differently in structural design?",
+      "back": "To maximize their ability to carry the expected load while minimizing the material needed."
+    },
+    {
+      "id": "bc3-066",
+      "front": "Why does shaping a beam increase efficiency?",
+      "back": "Because it increases the efficient use of material and reduces the weight of the beam."
+    },
+    {
+      "id": "bc3-067",
+      "front": "Why can some thickness be removed from the web of a beam?",
+      "back": "Because it can be removed without greatly affecting the strength of the beam."
+    },
+    {
+      "id": "bc3-068",
+      "front": "What beam shape results from the engineering principle of removing material from the web?",
+      "back": "Many beams are constructed in the shape of the capital letter \"I\" (an I-beam)."
+    },
+    {
+      "id": "bc3-069",
+      "front": "Why is the \"I\"-beam construction effective?",
+      "back": "Because the top and bottom flanges of the beam carry most of the stresses."
+    },
+    {
+      "id": "bc3-070",
+      "front": "What is an arch in structural design?",
+      "back": "A curved structural member with primarily interior compressive stresses."
+    },
+    {
+      "id": "bc3-071",
+      "front": "How do arches produce forces at their supports?",
+      "back": "By producing inclined forces (reactions) at the supports."
+    },
+    {
+      "id": "bc3-072",
+      "front": "What must the supports of an arch resist?",
+      "back": "The inclined forces produced by the arch."
+    },
+    {
+      "id": "bc3-073",
+      "front": "What are arches used for in construction?",
+      "back": "To carry loads across a distance."
+    },
+    {
+      "id": "bc3-074",
+      "front": "Where are arches often used in buildings?",
+      "back": "As supports for roofs and entrances in masonry buildings."
+    },
+    {
+      "id": "bc3-075",
+      "front": "Why may trusses collapse?",
+      "back": "Due to the failure of a single element."
+    },
+    {
+      "id": "bc3-076",
+      "front": "Why are trusses typically refined to increase efficiency?",
+      "back": "To reduce redundancy and reduce costs."
+    },
+    {
+      "id": "bc3-077",
+      "front": "What does the lack of redundancy in trusses mean?",
+      "back": "There is no alternative load path in most cases, so a structural failure of the entire truss can occur when a single member fails."
+    },
+    {
+      "id": "bc3-078",
+      "front": "Why are connectors in truss assemblies critical?",
+      "back": "Because the connectors are a critical factor in the strength of the truss."
+    },
+    {
+      "id": "bc3-079",
+      "front": "How can minimal or localized fire exposure affect trusses?",
+      "back": "It may result in the early collapse of trusses due to connection or member failure."
+    },
+    {
+      "id": "bc3-080",
+      "front": "What do surface systems consist primarily of?",
+      "back": "An enclosing, waterproof surface."
+    },
+    {
+      "id": "bc3-081",
+      "front": "Where do the stresses resulting from applied loads occur in surface systems?",
+      "back": "Within the bearing wall structures."
+    },
+    {
+      "id": "bc3-082",
+      "front": "What are the two common types of surface systems?",
+      "back": "Membrane structures and shell structures."
+    },
+    {
+      "id": "bc3-083",
+      "front": "How are membrane structures similar to fabric tents, and how do they differ?",
+      "back": "They are similar in design but are intended to be permanent structures."
+    },
+    {
+      "id": "bc3-084",
+      "front": "How long do building codes typically classify membrane structures for use?",
+      "back": "A life of 180 days or more."
+    },
+    {
+      "id": "bc3-085",
+      "front": "What do fire codes address regarding membrane structures?",
+      "back": "Their use for less than 180 days (temporary)."
+    },
+    {
+      "id": "bc3-086",
+      "front": "What is one design advantage of membrane structures over traditional construction?",
+      "back": "Fabrics weigh less than other roof systems — about 2 pounds per square foot (0.1 kPa)."
+    },
+    {
+      "id": "bc3-087",
+      "front": "How quickly can membrane structures usually be erected?",
+      "back": "In less time than a rigid structural system."
+    },
+    {
+      "id": "bc3-088",
+      "front": "How do fabrics in membrane structures help resist forces?",
+      "back": "They can flex and absorb some of the stresses caused by seismic and wind forces."
+    },
+    {
+      "id": "bc3-089",
+      "front": "What does it mean when a structural support system is in equilibrium?",
+      "back": "The system can support a load equal to or greater than the applied loads."
+    },
+    {
+      "id": "bc3-090",
+      "front": "What forces are imposed on structures?",
+      "back": "Forces such as gravity, vibration, temperature changes, shrinkage, wind, seismic activity, rain, snow, dead loads, and live loads."
+    },
+    {
+      "id": "bc3-091",
+      "front": "What creates stresses on structural members?",
+      "back": "Loads applied to the exterior of structural members."
+    },
+    {
+      "id": "bc3-092",
+      "front": "What are the classifications of stresses?",
+      "back": "Tensile, compressive, shear, flexure, and torsional stresses."
+    },
+    {
+      "id": "bc3-093",
+      "front": "What is the difference between dead and live loads?",
+      "back": "Dead loads are fixed and permanent, while live loads are not fixed or permanent."
+    },
+    {
+      "id": "bc3-094",
+      "front": "What is the difference between static loads and dynamic loads?",
+      "back": "Static loads are steady or applied gradually, while dynamic loads involve motion and can deliver forces greatly exceeding the object's weight."
+    },
+    {
+      "id": "bc3-095",
+      "front": "What are some effects of wind on buildings?",
+      "back": "Direct pressure, drag, negative pressure, rocking/buffeting, vibration, and clean-off."
+    },
+    {
+      "id": "bc3-096",
+      "front": "How can buildings be designed to account for greater seismic loads?",
+      "back": "Through structural stiffening, shear walls, cross bracing, redundancy, damping mechanisms, and base isolation systems."
+    },
+    {
+      "id": "bc3-097",
+      "front": "What are some common load bearing structural components?",
+      "back": "Beams, columns, arches, trusses, and bearing walls."
+    },
+    {
+      "id": "bc3-098",
+      "front": "What are some common support systems for beams?",
+      "back": "Simply supported, restrained, cantilever, overhanging, and continuous beams."
+    },
+    {
+      "id": "bc3-099",
+      "front": "What type of loads do bearing walls carry?",
+      "back": "Compressive loads, and they can provide lateral support to the structure along the length of the wall."
+    },
+    {
+      "id": "bc3-100",
+      "front": "What are some types of structural frame construction?",
+      "back": "Steel stud walls, post and beam, rigid frames, and slab and column frames."
+    },
+    {
+      "id": "bc3-101",
+      "front": "What are some design advantages of membrane structures?",
+      "back": "Lightweight materials, faster erection, and flexibility that absorbs seismic and wind stresses."
+    },
+    {
+      "id": "bc3-102",
+      "front": "What are shell structures?",
+      "back": "Rigid, three-dimensional structures with thinner components than other structural materials, in which stresses occur within the surface/shell."
+    },
+    {
+      "id": "bc3-103",
+      "front": "What is bar joist construction?",
+      "back": "Open web truss construction made entirely of steel, with steel bars used as the web members."
+    },
+    {
+      "id": "bc3-104",
+      "front": "What is bending moment?",
+      "back": "A reaction within a structural component that opposes a vertical load; when the bending moment is exceeded, the component fails."
+    },
+    {
+      "id": "bc3-105",
+      "front": "What are bending stresses?",
+      "back": "Compressive and tensile stresses in a beam."
+    },
+    {
+      "id": "bc3-106",
+      "front": "What is a bowstring truss?",
+      "back": "A lightweight truss design noted by the bow shape or curve of the top chord."
+    },
+    {
+      "id": "bc3-107",
+      "front": "What is a capital in structural design?",
+      "back": "The broad top surface of a column or pilaster designed to spread the load held by a column."
+    },
+    {
+      "id": "bc3-108",
+      "front": "What is a chord in a truss?",
+      "back": "The top or bottom longitudinal member of a truss (main members, as distinguished from diagonals)."
+    },
+    {
+      "id": "bc3-109",
+      "front": "What is a concentrated load?",
+      "back": "A load applied at one point or over a small area."
+    },
+    {
+      "id": "bc3-110",
+      "front": "What is a cross section?",
+      "back": "A theoretical slice of a three-dimensional structural component used to enable area and stress calculations."
+    },
+    {
+      "id": "bc3-111",
+      "front": "What is dewatering?",
+      "back": "The process of removing water from a building."
+    },
+    {
+      "id": "bc3-112",
+      "front": "What is a distributed load?",
+      "back": "A load applied evenly over a large area."
+    },
+    {
+      "id": "bc3-113",
+      "front": "What is a drop panel?",
+      "back": "A type of concrete floor construction in which the portion of the floor above each column is dropped below the bottom level of the rest of the slab."
+    },
+    {
+      "id": "bc3-114",
+      "front": "What is an elastomer?",
+      "back": "A generic term for rubber-like materials including natural rubber, butyl rubber, neoprene, and silicone rubber."
+    },
+    {
+      "id": "bc3-115",
+      "front": "What are expansion joints?",
+      "back": "Structural accommodations that allow building sections to move independently of each other."
+    },
+    {
+      "id": "bc3-116",
+      "front": "What is factor of safety?",
+      "back": "The ratio of the failure point of a material to the maximum design stress."
+    },
+    {
+      "id": "bc3-117",
+      "front": "What is a failure point?",
+      "back": "The point at which material ceases to perform satisfactorily."
+    },
+    {
+      "id": "bc3-118",
+      "front": "What is a fault?",
+      "back": "An area of discontinuity in the earth's crust associated with movement by tectonic plates."
+    },
+    {
+      "id": "bc3-119",
+      "front": "What is a flange?",
+      "back": "A single or paired external ridge or rim on a beam that supports a load."
+    },
+    {
+      "id": "bc3-120",
+      "front": "What is force in structural physics?",
+      "back": "Any interaction that may change the motion of an object."
+    },
+    {
+      "id": "bc3-121",
+      "front": "What is a frame in structural systems?",
+      "back": "The internal system of structural supports within a building."
+    },
+    {
+      "id": "bc3-122",
+      "front": "What are joists?",
+      "back": "Horizontal structural members used to support a ceiling or floor."
+    },
+    {
+      "id": "bc3-123",
+      "front": "What is kinetic energy?",
+      "back": "Energy possessed by a moving object because of its motion."
+    },
+    {
+      "id": "bc3-124",
+      "front": "What is a load?",
+      "back": "Any effect a structure must be designed to resist."
+    },
+    {
+      "id": "bc3-125",
+      "front": "What is negative pressure (glossary definition)?",
+      "back": "Air pressure less than that of the surrounding atmosphere; a partial vacuum."
+    },
+    {
+      "id": "bc3-126",
+      "front": "What is post and beam construction?",
+      "back": "Construction using vertical supports (posts) to support horizontal members (beams), associated with heavy beams and columns."
+    },
+    {
+      "id": "bc3-127",
+      "front": "What is resonance?",
+      "back": "Relatively large amplitude movement resulting from a small force applied at the natural frequency of a structure."
+    },
+    {
+      "id": "bc3-128",
+      "front": "What is a rigid frame?",
+      "back": "A load-bearing system constructed with a skeletal frame and reinforcement between beam and column."
+    },
+    {
+      "id": "bc3-129",
+      "front": "What is seismic effect?",
+      "back": "Movement of a shock wave through the ground or structure after a large detonation."
+    },
+    {
+      "id": "bc3-130",
+      "front": "What is seismic load?",
+      "back": "Application of forces caused by earthquakes."
+    },
+    {
+      "id": "bc3-131",
+      "front": "What is a shell structure?",
+      "back": "A rigid, three-dimensional structure with an outer \"skin\" thickness small compared to its other dimensions."
+    },
+    {
+      "id": "bc3-132",
+      "front": "What is slab and beam frame construction?",
+      "back": "A construction technique using concrete slabs supported by concrete beams."
+    },
+    {
+      "id": "bc3-133",
+      "front": "What is a static load?",
+      "back": "A steady, motionless, constant, or gradually applied load."
+    },
+    {
+      "id": "bc3-134",
+      "front": "What is stress?",
+      "back": "Factors that work against the strength of a piece of apparatus, equipment, or structural support."
+    },
+    {
+      "id": "bc3-135",
+      "front": "What is a stud?",
+      "back": "A vertical structural member within a wall in frame buildings."
+    },
+    {
+      "id": "bc3-136",
+      "front": "What is a torsional load?",
+      "back": "A load applied off-center from the cross-section of a structural component, creating a twisting effect."
+    },
+    {
+      "id": "bc3-137",
+      "front": "What is a transient load?",
+      "back": "A structural load that exerts force temporarily, such as rain or snow accumulation."
+    },
+    {
+      "id": "bc3-138",
+      "front": "What is a transverse load?",
+      "back": "A structural load exerting force perpendicular to structural members."
+    },
+    {
+      "id": "bc3-139",
+      "front": "What static load does water at a depth of 3 inches (75 mm) add?",
+      "back": "15.6 pounds per square foot (1 kPa)."
+    },
+    {
+      "id": "bc3-140",
+      "front": "How do tall, thin columns fail versus short, squat columns?",
+      "back": "Tall, thin columns fail by buckling; short, squat columns fail by crushing."
+    },
+    {
+      "id": "bc3-141",
+      "front": "What is an eccentric load?",
+      "back": "A load applied at some distance from the center of gravity of a member, producing a stress that varies at different points in the member."
+    },
+    {
+      "id": "bc3-142",
+      "front": "What is flexural stress?",
+      "back": "A combination of tension on one side of a member and compression on the other side, causing the material to bend."
+    },
+    {
+      "id": "bc3-143",
+      "front": "What is torsional stress?",
+      "back": "A form of stress that occurs from twisting."
+    },
+    {
+      "id": "bc3-144",
+      "front": "Per the IBC, how far apart should steel studs be placed?",
+      "back": "12 to 24 inches (300 to 610 mm) apart."
+    },
+    {
+      "id": "bc3-145",
+      "front": "What are common steel stud wall dimensions?",
+      "back": "2 x 4-inch (50 x 100 mm) or 2 x 6-inch (50 x 152 mm) studs."
+    },
+    {
+      "id": "bc3-146",
+      "front": "What size are posts in post and beam construction when supporting roofs?",
+      "back": "6 x 8 inches (150 x 200 mm)."
+    },
+    {
+      "id": "bc3-147",
+      "front": "What are typical truss spans versus modern truss spans?",
+      "back": "Typical trusses span 22 to 70 feet (7 to 21 m); modern construction spans may exceed 100 feet (30 m)."
+    },
+    {
+      "id": "bc3-148",
+      "front": "In a rigid frame, why is the peak of the roof usually given a hinged connection?",
+      "back": "To allow slight movement between the two halves of the frame; the joints are the last portion of the assembly to fail under fire conditions."
+    },
+    {
+      "id": "bc3-149",
+      "front": "How does soil (hydrostatic) pressure vary against a foundation?",
+      "back": "It ranges from zero at the top of a foundation wall to the maximum pressure at the base, depending on the depth and density of the soil."
+    },
+    {
+      "id": "bc3-150",
+      "front": "What reinforces the slab-to-column connection in a slab and column frame?",
+      "back": "A capital or a drop panel (because of the high-stress load in that connection)."
+    },
+    {
+      "id": "bc3-151",
+      "front": "What are space frames?",
+      "back": "Three-dimensional truss structures, well-suited to support uniformly distributed loads, whose forces must be analyzed in three dimensions."
+    },
+    {
+      "id": "bc3-152",
+      "front": "What geometric shapes are shell structures well-suited for?",
+      "back": "Cones, domes, barrel vaults, and folded plates."
+    },
+    {
+      "id": "bc3-153",
+      "front": "What is a web in a beam or truss?",
+      "back": "(1) The wide vertical part of a beam between the flanges at the top and bottom; (2) the secondary member of a truss contained between the chords (also known as diagonals)."
+    }
+  ]
+}

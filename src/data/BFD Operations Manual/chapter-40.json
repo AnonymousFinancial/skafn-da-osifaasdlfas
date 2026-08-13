@@ -1,0 +1,128 @@
+{
+  "id": "bfd-operations-manual-chapter-40",
+  "title": "Operations Manual - Chapter 40 Expanding Incidents",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 40 - Expanding Incidents",
+  "cards": [
+    {
+      "id": "bfd-om-c40-001",
+      "front": "What is the objective of the Expanding Incidents best practice?",
+      "back": "To plan and implement the actions needed for large-scale, expanding incidents that would initially overwhelm the department's response resources."
+    },
+    {
+      "id": "bfd-om-c40-002",
+      "front": "Define an expanding incident.",
+      "back": "An emergency that grows in size, complexity, or resource requirements beyond the initial response of the first-arriving units."
+    },
+    {
+      "id": "bfd-om-c40-003",
+      "front": "What two things does the Expanding Incidents guideline formalize?",
+      "back": "The expansion of the command structure, and the activation of additional resources and personnel from regional, state, or federal response partners."
+    },
+    {
+      "id": "bfd-om-c40-004",
+      "front": "List the seven examples of expanding incidents.",
+      "back": "Tornadoes; hurricanes; winter weather events; flood events; missing persons; evacuations; any incident warranting response of every city unit over a large geographic area."
+    },
+    {
+      "id": "bfd-om-c40-005",
+      "front": "What triggers assignment of the expanding-incident staff positions?",
+      "back": "Activation of the Emergency Operations Plan (EOP)."
+    },
+    {
+      "id": "bfd-om-c40-006",
+      "front": "Who can declare an Expanding Incident, and when?",
+      "back": "The first arriving officer, at any time in the response, by notifying dispatch."
+    },
+    {
+      "id": "bfd-om-c40-007",
+      "front": "For preplanned or known events such as a hurricane, who can direct an Expanding Incident declaration?",
+      "back": "The Deputy Chief of Operations."
+    },
+    {
+      "id": "bfd-om-c40-008",
+      "front": "Besides the first arriving officer, who else may activate the Expanding Incident Plan?",
+      "back": "Any member of the Immediate Command Staff, as deemed appropriate."
+    },
+    {
+      "id": "bfd-om-c40-009",
+      "front": "What three entities must Dispatch notify upon transmission of an expanding incident?",
+      "back": "Fire Administration, PD Administration, and the COB EMC."
+    },
+    {
+      "id": "bfd-om-c40-010",
+      "front": "To what level should the EOC be activated?",
+      "back": "Whatever level necessitates support for the incident at hand; refer to the Emergency Operations Plan for further direction."
+    },
+    {
+      "id": "bfd-om-c40-011",
+      "front": "Where should the mobile command post be established?",
+      "back": "Near the affected area, but out of range of the affected public."
+    },
+    {
+      "id": "bfd-om-c40-012",
+      "front": "What is the common operating platform for expanding incidents?",
+      "back": "SARCOP, accessed through the Quick Capture application."
+    },
+    {
+      "id": "bfd-om-c40-013",
+      "front": "What do responding units do with Quick Capture upon initial activation?",
+      "back": "Log in via unit cell phone to begin live tracking of units, completion of geographic search areas, and real-time resource requests."
+    },
+    {
+      "id": "bfd-om-c40-014",
+      "front": "What username convention do fire units use in Quick Capture? Give the example.",
+      "back": "The corresponding squad username — for example, Engine 1 = Bryan_Squad1."
+    },
+    {
+      "id": "bfd-om-c40-015",
+      "front": "How many people log into Quick Capture per fire unit?",
+      "back": "Only one person per fire unit."
+    },
+    {
+      "id": "bfd-om-c40-016",
+      "front": "Do EMS units log into Quick Capture? Why or why not?",
+      "back": "No. They remain available at Casualty Collection Points for possible transport of the sick or injured."
+    },
+    {
+      "id": "bfd-om-c40-017",
+      "front": "What four search types may Command require fire units to log and track?",
+      "back": "Recon, Hasty, Primary, and Secondary."
+    },
+    {
+      "id": "bfd-om-c40-018",
+      "front": "What must be documented in Quick Capture besides unit tracking?",
+      "back": "Structures that have been searched, and any rescues or evacuations performed."
+    },
+    {
+      "id": "bfd-om-c40-019",
+      "front": "Where does Incident Command log in to maintain full accountability of the incident?",
+      "back": "responsesystem.org."
+    },
+    {
+      "id": "bfd-om-c40-020",
+      "front": "Who must complete a daily unit log upon deactivation, and what form is it?",
+      "back": "Every Company Officer and above; the ICS 214 daily unit log."
+    },
+    {
+      "id": "bfd-om-c40-021",
+      "front": "What period and content does the ICS 214 cover?",
+      "back": "The events each unit under the officer's supervision performed over the 24-hour period, including all personnel under that officer's command."
+    },
+    {
+      "id": "bfd-om-c40-022",
+      "front": "Why must all personnel be documented on the daily unit log?",
+      "back": "To ensure that costs can be recovered if the incident warrants."
+    },
+    {
+      "id": "bfd-om-c40-023",
+      "front": "Where and within what timeframe are completed ICS-214 forms forwarded?",
+      "back": "To the Deputy Chief of Operations, within 48 hours of the conclusion of the incident."
+    },
+    {
+      "id": "bfd-om-c40-024",
+      "front": "Where are all other command functions for an Expanding Incident referenced?",
+      "back": "In the Emergency Operations Plan."
+    }
+  ]
+}

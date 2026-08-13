@@ -1,0 +1,365 @@
+{
+  "id": "mc-tier1",
+  "title": "Meet and Confer Agreement \u2014 Tier 1 Deck",
+  "bookTitle": "Meet and Confer Agreement",
+  "chapterTitle": "Tier 1 (all articles)",
+  "cards": [
+    {
+      "id": "bfd-mc-005",
+      "front": "What is the definition of 'Firefighter' under the Agreement?",
+      "back": "A member of the City of Bryan Fire Department appointed in substantial compliance with Chapter 143 of the Texas Local Government Code, or who is entitled to Civil Service status under Section 143.05.",
+      "tier": 1,
+      "article": "Definitions & General"
+    },
+    {
+      "id": "bfd-mc-011",
+      "front": "What does the Preemption Provision say about conflicts between the Agreement and statutes or ordinances?",
+      "back": "The provisions of the Agreement supersede any conflicting statute, executive order, local ordinance, or rule, including contrary provisions of Chapter 143, City ordinances, and Local Rules, as authorized by Section 142.117 of the Texas Local Government Code.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-018",
+      "front": "How many Assistant Fire Chief positions may the Department Head appoint directly, and how are the rest filled?",
+      "back": "The Department Head may appoint a single Deputy Fire Chief and two (2) of the four (4) Assistant Fire Chiefs; the remaining two (2) Assistant Fire Chiefs (and any future additional Deputy/Assistant Chief positions) are filled using the testing and assessment process outlined in Article XIII.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-031",
+      "front": "What weight is given to the Written Examination and the Oral Interview Board in the final score?",
+      "back": "The Written Examination is weighted 40% and the Oral Interview Board is weighted 60% of the final score for ranking on the final eligibility list.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-032",
+      "front": "What is the minimum passing grade on the entrance written examination?",
+      "back": "Seventy percent (70%).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-033",
+      "front": "How many points are added for one hundred eighty (180) active days of honorable U.S. Armed Forces service?",
+      "back": "Five (5) points added to the final, accumulative score.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-037",
+      "front": "What is the maximum cumulative number of additional points allowed for any combination of criteria?",
+      "back": "Ten (10) points.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-039",
+      "front": "Into how many pools/groups is the secondary eligibility list divided after the Fitness and Task Proficiency Assessment?",
+      "back": "Four (4) pools or groups, each representing 25% of the applicants ranked on the initial eligibility list.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-049",
+      "front": "How is the final eligibility list score calculated after the Oral Interview Board?",
+      "back": "By combining the 40% weighted written exam score and 60% of the Oral Interview Board score, plus any additional military service or certification points.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-050",
+      "front": "What is the first tiebreaker used for a tied final score?",
+      "back": "The candidates' final score prior to adding any additional points.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-053",
+      "front": "How is seniority among new hires determined?",
+      "back": "By the average of test scores during the recruit academy or fast track program, with the highest average having the most seniority; ties are broken by position on the final eligibility list for hiring.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-057",
+      "front": "How many multiple choice questions are on the promotional written examination?",
+      "back": "One-hundred (100) multiple choice questions.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-058",
+      "front": "What is the minimum passing score on the promotional written examination?",
+      "back": "70%.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-059",
+      "front": "For an Apparatus Operator, Fire Lieutenant, or Deputy Fire Marshal Lieutenant promotional candidate, what percentage of the composite score comes from the written examination versus the Assessment Center?",
+      "back": "Sixty percent (60%) from the written examination and forty percent (40%) from the Assessment Center.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-060",
+      "front": "For a Fire Battalion Chief or Deputy Fire Marshal Battalion Chief candidate, what is the written exam / Assessment Center split?",
+      "back": "Fifty percent (50%) written examination and fifty percent (50%) Assessment Center.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-061",
+      "front": "For an Assistant Chief or Fire Marshal candidate, what is the written exam / Assessment Center split?",
+      "back": "Forty percent (40%) written examination and sixty percent (60%) Assessment Center.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-062",
+      "front": "What is the formula for computing the Apparatus Operator/Lieutenant composite score?",
+      "back": "(Passing Score on Written Examination x 60%) + (Assessment Center Score x 40%) = Composite Score.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-063",
+      "front": "How is the Final Score computed from the Composite Score for a promotional candidate?",
+      "back": "Composite Score + Seniority Points (not to exceed 10 seniority points) = Final Score.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-067",
+      "front": "Under what code section may a promotional candidate appeal the multiple-choice written examination?",
+      "back": "Texas Local Government Code Section 143.034.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-069",
+      "front": "What is the initial posting requirement for the Fire Marshal and Chief Deputy Fire Marshal promoted positions?",
+      "back": "At least two (2) fully qualified candidates within the Fire Marshal's Division with a minimum of one (1) year of cleared assignment within the Division.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-070",
+      "front": "How many seniority points are applied to a current Chief Deputy Fire Marshal's overall score for Fire Marshal's Division promotions?",
+      "back": "Five (5) points.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-071",
+      "front": "How many seniority points are applied to a current Deputy Fire Marshal's overall score?",
+      "back": "Three (3) points.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-079",
+      "front": "Do age limitations under Section 143.023(b) apply to reappointments?",
+      "back": "No, age limitations do not apply to reappointments under this provision.",
+      "tier": 1,
+      "article": "Article XIV \u2014 Reappointment"
+    },
+    {
+      "id": "bfd-mc-081",
+      "front": "What is the minimum staffing standard for a Battalion Chief unit?",
+      "back": "One (1) Battalion Chief and one (1) Apparatus Operator, or those eligible to step up to these ranks.",
+      "tier": 1,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-082",
+      "front": "What is the minimum staffing standard for a heavy apparatus Engine?",
+      "back": "One (1) Company Officer, one (1) Apparatus Operator, and two (2) Firefighters, or those eligible to step up to these ranks.",
+      "tier": 1,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-083",
+      "front": "What is the minimum staffing standard for a heavy apparatus Ladder truck?",
+      "back": "One (1) Company Officer, two (2) Apparatus Operators, and one (1) Firefighter, or those eligible to step up to these ranks.",
+      "tier": 1,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-084",
+      "front": "What is the minimum staffing standard for a light apparatus Medic unit?",
+      "back": "Two (2) Firefighters.",
+      "tier": 1,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-085",
+      "front": "What is the minimum staffing standard for an EMS Supervisor?",
+      "back": "One (1) Company Officer, or those eligible to step up to this rank.",
+      "tier": 1,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-090",
+      "front": "How many members are on the Health and Safety Committee, and how many must be from the Association?",
+      "back": "Seven (7) members appointed by the Department Head, with at least four (4) being members from the Association.",
+      "tier": 1,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-093",
+      "front": "What is the composition of the CPSE accreditation working group?",
+      "back": "Three (3) designated members of the Bryan Fire Department selected by the Fire Chief, two (2) representatives from City of Bryan staff selected by the Fire Chief with City Manager approval, and three (3) members of IAFF Local 1204 selected by the Association.",
+      "tier": 1,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-098",
+      "front": "At Step 3, how many business days does the Association have to submit an unresolved grievance to the City Manager, and how long does the City Manager have to decide?",
+      "back": "Ten (10) business days to submit; the City Manager has ten (10) business days to render a written decision.",
+      "tier": 1,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-112",
+      "front": "If negotiating a successor agreement at expiration, how long can the Agreement be extended and in what increments?",
+      "back": "In thirty (30) calendar day/monthly increments by mutual written agreement, for a period of good faith negotiations not to exceed a total of three (3) months.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-127",
+      "front": "When is the secondary eligibility list completed, and how is it divided?",
+      "back": "It is completed after the Fitness and Task Proficiency Assessment, and is broken into four (4) pools or groups, each representing 25% of the applicants ranked on the initial eligibility list.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-128",
+      "front": "Who decides how many pools, and from which list, will move forward to create a final eligibility list?",
+      "back": "The Department Head has discretion to determine how many pools and from which list will move forward, and may also modify the percentage of the initial pool(s) if necessary for more efficient processing relative to vacancies or business need.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-135",
+      "front": "What is the FIRST (initial) tiebreaker used when a tied final score occurs on the eligibility list?",
+      "back": "The candidates' final score prior to adding any additional points.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-142",
+      "front": "When a vacancy occurs, whom must the Department Head appoint from the Final Eligibility List?",
+      "back": "The eligible, suitable applicant having the highest final overall score on the Final Eligibility List, unless the Department Head has a valid reason for not appointing that person.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-146",
+      "front": "Which two subsections of Texas Local Government Code Section 143.025 does Article XII's Statutory Override provision supersede?",
+      "back": "Section 143.025(a), to account for an Oral Interview Board administered under this Article's hiring process rules, and Section 143.025(b), to base the final eligibility list on the final overall score from the Written Examination and Oral Interview Board as outlined in this Article.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-162",
+      "front": "Under the Commission's rules for active military promotional candidates, what percentage of the final score may the written examination alone constitute?",
+      "back": "One hundred percent (100%) of all promotional candidates' final scores, if a written examination is offered to an eligible active-duty military candidate under the Commission's adopted rules.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-165",
+      "front": "Under the 'Passover' appeal provision, which Texas Local Government Code sections apply to a person with the highest overall score who is not appointed?",
+      "back": "The appeal provisions of Texas Local Government Code Section 143.036(f) and (g).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-167",
+      "front": "Which Texas Local Government Code sections govern the standard Assessment Center process and posting requirements that Article XIII supersedes?",
+      "back": "Sections 143.032(a), 143.032(b), 143.032(c), and 143.032(d).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-168",
+      "front": "Which section does Article XIII override to allow more flexibility in the timing of scoring?",
+      "back": "Section 143.032(f).",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-169",
+      "front": "Which section does Article XIII override to allow a consultant to administer the Assessment Center?",
+      "back": "Section 143.032(g).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-170",
+      "front": "Which section does Article XIII override to allow scoring of the Assessment Center component outside the presence of promotional candidates?",
+      "back": "Section 143.033(a).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-171",
+      "front": "Which section does Article XIII override so the Assessment Center score is not based solely on the written examination?",
+      "back": "Section 143.033(c).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-172",
+      "front": "Which section does Article XIII override to provide more time to compute and post the scores of the eligibility list?",
+      "back": "Section 143.033(d).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-173",
+      "front": "Which section does Article XIII override to provide for an Assessment Center and preclude appeal except for fraud?",
+      "back": "Section 143.034.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-174",
+      "front": "Which sections does Article XIII override to allow the promotional process to proceed in accordance with this Article generally?",
+      "back": "Sections 143.036(a), 143.036(b), and 143.036(h).",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-175",
+      "front": "Which section does Article XIII override to allow information to be maintained in multiple records retained in the Civil Service files?",
+      "back": "Section 143.037.",
+      "tier": 1,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-177",
+      "front": "If two candidates are still not eligible within the Fire Marshal's Division even after including the next lower rank, what happens?",
+      "back": "The Civil Service Commission shall open the process to the entire Fire Department and follow the procedures relating to eligibility for promotional examinations outlined in Texas Local Government Code Section 143.030(d) until at least two (2) qualified candidates sit for the examination.",
+      "tier": 1,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-190",
+      "front": "How many calendar days does the Association's Executive Board have to make a final determination on an appealed Step 1 grievance?",
+      "back": "Five (5) calendar days.",
+      "tier": 1,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-192",
+      "front": "Under Step 5, if the parties cannot mutually agree to an arbitrator directly, who requests the list of arbitrators, and within how many business days?",
+      "back": "The City's Human Resources Director shall, within five (5) business days, jointly request a list of seven (7) arbitrators from the American Arbitration Association or Federal Mediation and Conciliation Service.",
+      "tier": 1,
+      "article": "Article XX \u2014 Grievances"
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "id": "chapter-15",
+  "title": "Chapter 15",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 15 - Aerial Apparatus",
+  "cards": [
+    {
+      "id": "c15-001",
+      "front": "What are the three categories of aerial devices according to NFPA 1900?",
+      "back": "Aerial ladders, elevating platforms, and water towers."
+    },
+    {
+      "id": "c15-002",
+      "front": "How are aerial devices further categorized based on their mounting?",
+      "back": "By the location of the turntable in relation to the vehicle\u2019s cab."
+    },
+    {
+      "id": "c15-003",
+      "front": "What materials are most commonly used for aerial ladders?",
+      "back": "Heat-treated steel and aluminum alloys."
+    },
+    {
+      "id": "c15-004",
+      "front": "When are aerial ladders weakest, and how does their strength change?",
+      "back": "They are weakest when fully extended at low elevations; strength and capacity increase as the ladder is elevated."
+    },
+    {
+      "id": "c15-005",
+      "front": "What is the most common type of aerial fire apparatus in North America?",
+      "back": "The aerial ladder apparatus."
+    },
+    {
+      "id": "c15-006",
+      "front": "What does NFPA 1900 establish regarding aerial ladder construction?",
+      "back": "The number of sections and minimum reach required."
+    },
+    {
+      "id": "c15-007",
+      "front": "What is the purpose of K-bracing in aerial ladders?",
+      "back": "K-bracing links beam to beam, creates the overall structural strength of the aerial, is subject to torsional loads, and transfers those forces to the beams."
+    },
+    {
+      "id": "c15-008",
+      "front": "What does NFPA 1900 require regarding steps at the tip of an aerial ladder?",
+      "back": "Some type of step(s) for a firefighter standing at the tip \u2014 either folding steps or a single step \u2014 that are skid-resistant and meet minimum design-load and area requirements."
+    },
+    {
+      "id": "c15-009",
+      "front": "What are the minimum design requirements for folding steps (and the single-step option) at the tip of an aerial ladder?",
+      "back": "Each folding step: minimum design load 500 lb (227 kg) and minimum area 35 in\u00b2 (0.2 m\u00b2). A single step option: minimum design load 500 lb (227 kg) and minimum area 100 in\u00b2 (0.65 m\u00b2)."
+    },
+    {
+      "id": "c15-010",
+      "front": "What does NFPA 1900 establish regarding aerial ladder dimensions and components?",
+      "back": "Minimum dimensions for sections and structural members, and minimum requirements for placing the ladder in service."
+    },
+    {
+      "id": "c15-011",
+      "front": "What is the minimum tip load capacity required for aerial ladders?",
+      "back": "At least 250 lb (110 kg) when fully extended in the horizontal position."
+    },
+    {
+      "id": "c15-012",
+      "front": "What is the operational envelope of an aerial device?",
+      "back": "The range in which tip load is safe regardless of elevation, extension, or rotation of the aerial device."
+    },
+    {
+      "id": "c15-013",
+      "front": "How does steel compare to aluminum in aerial ladder construction?",
+      "back": "Steel is much stronger but also much heavier than aluminum."
+    },
+    {
+      "id": "c15-014",
+      "front": "How does aluminum compare to steel in aerial ladder construction?",
+      "back": "Aluminum is lighter but requires larger structural components to achieve the same strength as steel."
+    },
+    {
+      "id": "c15-015",
+      "front": "What is the minimum floor area required for elevating platforms according to NFPA 1900?",
+      "back": "14 ft\u00b2 (1.3 m\u00b2)."
+    },
+    {
+      "id": "c15-016",
+      "front": "What opening restriction is required for elevating platform railings?",
+      "back": "A rail must enclose the floor area with no opening under the railing greater than 24 inches (600 mm)."
+    },
+    {
+      "id": "c15-017",
+      "front": "What is the minimum height required for elevating platform railings?",
+      "back": "At least 42 inches (1,070 mm)."
+    },
+    {
+      "id": "c15-018",
+      "front": "What protective feature is required on elevating platforms according to NFPA 1900?",
+      "back": "A protective water fog curtain nozzle located on the bottom of the platform."
+    },
+    {
+      "id": "c15-019",
+      "front": "What is the required flow rate for the platform fog curtain nozzle?",
+      "back": "At least 75 gpm (300 L/min)."
+    },
+    {
+      "id": "c15-020",
+      "front": "What is the minimum load capacity for elevating platforms when no water is flowing?",
+      "back": "750 lb (375 kg) at any elevation within the normal operating range."
+    },
+    {
+      "id": "c15-021",
+      "front": "What happens to the minimum load requirement when an elevating platform has a charged water delivery system?",
+      "back": "It decreases to 500 lb (250 kg)."
+    },
+    {
+      "id": "c15-022",
+      "front": "What minimum water delivery capacity is required for elevating platforms?",
+      "back": "At least 1,000 gpm (4,000 L/min) at 100 psi (700 kPa) nozzle pressure."
+    },
+    {
+      "id": "c15-023",
+      "front": "What are the deployment time requirements for elevating platforms?",
+      "back": "Devices 110 ft (34 m) or shorter must go from bedded position to maximum elevation and rotate 90\u00b0 in 150 seconds or less; devices taller than 110 ft (34 m) have no time requirement."
+    },
+    {
+      "id": "c15-024",
+      "front": "What is the typical size range of aerial ladder platforms?",
+      "back": "Aerial ladder platforms range in size from 75 to 110 feet (20\u201330 m)."
+    },
+    {
+      "id": "c15-025",
+      "front": "What are common sizes of telescoping aerial platforms used in North America?",
+      "back": "Common sizes range from 75 to 100 feet (20\u201330 m), though many manufacturers now produce platforms beyond 100 feet (30 m)."
+    },
+    {
+      "id": "c15-026",
+      "front": "How do articulating aerial platforms differ from telescoping aerial platforms in boom operation?",
+      "back": "Articulating platforms use hinged booms that bend/fold outward, while telescoping platforms extend straight outward from inside each other."
+    },
+    {
+      "id": "c15-027",
+      "front": "What functions can articulating aerial platforms perform?",
+      "back": "They can perform the same functions as telescoping platforms, including rescue, ventilation, master stream application, and gaining access to upper areas."
+    },
+    {
+      "id": "c15-028",
+      "front": "What is a key advantage of articulating aerial platforms over non-articulated ladders?",
+      "back": "They can reach up and over obstacles and access areas not reachable with standard aerial ladders."
+    },
+    {
+      "id": "c15-029",
+      "front": "What is the typical height range of traditional articulating aerial platforms?",
+      "back": "55 to 85 feet (17\u201326 m)."
+    },
+    {
+      "id": "c15-030",
+      "front": "What is a combination articulating aerial platform?",
+      "back": "A platform with an articulating section at the end of the last fly section of a telescoping boom."
+    },
+    {
+      "id": "c15-031",
+      "front": "What is the height range of combination articulating aerial platforms?",
+      "back": "90 to 174 feet (28\u201350 m)."
+    },
+    {
+      "id": "c15-032",
+      "front": "What is a water tower in fire apparatus?",
+      "back": "A device mounted on a pumper that serves as a telescoping or articulating aerial device used to deploy elevated master streams."
+    },
+    {
+      "id": "c15-033",
+      "front": "What is the primary function of water towers?",
+      "back": "To deliver elevated master streams, with the D/O remotely controlling the movement of the water tower and fire stream from ground level."
+    },
+    {
+      "id": "c15-034",
+      "front": "Where are water tower controls typically located?",
+      "back": "In the cab, at the rear of the apparatus, or on a side-mount pump panel."
+    },
+    {
+      "id": "c15-035",
+      "front": "What range of motion do most water towers have?",
+      "back": "From a few degrees below horizontal to nearly 90 degrees from the ground."
+    },
+    {
+      "id": "c15-036",
+      "front": "What is the typical height range of water towers?",
+      "back": "50 to 130 feet (15\u201340 m)."
+    },
+    {
+      "id": "c15-037",
+      "front": "What is the typical flow range of water towers?",
+      "back": "1,000 to 5,000 gpm (4,000 to 20,000 L/min)."
+    },
+    {
+      "id": "c15-038",
+      "front": "When can a water tower's ladder be considered a true aerial ladder?",
+      "back": "Only if the ladder meets the NFPA 1900 requirements for aerial ladders."
+    },
+    {
+      "id": "c15-039",
+      "front": "If a water tower's ladder does not meet NFPA 1900 aerial ladder requirements, how should it be used?",
+      "back": "It should be used only as an emergency escape route."
+    },
+    {
+      "id": "c15-040",
+      "front": "What are the five requirements for a quint apparatus according to NFPA 1900?",
+      "back": "Water tank \u2013 minimum 300 gallons (1,200 L)\nFire pump \u2013 minimum 1,000 gpm (4,000 L/min)\nSupply and attack hose \u2013 at least 30 ft\u00b3 of storage for 2\u00bd-inch (65 mm) or larger hose, plus 3.5 ft\u00b3 of storage for 1\u00bd-inch (38 mm) or larger preconnect hose\nGround ladders \u2013 minimum 85 feet (25 m)\nAerial device or elevated platform \u2013 must meet NFPA 1900 requirements"
+    },
+    {
+      "id": "c15-041",
+      "front": "What materials are commonly used for hydraulic lines in aerial devices?",
+      "back": "Steel tubing and aircraft-type, steel-braided hose."
+    },
+    {
+      "id": "c15-042",
+      "front": "How strong must hydraulic hoses be rated in aerial devices?",
+      "back": "At least four times greater than normal operating pressure."
+    },
+    {
+      "id": "c15-043",
+      "front": "What do check valves (pilot valves) do in a hydraulic system?",
+      "back": "They prevent hydraulic fluid from flowing backward through a component, and serve as a safety feature if a leak develops."
+    },
+    {
+      "id": "c15-044",
+      "front": "What is the purpose of relief valves in a hydraulic system?",
+      "back": "To limit system pressure and prevent damage from over-pressurization."
+    },
+    {
+      "id": "c15-045",
+      "front": "What is the function of actuator valves in a hydraulic system?",
+      "back": "They direct and control the power in the system by flowing fluid to move the device\u2019s mechanical parts, converting fluid power back into mechanical force."
+    },
+    {
+      "id": "c15-046",
+      "front": "What types of actuator valves are commonly used in aerial devices?",
+      "back": "Stacked valves and proportional directional control valves."
+    },
+    {
+      "id": "c15-047",
+      "front": "What does \u201cstacked valves\u201d mean in a hydraulic system?",
+      "back": "Multiple valves grouped together in a common housing, such as those used for stabilizer movement."
+    },
+    {
+      "id": "c15-048",
+      "front": "What are counterbalance (holding) valves and where are they located?",
+      "back": "Valves located on the outside of each cylinder housing that receive pressurized fluid from the actuator valve and control fluid movement."
+    },
+    {
+      "id": "c15-049",
+      "front": "What is the function of counterbalance (holding) valves?",
+      "back": "They do not allow fluid to leave a cylinder until it reaches a preset cracking pressure, stopping unwanted movement so the cylinder stays in position until moved by the operator."
+    },
+    {
+      "id": "c15-050",
+      "front": "How much hydraulic fluid can aerial hydraulic systems require?",
+      "back": "As much as 48 gallons (190 L) or more."
+    },
+    {
+      "id": "c15-051",
+      "front": "How are most aerial device fly sections extended and retracted?",
+      "back": "By a system of cables and pulleys (sheaves) connected through an extension cylinder."
+    },
+    {
+      "id": "c15-052",
+      "front": "What type of cables are used in aerial device extension systems?",
+      "back": "Aircraft-quality cables made with a strong steel core, commonly called plow steel."
+    },
+    {
+      "id": "c15-053",
+      "front": "Why are aircraft-quality (plow steel) cables used in aerial devices?",
+      "back": "Because they resist abrasion and work especially well for cable applications, and are built stronger than necessary for normal use."
+    },
+    {
+      "id": "c15-054",
+      "front": "What determines the amount of force exerted by a hydraulic system?",
+      "back": "The hydraulic system pressure and the piston surface area."
+    },
+    {
+      "id": "c15-055",
+      "front": "How does piston size affect force in a hydraulic system?",
+      "back": "The larger the piston area, the more upward force is produced."
+    },
+    {
+      "id": "c15-056",
+      "front": "What is the normal hydraulic pressure range for aerial hoisting cylinders?",
+      "back": "850 to 3,000 psi (5,950 to 21,000 kPa)."
+    },
+    {
+      "id": "c15-057",
+      "front": "What is the purpose of pre-piped aerial ladder waterways?",
+      "back": "To eliminate the need to lay hose up the ladder to a master stream nozzle."
+    },
+    {
+      "id": "c15-058",
+      "front": "What are the two types of pre-piped aerial ladder waterway systems?",
+      "back": "Bed ladder systems and telescoping waterway systems."
+    },
+    {
+      "id": "c15-059",
+      "front": "Which type of pre-piped aerial ladder waterway system is most common?",
+      "back": "Telescoping waterway systems."
+    },
+    {
+      "id": "c15-060",
+      "front": "Which type of aerial devices commonly use bed ladder pipes?",
+      "back": "Older aerial devices."
+    },
+    {
+      "id": "c15-061",
+      "front": "What is a bed ladder pipe?",
+      "back": "A section of pipe attached to the underside of the bed (base) section of the aerial ladder."
+    },
+    {
+      "id": "c15-062",
+      "front": "What is the typical diameter of a bed ladder pipe?",
+      "back": "3 or 3\u00bd inches (77 or 90 mm)."
+    },
+    {
+      "id": "c15-063",
+      "front": "What is a telescoping waterway system on an aerial ladder?",
+      "back": "A waterway that extends toward the top of the ladder as the ladder extends."
+    },
+    {
+      "id": "c15-064",
+      "front": "How is piping arranged on aerial ladders shorter than 110 feet (34 m) that use a telescoping waterway system?",
+      "back": "The piping extends directly to the tip of the fly section."
+    },
+    {
+      "id": "c15-065",
+      "front": "How does piping diameter change in a telescoping waterway system?",
+      "back": "It decreases in diameter toward the fly section, with the largest attached to the bed section and the smallest attached to the fly section."
+    },
+    {
+      "id": "c15-066",
+      "front": "What materials are telescoping waterway pipes typically made of?",
+      "back": "Aluminum or other metal."
+    },
+    {
+      "id": "c15-067",
+      "front": "What is the minimum internal diameter of telescoping waterway piping?",
+      "back": "Generally at least 4 inches (100 mm)."
+    },
+    {
+      "id": "c15-068",
+      "front": "What is a pinnable telescoping waterway system?",
+      "back": "A system that allows the operator to secure or pin the master stream monitor to two locations along the aerial device."
+    },
+    {
+      "id": "c15-069",
+      "front": "What are the two pin locations in a pinnable telescoping waterway system?",
+      "back": "The tip of the last fly section (water tower mode) or the next lower fly section (rescue mode)."
+    },
+    {
+      "id": "c15-070",
+      "front": "Why is the rescue mode position used in a pinnable telescoping waterway system?",
+      "back": "So the monitor does not interfere with placement of the tip when operating in areas with restricted clearance."
+    },
+    {
+      "id": "c15-071",
+      "front": "How do elevating platform waterway systems differ from aerial ladder waterway systems?",
+      "back": "The nozzle is located in the platform, rather than at the end of the ladder."
+    },
+    {
+      "id": "c15-072",
+      "front": "Why do elevating platform waterway systems use larger piping?",
+      "back": "Because platforms have greater load capacities, allowing piping that permits flows up to 2,000 gpm (8,000 L/min) on some models."
+    },
+    {
+      "id": "c15-073",
+      "front": "Why must pre-piped monitors be anchored before charging with water?",
+      "back": "Because if not securely anchored, the pressure can cause the waterway to extend rapidly and launch pipe sections and the monitor through the air."
+    },
+    {
+      "id": "c15-074",
+      "front": "What must be ensured before changing the pin location on a waterway system?",
+      "back": "There must be no pressure in the waterway."
+    },
+    {
+      "id": "c15-075",
+      "front": "Where is a detachable ladder pipe typically controlled on an aerial ladder?",
+      "back": "At the tip of the ladder by a firefighter, though it can also be controlled with ropes."
+    },
+    {
+      "id": "c15-076",
+      "front": "What flow range typically defines a detachable ladder pipe on an aerial ladder?",
+      "back": "Typically less than 750 gpm (3,000 L/min)."
+    },
+    {
+      "id": "c15-077",
+      "front": "What is the typical size and placement of a detachable hoseline for a ladder pipe on an aerial ladder?",
+      "back": "A single 3 or 3\u00bd inch (77 or 90 mm) hoseline running directly up the center of the ladder rungs; it must be attached before the ladder is elevated."
+    },
+    {
+      "id": "c15-078",
+      "front": "Why should a ladder pipe hoseline run down the center of the ladder rungs?",
+      "back": "Because placement on either side of the center causes unnecessary torsional stress on the aerial ladder."
+    },
+    {
+      "id": "c15-079",
+      "front": "How should the hoseline be secured on an aerial ladder?",
+      "back": "Using hose straps to secure it in place."
+    },
+    {
+      "id": "c15-080",
+      "front": "What does NFPA 1989 establish requirements for?",
+      "back": "The quality of the air in breathing air systems."
+    },
+    {
+      "id": "c15-081",
+      "front": "What testing does NFPA 1910 require for breathing air systems?",
+      "back": "An annual testing requirement for the breathing air system and the quality of the stored air."
+    },
+    {
+      "id": "c15-082",
+      "front": "What is the function of an inverter on fire apparatus?",
+      "back": "It works as a step-up transformer that converts the vehicle\u2019s 12 or 24 volt DC into 110 or 220 volt AC power."
+    },
+    {
+      "id": "c15-083",
+      "front": "What is an advantage of using an inverter on fire apparatus?",
+      "back": "Efficient operation with low or nonexistent noise."
+    },
+    {
+      "id": "c15-084",
+      "front": "What is a disadvantage of inverters on fire apparatus?",
+      "back": "They have small capacity and limited mobility from the vehicle."
+    },
+    {
+      "id": "c15-085",
+      "front": "What voltage capacities do portable generators typically provide?",
+      "back": "110 and/or 220 volts."
+    },
+    {
+      "id": "c15-086",
+      "front": "What are portable generators typically powered by?",
+      "back": "Gasoline or diesel engines."
+    },
+    {
+      "id": "c15-087",
+      "front": "What is the primary advantage of portable generators?",
+      "back": "They can be carried to a remote location where electric power is needed in an area not accessible to the vehicle-mounted tools."
+    },
+    {
+      "id": "c15-088",
+      "front": "What is a key advantage of vehicle-mounted generators over portable generators?",
+      "back": "They usually have a larger electric-power capacity."
+    },
+    {
+      "id": "c15-089",
+      "front": "What additional function do vehicle-mounted generators provide besides powering portable equipment?",
+      "back": "They provide power for scene lighting."
+    },
+    {
+      "id": "c15-090",
+      "front": "What voltage capacities do vehicle-mounted power sources usually provide?",
+      "back": "110 and 220 volts."
+    },
+    {
+      "id": "c15-091",
+      "front": "What is a disadvantage of some vehicle-mounted generators powered by separate engines?",
+      "back": "They can be noisy and hinder communications."
+    },
+    {
+      "id": "c15-092",
+      "front": "What is the maximum recommended length for electrical power cords?",
+      "back": "They should not exceed 200 feet (60 m) per reel or cord."
+    },
+    {
+      "id": "c15-093",
+      "front": "How do hydraulic hose distances of 100 feet (30 m) or more affect hydraulic tool operation?",
+      "back": "They may have a negative effect on tool operation."
+    },
+    {
+      "id": "c15-094",
+      "front": "What does NFPA 1900 provide regarding equipment on aerial apparatus?",
+      "back": "A list of the minimum equipment that aerial apparatus should carry; departments may carry more."
+    },
+    {
+      "id": "c15-095",
+      "front": "What does NFPA 1900 require regarding ladder belts on aerial apparatus?",
+      "back": "Aerial apparatus must be equipped with at least four ladder belts."
+    },
+    {
+      "id": "c15-096",
+      "front": "Who dictates the variety of ground ladders carried on aerial apparatus?",
+      "back": "NFPA 1900, the AHJ, or the insurance industry. NFPA 1900 establishes the ladder complement based on how the apparatus will operate."
+    },
+    {
+      "id": "c15-097",
+      "front": "Who determines the length of each ground ladder on aerial apparatus?",
+      "back": "Each fire department, based on local needs."
+    },
+    {
+      "id": "c15-098",
+      "front": "What types of ladders must be included in the ladder complement according to NFPA 1900?",
+      "back": "At least:\nAttic ladders\nRoof ladders\nExtension ladders"
+    },
+    {
+      "id": "c15-099",
+      "front": "Why do many fire departments carry a 40-foot (12 m) or longer extension ladder?",
+      "back": "To reach fourth- or fifth-story windows not accessible with the main aerial device; these ladders are often referred to as Bangor ladders."
+    },
+    {
+      "id": "c15-100",
+      "front": "How are long extension (Bangor) ladders stabilized during fire service use?",
+      "back": "Using staypoles (also called tormentors) for stability and leverage while firefighters raise the ladder."
+    },
+    {
+      "id": "c15-101",
+      "front": "How is an aerial apparatus equipped?",
+      "back": "With an aerial device (ladder or platform), stabilizers, hydraulic system, waterway system, and necessary equipment/tools."
+    },
+    {
+      "id": "c15-102",
+      "front": "What are the three basic categories of aerial devices mounted on fire apparatus?",
+      "back": "Aerial ladders, elevating platforms, and water towers."
+    },
+    {
+      "id": "c15-103",
+      "front": "What is a torque box (structural role)?",
+      "back": "The rigid support frame of the aerial device, made of heavy structural members that extend from the turntable bearing and distribute stress to the apparatus."
+    },
+    {
+      "id": "c15-104",
+      "front": "According to NFPA 1900, how is an aerial ladder sectioned?",
+      "back": "It consists of a bed (base) section and one or more fly sections that extend beyond it; at the tip there may be a short, easily replaceable tip section. (Confirm the exact answer your instructor expects.)"
+    },
+    {
+      "id": "c15-105",
+      "front": "What is the purpose of elevating platforms?",
+      "back": "To provide a stable platform for firefighters to perform rescue, ventilation, and master stream operations."
+    },
+    {
+      "id": "c15-106",
+      "front": "How does a hydraulic system work on an aerial apparatus?",
+      "back": "By using pressurized fluid to move mechanical components such as cylinders and valves."
+    },
+    {
+      "id": "c15-107",
+      "front": "What is a power take-off (PTO)?",
+      "back": "A unit attached to the chassis drive train that supplies mechanical power to operate auxiliary equipment such as hydraulic pumps."
+    },
+    {
+      "id": "c15-108",
+      "front": "What is the function of an aerial apparatus stabilizer?",
+      "back": "To transfer the apparatus\u2019s weight off the suspension and wheels onto the stabilizers, widening the footprint and preventing the apparatus from tipping during operation."
+    },
+    {
+      "id": "c15-109",
+      "front": "What are leveling cylinders?",
+      "back": "Hydraulic cylinders (or motors) that keep an elevating platform\u2019s floor level as the aerial device moves."
+    },
+    {
+      "id": "c15-110",
+      "front": "Where are aerial device control stations typically located?",
+      "back": "At the turntable (the primary station, often called the pedestal), at the tip, and sometimes at the pump panel or in the platform."
+    },
+    {
+      "id": "c15-111",
+      "front": "What do aerial switches and communication devices allow operators to do?",
+      "back": "Control aerial functions and communicate between operators and crew members."
+    },
+    {
+      "id": "c15-112",
+      "front": "What are aerial safety indicators?",
+      "back": "Devices that alert operators to unsafe conditions such as overload or improper positioning."
+    },
+    {
+      "id": "c15-113",
+      "front": "What is an interlock on an aerial apparatus?",
+      "back": "A safety device that uses signals from mechanical limits, switches, or sensors to prevent certain operations unless specific conditions are met."
+    },
+    {
+      "id": "c15-114",
+      "front": "What is a fixed breathing air system?",
+      "back": "A system that supplies breathable air to firefighters operating on the aerial device without needing a full SCBA."
+    },
+    {
+      "id": "c15-115",
+      "front": "What are the characteristics of an aerial apparatus portable generator?",
+      "back": "It is portable, powered by gasoline or diesel, provides 110 and/or 220 volts, and can be carried to remote locations."
+    },
+    {
+      "id": "c15-116",
+      "front": "What are the characteristics of a vehicle-mounted generator?",
+      "back": "It is permanently mounted, provides larger power capacity (110 and 220 volts), supplies scene lighting, and can be noisy if powered by a separate engine."
+    },
+    {
+      "id": "c15-117",
+      "front": "What are the differences between portable and fixed lights?",
+      "back": "Portable lights can be moved to where fixed lighting cannot reach, while fixed lights are mounted on telescoping poles/booms for overall scene illumination."
+    },
+    {
+      "id": "c15-118",
+      "front": "How are electrical power cords stored on apparatus?",
+      "back": "In coils, on portable reels, or on fixed automatic or power rewind reels."
+    },
+    {
+      "id": "c15-119",
+      "front": "What is a ladder belt?",
+      "back": "A Class I harness used to secure a firefighter in position on a ladder to prevent falling."
+    },
+    {
+      "id": "c15-120",
+      "front": "In what situations do fire departments use ground ladders?",
+      "back": "When the main aerial device cannot reach a portion of the building, when scene responders need additional ladders, and when the scene only requires ground ladders."
+    },
+    {
+      "id": "c15-121",
+      "front": "What forcible entry tools are commonly carried on aerial apparatus?",
+      "back": "Tools such as axes, Halligan tools, pike poles, saws, sledgehammers, and hooks."
+    },
+    {
+      "id": "c15-122",
+      "front": "What is an actuator valve?",
+      "back": "A valve that controls the flow of hydraulic oil from an aerial apparatus hydraulic system to move the device\u2019s mechanical parts."
+    },
+    {
+      "id": "c15-123",
+      "front": "What are base rails?",
+      "back": "The lower chords of the aerial ladder to which rungs, trusses, and other portions of the ladder are attached. Also known as beams."
+    },
+    {
+      "id": "c15-124",
+      "front": "What is a beam in an aerial ladder?",
+      "back": "The main structural member that supports the rungs or rung blocks. Also known as a rail or side rail."
+    },
+    {
+      "id": "c15-125",
+      "front": "What is a bedded position?",
+      "back": "An extension ladder with the fly section fully retracted."
+    },
+    {
+      "id": "c15-126",
+      "front": "What is a bed ladder pipe (key term)?",
+      "back": "A non-telescoping section of pipe attached to the underside of the bed section of the aerial ladder for deploying an elevated master stream."
+    },
+    {
+      "id": "c15-127",
+      "front": "What is a bed section?",
+      "back": "The bottom section of an extension ladder (base section)."
+    },
+    {
+      "id": "c15-128",
+      "front": "What is box-beam construction?",
+      "back": "A construction method for aerial booms consisting of four sides welded together to form a box shape with a hollow center."
+    },
+    {
+      "id": "c15-129",
+      "front": "What are counterbalance valves?",
+      "back": "Valves designed to prevent unintentional or undesirable motion of an aerial device from its desired position."
+    },
+    {
+      "id": "c15-130",
+      "front": "What is a deadman switch?",
+      "back": "A momentary switch located below or on the aerial device control pedestal that must be depressed to operate aerial device controls."
+    },
+    {
+      "id": "c15-131",
+      "front": "What is an emergency power unit (EPU)?",
+      "back": "A momentary switch on an aerial apparatus that activates a backup hydraulic pump if the main hydraulic pump fails."
+    },
+    {
+      "id": "c15-132",
+      "front": "What is a huck bolt?",
+      "back": "A mechanically applied rivet used in the construction of some aerial devices; it can only be removed by drilling."
+    },
+    {
+      "id": "c15-133",
+      "front": "What is an inclinometer?",
+      "back": "An instrument that measures the angle at which a vessel or apparatus is leaning to one side or the other."
+    },
+    {
+      "id": "c15-134",
+      "front": "What is ironing?",
+      "back": "Flattening deformation of the aerial device base rails caused by metal-to-metal contact as the device is extended and retracted."
+    },
+    {
+      "id": "c15-135",
+      "front": "What is K-bracing?",
+      "back": "A common type of truss used in aerial ladder construction in which the vertical truss members resemble the letter K."
+    },
+    {
+      "id": "c15-136",
+      "front": "What is a kickplate?",
+      "back": "A 4-inch (100 mm) metal plate around the bottom edge of a platform rail or elevated walkway to prevent slipping from the platform. Also known as a footplate."
+    },
+    {
+      "id": "c15-137",
+      "front": "What is a level chart?",
+      "back": "A chart provided on an aerial apparatus to help the D/O determine a tip load reduction based on level readings."
+    },
+    {
+      "id": "c15-138",
+      "front": "What is line voltage?",
+      "back": "Standard voltage (110V AC) that supplies power to equipment on fire apparatus."
+    },
+    {
+      "id": "c15-139",
+      "front": "What is a load chart?",
+      "back": "A graphical or tabular description of the load that can be distributed on an aerial device based on factors such as extension, elevation, stabilizer set-up, wind, water flow, and ice load."
+    },
+    {
+      "id": "c15-140",
+      "front": "What is the operational envelope (key term)?",
+      "back": "A concept referring to the safe tip load capacities for an aerial device; can also refer to a high-tech system used to monitor loads."
+    },
+    {
+      "id": "c15-141",
+      "front": "What is a quint?",
+      "back": "A fire apparatus that serves as both an engine and a ladder truck, equipped with a fire pump, water tank, ground ladders, hose bed, and aerial device."
+    },
+    {
+      "id": "c15-142",
+      "front": "What is rescue mode?",
+      "back": "Aerial apparatus positioning that allows master stream placement away from the tip, granting clear access or egress for firefighters or rescue."
+    },
+    {
+      "id": "c15-143",
+      "front": "What is a selector valve?",
+      "back": "A three-way valve that directs oil to either the stabilizer control valves or the aerial device control valves. Also known as a diverter or transfer valve."
+    },
+    {
+      "id": "c15-144",
+      "front": "What is a slide in an aerial device?",
+      "back": "A component that facilitates the extension and retraction of the aerial device."
+    },
+    {
+      "id": "c15-145",
+      "front": "What is a slope level indicator?",
+      "back": "An aerial safety indicator that reads the side-to-side or lateral angle of the apparatus after stabilization and indicates whether the reading is safe."
+    },
+    {
+      "id": "c15-146",
+      "front": "What is a stabilizer?",
+      "back": "A device that transfers the center of gravity of an apparatus and prevents it from tipping as the aerial device, hydraulic lifting boom, gin pole, or A-frame is extended away from the centerline of the chassis. Also known as an outrigger or stabilizing jack."
+    },
+    {
+      "id": "c15-147",
+      "front": "What are stacked valves?",
+      "back": "A group of actuator valves in a common housing, such as those used for all stabilizer movement on one aerial device."
+    },
+    {
+      "id": "c15-148",
+      "front": "What is a telescoping aerial platform?",
+      "back": "An elevating platform with piping systems and nozzles for elevated master stream operations; these are not meant to be climbed and include only a small emergency escape ladder."
+    },
+    {
+      "id": "c15-149",
+      "front": "What is a tillered trailer?",
+      "back": "A trailer equipped with steerable rear wheels used on aerial ladder apparatus."
+    },
+    {
+      "id": "c15-150",
+      "front": "What are top rails?",
+      "back": "Rails located from the base of the aerial to the tip that make up the structural component of the aerial device."
+    },
+    {
+      "id": "c15-151",
+      "front": "What is a torque box (key-term definition)?",
+      "back": "The structural housing that contains the rotational system for the aerial device between the apparatus chassis frame rails and the turntable."
+    },
+    {
+      "id": "c15-152",
+      "front": "What are torque seals?",
+      "back": "Seals placed on aerial cable nuts to assist the D/O with visual checks for loosening."
+    },
+    {
+      "id": "c15-153",
+      "front": "What is torsional stress?",
+      "back": "A twisting action or an applied force resulting in a rotational twist."
+    },
+    {
+      "id": "c15-154",
+      "front": "What is a trunnion?",
+      "back": "The pivoting point at the end of the piston rod in a hydraulic cylinder, used to anchor the cylinder to the aerial device or turntable."
+    },
+    {
+      "id": "c15-155",
+      "front": "What is a truss?",
+      "back": "Beams consisting of one tensile chord, one compression chord, and truss blocks or spaces between the two."
+    },
+    {
+      "id": "c15-156",
+      "front": "What is tubular truss-beam construction?",
+      "back": "A design similar to the truss construction of aerial ladders in which tubular steel is welded to form a box shape, using a cantilever or triangular truss design."
+    },
+    {
+      "id": "c15-157",
+      "front": "What is a water tower (key term)?",
+      "back": "An aerial device used primarily for deploying an elevated master stream; not generally intended for climbing. Also known as an elevating master stream device."
+    },
+    {
+      "id": "c15-158",
+      "front": "What is a wire-actuated encoder?",
+      "back": "A device that tracks the position of hydraulic cylinders using a retracting cable."
+    },
+    {
+      "id": "c15-159",
+      "front": "What is the turntable on an aerial apparatus?",
+      "back": "The rotational structural component of the aerial device that provides continuous rotation on a horizontal plane; the aerial device fastens to it and it operates on large ball bearings."
+    },
+    {
+      "id": "c15-160",
+      "front": "What is the pedestal on an aerial apparatus?",
+      "back": "The lower control station that appears on the turntable of most aerial apparatus, from which the aerial device is operated."
+    },
+    {
+      "id": "c15-161",
+      "front": "What are the two most common materials used for aerial ladders?",
+      "back": "Heat-treated steel and aluminum alloys."
+    },
+    {
+      "id": "c15-162",
+      "front": "By how much do aerial ladder tip-load ratings increase, and what is a common example set of ratings?",
+      "back": "Tip load ratings increase in increments of 250 lb (110 kg). Common ratings include 500 lb (227 kg), and in some instances 750 and 1,000 lb (340 and 450 kg)."
+    },
+    {
+      "id": "c15-163",
+      "front": "When a mounted water delivery system is used, at what angle must the minimum tip load be maintained while discharging water?",
+      "back": "The minimum tip load must be maintained with the aerial ladder raised to a 45 degree angle while discharging water with the nozzle in any operating position."
+    },
+    {
+      "id": "c15-164",
+      "front": "What is the minimum height NFPA 1900 requires for the top rails of an aluminum aerial ladder?",
+      "back": "A minimum height of 12 inches (300 mm)."
+    },
+    {
+      "id": "c15-165",
+      "front": "What is the fully extended (working) length range for aerial ladders made in North America, and how is working height measured?",
+      "back": "The working length ranges from 50 to over 100 feet (15 to 30 m). Working height is measured from the ground to the highest ladder rung with the ladder at maximum elevation and extension."
+    },
+    {
+      "id": "c15-166",
+      "front": "What are the three types of elevating platform aerial devices?",
+      "back": "Aerial ladder platforms, telescoping aerial platforms, and articulating aerial platforms."
+    },
+    {
+      "id": "c15-167",
+      "front": "What two construction methods are used to build telescoping aerial platforms?",
+      "back": "Box-beam construction and tubular truss-beam construction."
+    },
+    {
+      "id": "c15-168",
+      "front": "What pressure range does hydraulic fluid typically operate under in an aerial system, and what type of oil is it?",
+      "back": "Hydraulic fluid is typically a mineral-base oil, practically incompressible, and is usually under pressures of 3,500 psi (24,500 kPa)."
+    },
+    {
+      "id": "c15-169",
+      "front": "What does the selector (transfer/diverter) valve do?",
+      "back": "It is a three-way valve that directs fluid either to the stabilizer control valves or to the aerial device control valves, acting as a safety feature so the two systems cannot operate at the same time."
+    },
+    {
+      "id": "c15-170",
+      "front": "What is the difference between a deadman switch and an emergency stop switch?",
+      "back": "A deadman switch is a momentary switch that must be activated to enable some or all aerial controls. An emergency stop switch, located at each control station, immediately stops all aerial device movement; the primary control station switch overrides the switch in a platform."
+    },
+    {
+      "id": "c15-171",
+      "front": "What does the grade level indicator read, versus the slope level indicator?",
+      "back": "The grade level indicator reads the front-to-back (longitudinal) angle of the apparatus after stabilization. The slope level indicator reads the side-to-side (lateral) angle."
+    },
+    {
+      "id": "c15-172",
+      "front": "What is the rotation interlock (short-jack) feature?",
+      "back": "A feature that prevents the aerial device from rotating over the non-stabilized side of the apparatus when the stabilizers on that side do not extend fully."
+    },
+    {
+      "id": "c15-173",
+      "front": "How many degrees of rotation do clockwise/counterclockwise rotation emergency overrides typically allow past the point where the system indicates the stabilizers are not fully deployed?",
+      "back": "Approximately 5 degrees."
+    },
+    {
+      "id": "c15-174",
+      "front": "What type of current does the emergency power unit (EPU)/auxiliary pump typically run on?",
+      "back": "It is typically a 12 volt direct current (DC) pump connected directly to the vehicle\u2019s battery; some run on 110 volt AC power or a small internal combustion engine."
+    },
+    {
+      "id": "c15-175",
+      "front": "What is 'ironing' and what causes it?",
+      "back": "Ironing is metal-to-metal contact in the aerial device base rails system that occurs when slides, glides, or rollers fail, resulting in flattening damage to the rails."
+    },
+    {
+      "id": "c15-176",
+      "front": "What is a hoisting cylinder (elevating/lift cylinder) on an aerial apparatus?",
+      "back": "A hydraulic cylinder used to raise and lower the aerial device; it is anchored to the aerial device or turntable by a trunnion."
+    },
+    {
+      "id": "c15-177",
+      "front": "What NFPA 1900 quint requirement covers supply and attack hose storage?",
+      "back": "A minimum of 30 ft\u00b3 (1 m\u00b3) of storage for 2\u00bd-inch (65 mm) or larger hose, and 3.5 ft\u00b3 (0.12 m\u00b3) of storage for 1\u00bd-inch (38 mm) or larger preconnect hose."
+    },
+    {
+      "id": "c15-178",
+      "front": "What is a tractor-drawn aerial (TDA), and who steers the rear wheels?",
+      "back": "A tractor-drawn aerial (also called a tiller truck) is an aerial ladder apparatus consisting of a tractor unit and trailer that contains the aerial ladder, ground ladders, and equipment. A tiller operator (tillerman) steers the rear wheels of the trailer independently."
+    }
+  ]
+}

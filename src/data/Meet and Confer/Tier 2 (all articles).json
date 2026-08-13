@@ -1,0 +1,351 @@
+{
+  "id": "mc-tier2",
+  "title": "Meet and Confer Agreement \u2014 Tier 2 Deck",
+  "bookTitle": "Meet and Confer Agreement",
+  "chapterTitle": "Tier 2 (all articles)",
+  "cards": [
+    {
+      "id": "bfd-mc-001",
+      "front": "What does 'Administrative Division' refer to in the Agreement?",
+      "back": "Sworn fire department personnel assigned to a forty (40) hour work schedule, including administratively assigned or tested Firefighters, Operators, Lieutenants, Assistant Chiefs, and Deputy Chiefs.",
+      "tier": 2,
+      "article": "Article VI \u2014 Management Rights"
+    },
+    {
+      "id": "bfd-mc-002",
+      "front": "What does 'Operations Division' refer to?",
+      "back": "Sworn firefighting personnel assigned to fire suppression and emergency medical services duties based on a fifty-six (56) hour work schedule, including any future separation of firefighting and EMS roles.",
+      "tier": 2,
+      "article": "Definitions & General"
+    },
+    {
+      "id": "bfd-mc-008",
+      "front": "What is the stated purpose of the Meet and Confer Agreement?",
+      "back": "To achieve and maintain harmonious relations between the City and the Association related to working conditions and other conditions of employment, as provided in Texas Local Government Code Subchapter C, Sections 142.101 et seq., without denying local control by the City.",
+      "tier": 2,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-010",
+      "front": "Who is excluded from the bargaining unit under Article II?",
+      "back": "The Department Head and employees of the Bryan Fire Department exempt under Section 142.108(b) of the Texas Local Government Code.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-016",
+      "front": "How many authorized positions exist immediately below Department Head, and what are they called?",
+      "back": "Two (2) authorized positions: Deputy Fire Chief and Assistant Fire Chief.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-020",
+      "front": "Within how many days must appointed positions be reviewed after a change of Department Head?",
+      "back": "One-hundred eighty (180) days from the change in Department Head.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-021",
+      "front": "How many Fire Specialist positions may exist, and what is their term length?",
+      "back": "Up to five (5) assigned positions, serving a one-year term, reviewed annually for extension or until the special assignment is completed.",
+      "tier": 2,
+      "article": "Article VI \u2014 Management Rights"
+    },
+    {
+      "id": "bfd-mc-023",
+      "front": "What is the wage rate cap for a Fire Specialist position?",
+      "back": "Wages are set at the rate of the Civil Service Rank directly above the position held prior to assignment, not to exceed the Battalion Chief rate.",
+      "tier": 2,
+      "article": "Article VI \u2014 Management Rights"
+    },
+    {
+      "id": "bfd-mc-025",
+      "front": "How far in advance must the Association request permission for special meetings on Fire Department property?",
+      "back": "Seventy-two (72) hours prior to the meeting, in writing from the Department Head.",
+      "tier": 2,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-026",
+      "front": "How far in advance must Association business leave be requested?",
+      "back": "Forty-eight (48) hours in advance, in writing to the Association President for consideration by the Department Head or designee.",
+      "tier": 2,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-029",
+      "front": "What is the maximum age at which a person may be certified eligible for a beginning Firefighter position?",
+      "back": "Age 40; a person may not be hired as a Firefighter if the person is age 41 or older on the date of hire.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-030",
+      "front": "What three components make up the beginning-position hiring system?",
+      "back": "A Written Examination (with additional points if applicable), an Oral Interview Board, and a final decision by the Department Head.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-034",
+      "front": "How many points are added for holding both a TCFP Basic (or above) Structure Fire Suppression Certification and a Paramedic Certification?",
+      "back": "Five (5) points.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-035",
+      "front": "How many points are added for holding a Paramedic Certification or license alone?",
+      "back": "Three (3) points.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-036",
+      "front": "How many points are added for holding a TCFP Basic (or above) Structure Fire Suppression Certification and an EMT-Basic Certification?",
+      "back": "Three (3) points.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-040",
+      "front": "How many members make up the Oral Interview Board?",
+      "back": "Seven (7) Board members approved by the Department Head or designee.",
+      "tier": 2,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-042",
+      "front": "What are the ten (10) rating categories used by the Oral Interview Board?",
+      "back": "Decision Making; Problem Analysis/Solving; Technical/Professional Knowledge; Communication Skills; Interpersonal Skills; Appearance/Demeanor/Bearing; Judgment; Dependability; Self-Motivating; and Integrity/Work Ethic/Character.",
+      "tier": 2,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-043",
+      "front": "What score range must all Oral Interview Board members' scores fall within for each category?",
+      "back": "Within three (3) points of one another per category.",
+      "tier": 2,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-051",
+      "front": "How long does each hiring eligibility list remain in existence?",
+      "back": "One (1) year after the written examination, unless the list is exhausted before that time.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-054",
+      "front": "What two components make up the promotional system under Article XIII?",
+      "back": "A written examination and an Assessment Center component.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-056",
+      "front": "When are the source materials lists for promotional exams re-evaluated and published?",
+      "back": "Each January, or as needed, by the Department Head and the Civil Service Director.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-075",
+      "front": "Within how many months of separation must a former Firefighter submit a written request for reappointment?",
+      "back": "Twenty-four (24) months from the date of separation.",
+      "tier": 2,
+      "article": "Article XIV \u2014 Reappointment"
+    },
+    {
+      "id": "bfd-mc-076",
+      "front": "Who makes the final approval decision on a Firefighter's reappointment?",
+      "back": "The Department Head makes the recommendation, and the City Manager gives final approval.",
+      "tier": 2,
+      "article": "Article XIV \u2014 Reappointment"
+    },
+    {
+      "id": "bfd-mc-089",
+      "front": "Who has final approval of the Wellness and Fitness Program and its costs?",
+      "back": "The City Manager.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-095",
+      "front": "Within how many calendar days of knowing the facts must a Firefighter file a Step 1 grievance with the Association's Grievance Committee?",
+      "back": "Thirty (30) calendar days.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-096",
+      "front": "How many calendar days does the Grievance Committee have to determine if a grievance exists after receipt?",
+      "back": "Fifteen (15) calendar days.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-100",
+      "front": "If the parties cannot agree on an arbitrator, how many arbitrator names does the Human Resources Director request, and how is the final arbitrator selected?",
+      "back": "A list of seven (7) arbitrators from the American Arbitration Association or Federal Mediation and Conciliation Service; the parties alternate striking names, with the grieving party striking first, until one name remains.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-102",
+      "front": "Within how many calendar days must a notice of appeal of an arbitrator's decision be filed with the district court?",
+      "back": "Thirty (30) calendar days from the date of the arbitrator's decision.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-113",
+      "front": "What does the Grandfather Clause say about personnel employed before the Agreement's effective date?",
+      "back": "All personnel employed in relevant classifications prior to the effective date of this contract shall be considered to have met the qualifications listed for the Deputy/Assistant Fire Chief positions, for purposes of continued service and eligibility under the Agreement.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-117",
+      "front": "What is Step A of the appointment process for an interested, qualified member of the Fire Department?",
+      "back": "The member must request an interview by submitting a letter of intent and resume to the Department Head.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-118",
+      "front": "What is Step B of the appointment process, and who sits on the approval committee?",
+      "back": "The candidate must complete a formal interview and receive approval from a committee consisting of members from various City of Bryan departments chosen by the Department Head, and a member of the Association's Executive Board chosen by the Association and approved by the Department Head.",
+      "tier": 2,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-121",
+      "front": "When are bargaining unit members entitled to have an Association representative present?",
+      "back": "Pertaining to written reprimand, suspensions, or other disciplinary matters in any discussion or meeting with a Chief Officer, Fire Marshal, or other City Management member that may result in formal discipline under Chapter 143, after a notice of complaint has been served.",
+      "tier": 2,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-136",
+      "front": "What is the SECOND (secondary) tiebreaker if a tie still exists?",
+      "back": "The written examination scores, including additional points.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-137",
+      "front": "What is the THIRD (tertiary) tiebreaker if a tie still exists?",
+      "back": "The written examination raw scores, without additional points.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-140",
+      "front": "What is the SIXTH and final tiebreaker if a tie still exists after the quinary tiebreaker?",
+      "back": "The candidates are ranked in order by lot, as determined by the Civil Service Director.",
+      "tier": 2,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-143",
+      "front": "What happens if the Final Eligibility List from the certified applicant pool is exhausted or insufficient before its one-year duration?",
+      "back": "The Department Head shall process the next available certified applicant pool to create an additional certified Final Eligibility List.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-157",
+      "front": "For the promotions covered by Article XIII, what job classifications does the Assessment Center component apply to, in total?",
+      "back": "Fire Apparatus Operator, Fire Lieutenant, Deputy Fire Marshal Lieutenant, Fire Battalion Chief, Deputy Fire Marshal Battalion Chief, Assistant Chief, or Fire Marshal.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-158",
+      "front": "What is stated as the purpose/benefit of adding an Assessment Center component to the promotional process?",
+      "back": "It improves the selection process and provides candidates an opportunity to display skills and abilities that serve as additional indicators they will perform successfully in the position.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-159",
+      "front": "What must occur before the Parties select a consultant to administer the Assessment Center?",
+      "back": "The Parties shall, at a date set by the Department Head, convene prior to an Assessment Center process to provide input regarding the selection of a consultant to prepare and administer the Assessment Center portion.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-160",
+      "front": "How may the Parties amend the promotional process itself under Article XIII?",
+      "back": "The Parties may convene to amend the promotional process by mutual agreement, with approval from the Civil Service Commission.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-161",
+      "front": "Under Article XIII, what does the term 'written examination' specifically mean, and what does it exclude?",
+      "back": "It means the written examination provided for under Texas Local Government Code Chapter 143, and does NOT mean any written part of the Assessment Center.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-163",
+      "front": "If an active military candidate receives a minimum passing score on the written examination, what happens to the other candidates' testing requirement?",
+      "back": "The remaining candidates shall only be required to take the written portion of the promotional process (not the Assessment Center).",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-164",
+      "front": "If the active military candidate does NOT receive a minimum passing score, what happens to the other candidates who passed the written exam?",
+      "back": "They will be required to participate in the Assessment Center as otherwise required by the Article.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-166",
+      "front": "Does the invalidation of one question on the promotional written examination invalidate the entire exam?",
+      "back": "No; the invalidation of any question or any component of the written examination shall not invalidate the remainder of the written examination.",
+      "tier": 2,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-187",
+      "front": "Within how many calendar days must the Grievance Committee forward a copy of the notice of receipt of the grievance to the Department Head?",
+      "back": "Three (3) calendar days of receipt of the grievance.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-188",
+      "front": "If the Grievance Committee denies a Step 1 grievance, within how many calendar days must the grievant be notified?",
+      "back": "Five (5) calendar days of the day of the denial.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-191",
+      "front": "At Step 2, within how many calendar days of the Step 1 ruling must a valid grievance be submitted to the Department Head?",
+      "back": "Ten (10) calendar days of the Step 1 ruling, by hand-delivery and in writing.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-193",
+      "front": "Who strikes the first name when selecting an arbitrator from the list of seven?",
+      "back": "The grieving party strikes first, and the parties alternate striking names until only one remains, who then serves as the arbitrator.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-194",
+      "front": "Who pays for a transcript of grievance arbitration proceedings if one is requested?",
+      "back": "The party requesting the transcript shall pay for it, unless otherwise agreed to by the parties.",
+      "tier": 2,
+      "article": "Article XX \u2014 Grievances"
+    }
+  ]
+}

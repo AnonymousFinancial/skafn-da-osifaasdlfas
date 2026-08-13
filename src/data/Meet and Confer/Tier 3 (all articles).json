@@ -1,0 +1,716 @@
+{
+  "id": "mc-tier3",
+  "title": "Meet and Confer Agreement \u2014 Tier 3 Deck",
+  "bookTitle": "Meet and Confer Agreement",
+  "chapterTitle": "Tier 3 (all articles)",
+  "cards": [
+    {
+      "id": "bfd-mc-003",
+      "front": "What rank is a 'Company Officer' under the Agreement?",
+      "back": "One rank below Battalion Chief and one rank above Apparatus Operator; a Lieutenant's duties are interchangeable with the rank of Captain, found in comparable cities.",
+      "tier": 3,
+      "article": "Article XV \u2014 Comparable Cities"
+    },
+    {
+      "id": "bfd-mc-004",
+      "front": "Who is the 'Department Head'?",
+      "back": "The Fire Chief of the City of Bryan Fire Department, or an interim or acting Chief of the City of Bryan Fire Department.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-006",
+      "front": "What does 'Fire Marshal's Division' refer to?",
+      "back": "Sworn fire department personnel assigned to the organizational unit responsible for fire prevention, code enforcement, fire investigation, life safety education, and fire/life safety inspections.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-007",
+      "front": "Who are the 'Parties' to this Agreement?",
+      "back": "The City of Bryan and the Bryan Firefighters Association, IAFF, Local 1204, collectively; each is referred to individually as a 'Party'.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-009",
+      "front": "Under what resolution and date does the City recognize the Association as the sole bargaining agent?",
+      "back": "Resolution No. 3678, adopted by the Bryan City Council on September 13, 2016.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-012",
+      "front": "Does the Agreement take precedence over Civil Service law provisions?",
+      "back": "Yes, whenever the Agreement's provisions specifically address the same subject as Chapters 142 and 143 of the Texas Local Government Code or the Local Rules; all other provisions not in conflict remain in full force.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-013",
+      "front": "What protected characteristics are listed in the Non-Discrimination article?",
+      "back": "Sex, race, color, national origin, age, religion, disability, or any other characteristics protected by law.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-014",
+      "front": "Is an Employee required to join the Association?",
+      "back": "No; each Employee has the right of his/her own free will to choose whether or not to join the Association.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-015",
+      "front": "What does the No Strike Clause prohibit the Association from doing?",
+      "back": "Causing, counseling, or permitting members to strike, slow down, disrupt, impede, or otherwise impair the normal functions of the Department, or refusing to cross any picket line where it would interfere with employee duties.",
+      "tier": 3,
+      "article": "Article VI \u2014 Management Rights"
+    },
+    {
+      "id": "bfd-mc-017",
+      "front": "Where does the Assistant Fire Chief rank in the chain of command?",
+      "back": "Immediately above Battalion Chief and below Deputy Fire Chief.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-019",
+      "front": "What happens to a person appointed as Deputy/Assistant Fire Chief who voluntarily demotes or returns to their prior classification?",
+      "back": "They may voluntarily demote or return at any time to the classification from which they were promoted and retain all rights of seniority in the Department.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-022",
+      "front": "Does a Fire Specialist position come with a Civil Service Rank?",
+      "back": "No; these assigned positions do not come with a Civil Service Rank but carry a Special Assignment Classification, and no authorized Fire Department positions are eliminated to create it.",
+      "tier": 3,
+      "article": "Article VI \u2014 Management Rights"
+    },
+    {
+      "id": "bfd-mc-024",
+      "front": "How must dues deduction authorization be submitted to the City?",
+      "back": "On a Direct Deposit form supplied by the City's Finance Department, upon receipt of a proper signed authorization from an Association member and written approval by the Association.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-027",
+      "front": "By when each year must the Association review its policies and practices for public confidence?",
+      "back": "By the end of the first quarter of each calendar year.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-028",
+      "front": "To whom must Association funding requests be presented, except in Meet and Confer negotiation years?",
+      "back": "Exclusively to the Department Head, to ensure fiscal responsibility and compliance with budget constraints.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-038",
+      "front": "What happens if an applicant fails the Fitness and Task Proficiency Assessment?",
+      "back": "The applicant is disqualified from any further consideration in the hiring process.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-041",
+      "front": "What is the composition of the seven-member Oral Interview Board?",
+      "back": "One member from command staff, one active-duty member of any rank, one Battalion Chief, one Company Officer, one Apparatus Operator, one Firefighter, and one Executive Board Member of the Association selected by the Association.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-044",
+      "front": "What score range in a category is considered 'less suitable' for hiring?",
+      "back": "A score of 0 to 3 in any category.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-045",
+      "front": "What score range in a category is considered 'suitable' for hiring?",
+      "back": "A score of 4 to 7 in any category.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-046",
+      "front": "What score range in a category is considered 'more suitable' for hiring?",
+      "back": "A score of 8 to 10 in any category.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-047",
+      "front": "What is the total possible score range per Oral Interview Board member, and for all seven members combined?",
+      "back": "0 to 100 per Board member; when all seven members' scores are combined, the total ranges from 0 to 700.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-048",
+      "front": "What final combined score disqualifies an applicant from further consideration?",
+      "back": "Any applicant scoring below 400 is considered a failure and disqualified; scores from 400 to 700 are considered passing.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-052",
+      "front": "How long is the probationary period for all new hires or rehires?",
+      "back": "One (1) year, beginning when sworn in as a fully state-commissioned Bryan Firefighter.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-055",
+      "front": "For which positions does the promotional Assessment Center process apply?",
+      "back": "Fire Apparatus Operator, Fire Lieutenant, Deputy Fire Marshal Lieutenant, Fire Battalion Chief, Deputy Fire Marshal Battalion Chief, Assistant Chief, or Fire Marshal.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-064",
+      "front": "Through what day are Seniority Points calculated for a promotional candidate?",
+      "back": "At their accrued value through the day that the Assessment Center exercises are completed.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-065",
+      "front": "Under what condition may promotional candidates voluntarily waive the Assessment Center process?",
+      "back": "When the number of candidates who qualify after the written examination equals the number of positions available, and ALL candidates unanimously agree to waive using the City's 'Waiver of Right to Assessment Center Process' form.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-066",
+      "front": "May a promotional candidate appeal the scoring of the Assessment Center itself?",
+      "back": "No, except for fraud committed by an assessor.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-068",
+      "front": "What happens to a promotional eligibility list that already exists at the time this Agreement takes effect?",
+      "back": "It continues in effect until its exhaustion or expiration; any new list created under this Article takes effect upon the exhaustion or expiration of the existing list.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-072",
+      "front": "Under the Crossover Clause, what happens to an employee's rank if they return from the Administrative Division to the Operational Division?",
+      "back": "They return to the last operational rank or position previously held in the Operations Division, provided they remain qualified and in good standing for that position.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-073",
+      "front": "Under the Crossover Clause, may an employee retain an Administrative Division promotion when returning to Operations?",
+      "back": "Yes, if the promotion is no more than one rank above the last operational rank held; if promoted more than one rank above, the employee returns to the highest eligible operational rank not exceeding one level above the rank held in Operations.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-074",
+      "front": "As of what date do the Crossover Clause terms apply to employees newly assigned to the Administrative Division?",
+      "back": "On or after January 1, 2026.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-077",
+      "front": "Does a candidate for reappointment have priority over candidates on an eligibility list?",
+      "back": "Yes, a candidate for reappointment has priority over candidates on an eligibility list and may be appointed regardless of the availability of an eligibility list.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-078",
+      "front": "Does prior service count toward promotional eligibility for a reappointed Firefighter?",
+      "back": "No; prior service does not count toward service for promotional eligibility, though it may count for placement in the salary step system; it does not count for vacation eligibility and rate.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-080",
+      "front": "Which eight (8) cities are designated as comparable cities for the annual salary survey?",
+      "back": "Baytown, Carrollton, College Station, Georgetown, New Braunfels, Round Rock, San Marcos, and Sugar Land.",
+      "tier": 3,
+      "article": "Article XV \u2014 Comparable Cities"
+    },
+    {
+      "id": "bfd-mc-086",
+      "front": "During an emergency daily staffing shortage, who decides which apparatus goes 'out-of-service' and what is given priority?",
+      "back": "The Department Head or designee decides, giving priority to maintaining staffing for heavy apparatus, though the decision is at their discretion.",
+      "tier": 3,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-087",
+      "front": "What methods must be exhausted before an apparatus is allowed to fall below the staffing standard while in service?",
+      "back": "Reducing non-essential personnel, eliminating scheduling conflicts, and, up to, the recall of personnel.",
+      "tier": 3,
+      "article": "Article XVI \u2014 Staffing"
+    },
+    {
+      "id": "bfd-mc-088",
+      "front": "What national standards guide the Wellness and Fitness Initiative Program?",
+      "back": "The IAFC/IAFF Joint Labor Management Wellness Fitness Initiative, NFPA 1582 medical and physical requirements, and NFPA 1583 health-related fitness programs.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-091",
+      "front": "How often must the Health and Safety Committee meet?",
+      "back": "At least quarterly.",
+      "tier": 3,
+      "article": "Article XVIII \u2014 Health & Safety"
+    },
+    {
+      "id": "bfd-mc-092",
+      "front": "What does CPSE stand for and what does it involve?",
+      "back": "The Center for Public Safety Excellence; it is an all-hazard, continuous quality improvement model grounded in risk analysis and self-assessment for fire and emergency services accreditation.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-094",
+      "front": "How is a 'grievance' defined under the Agreement?",
+      "back": "Any dispute, claim, or complaint involving the interpretation, application, or alleged violation of any provision of the Agreement.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-097",
+      "front": "At Step 2, how many calendar days does the Department Head have to respond in writing after receiving a valid grievance?",
+      "back": "Fifteen (15) calendar days.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-099",
+      "front": "At Step 4, how many business days does the City Manager have to approve or deny a request for arbitration?",
+      "back": "Fifteen (15) business days.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-101",
+      "front": "Who bears the cost of the impartial arbitrator?",
+      "back": "The losing party bears the cost; if the decision is inconclusive, costs are shared equally.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-103",
+      "front": "How must official notices under the Agreement be served to the City or Association?",
+      "back": "By certified mail, return receipt requested, and/or by email to the designated addresses for the City and Association.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-104",
+      "front": "How may the Parties amend the Agreement?",
+      "back": "By mutual consent at any time during the term of the Agreement; amendments must be in writing, contain an effective date, be signed by authorized representatives, and be ratified in the same manner as the original Agreement.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-105",
+      "front": "What does the Prevailing Rights article protect?",
+      "back": "Rights, benefits, or perquisites presently covered by statutes, existing rules and regulations, or legitimate past practices with general and uniform applicability, except as expressly superseded by the Agreement.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-106",
+      "front": "What happens if a court finds one provision of the Agreement invalid?",
+      "back": "All other provisions remain in full force and effect for the duration of the Agreement; no portion fails merely because another portion is invalid.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-107",
+      "front": "What does the Complete Agreement Clause state?",
+      "back": "This Agreement constitutes the full and complete Agreement of the Parties, and there are no other agreements, oral or written, except as specified in the Agreement.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-108",
+      "front": "What is the term of this Agreement, and how does it become effective?",
+      "back": "It becomes effective upon ratification by the Association and passage of a Resolution approving it by Bryan City Council, and remains in full force until December 31, 2029, extendable until December 31, 2031.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-109",
+      "front": "By when must an initial meeting be held to discuss possibly extending the Agreement by two years?",
+      "back": "No later than June 1, 2029.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-110",
+      "front": "By when must a decision be reached on the two-year extension option?",
+      "back": "By September 30, 2029, to extend the agreement including City Council formal approval, or negotiations for a new agreement will move forward.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-111",
+      "front": "By when must the City and Association begin negotiations for a successor agreement?",
+      "back": "By June 1st of the final year of the Agreement, unless otherwise mutually agreed in writing.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-114",
+      "front": "In what area of qualification is prior service as a Company Officer within the Operations Division considered beneficial?",
+      "back": "Operational Experience \u2014 it is considered beneficial for its contribution to leadership development, incident management capabilities, and operational insight.",
+      "tier": 3,
+      "article": "Definitions & General"
+    },
+    {
+      "id": "bfd-mc-115",
+      "front": "What educational qualifications are encouraged for Deputy/Assistant Fire Chief candidates, and what degree levels may receive preference?",
+      "back": "Academic coursework or degree completion in fields relevant to fire service administration and strategic operations, such as fire science, public administration, or emergency management; preference may be given to candidates holding an associate's, bachelor's, or higher degree.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-116",
+      "front": "What certifying bodies are referenced for the Certifications qualification area?",
+      "back": "The Texas Commission on Fire Protection (TCFP) and/or the Texas Department of State Health Services (DSHS).",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-119",
+      "front": "What three specific organizations/funds may an Association member authorize deductions for, beyond regular dues?",
+      "back": "The Bryan Firefighters Association General Fund, the Bryan Firefighters Association Disaster & Relief Fund, and the Bryan Firefighters Association Emergency Assessment.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-120",
+      "front": "What must the City provide for the Association regarding bulletin boards?",
+      "back": "The City will allow space on an existing bulletin board or provide space in each station for the Association, limited to local, state, or national meeting announcements, legislative reports, safety bulletins, and other materials deemed appropriate at the Department Head's discretion.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-122",
+      "front": "What must the Association furnish for purposes of Association representation?",
+      "back": "A list of Association representatives and alternates on each shift, as well as the principal officers of the Association authorized to act as Association representatives.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-123",
+      "front": "What defines a 'non-certified or partially certified' applicant for the entrance examination?",
+      "back": "Individuals who, by the posted sign-up deadline for the entrance examination, do not possess or are not fully certified by the Texas Commission on Fire Protection (TCFP) as an active Firefighter and EMT-Basic.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-124",
+      "front": "What defines a 'certified' applicant for the entrance examination?",
+      "back": "Individuals who, by the posted sign-up deadline, are fully certified by TCFP as an active Firefighter and possess a minimum certification as an EMT-Basic.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-125",
+      "front": "Why does the Bryan Fire Department administer separate written entrance examinations for certified and non-certified applicants?",
+      "back": "This structure ensures applicants are evaluated according to their certification status at the time of testing, allows expedited hiring of certified personnel to meet immediate staffing needs, and maintains a pipeline of non-certified candidates for entry into the department's academy.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-126",
+      "front": "After the Department Head establishes an initial eligibility list, what is the next step for an applicant?",
+      "back": "The applicant proceeds through the Fitness and Task Proficiency Assessment.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-129",
+      "front": "What happens after an applicant passes the Fitness and Task Proficiency Assessment?",
+      "back": "The applicant proceeds to complete a personal history statement and/or background questionnaire, from which a background investigation is conducted.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-130",
+      "front": "What happens if an applicant does not pass the background investigation?",
+      "back": "The applicant is disqualified from any further consideration in the hiring process.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-131",
+      "front": "What happens once an assigned Oral Interview Board member must be excused during the process?",
+      "back": "The member is replaced; however, the Board must retain the required composition/makeup as defined in the Agreement.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-132",
+      "front": "If one of the seven Oral Interview Board positions cannot be filled due to availability, who is chosen as a replacement?",
+      "back": "The Department Head chooses a replacement representative of the described Board member makeup; if a like position is unavailable, the replacement shall be an active-duty member of the Fire Department of any rank.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-133",
+      "front": "Where are disagreements during the interview process resolved?",
+      "back": "Any disagreements during the interview process are brought to the Department Head for a final decision.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-134",
+      "front": "Who may grant reasonable accommodation requests for a candidate to complete a step in the hiring process?",
+      "back": "The Human Resources Division Manager or designee will grant or deny the accommodation request.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-138",
+      "front": "What is the FOURTH (quaternary) tiebreaker if a tie still exists?",
+      "back": "The applicants are ranked by certification level as a Firefighter through the Texas Commission on Fire Protection, from highest to lowest.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-139",
+      "front": "What is the FIFTH (quinary) tiebreaker if a tie still exists?",
+      "back": "The applicants are ranked in the order that their tests were turned in.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-141",
+      "front": "What must a candidate successfully complete after receiving a contingent job offer to obtain a final job offer?",
+      "back": "A Fire Department medical screening.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-144",
+      "front": "What civil service status applies to probationary employees during the Recruit Academy?",
+      "back": "All candidates will be considered civilian employees until all Recruit Academy training requirements are completed; during the probationary period, a probationary employee may be terminated without Civil Service appeal rights.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-145",
+      "front": "What must the Department Head do if an applicant is disqualified at any point in the hiring process?",
+      "back": "Clearly set forth in writing the good and sufficient reason the person was disqualified.",
+      "tier": 3,
+      "article": "Article XII \u2014 Hiring Process"
+    },
+    {
+      "id": "bfd-mc-147",
+      "front": "What behaviors demonstrate Decision Making/Decisiveness according to the rating guidelines?",
+      "back": "Making concrete suggestions; agreeing/disagreeing with suggestions made; choosing a course to follow; making a decision; indicating consequences of future decisions; remaining firm when challenged; making specific recommendations; defending proposals; and avoiding procrastination.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-148",
+      "front": "What behaviors demonstrate skills in Problem Analysis/Solving?",
+      "back": "Collecting and reviewing all available relevant information; attending to details; identifying related items and issues; tracking events in time; tracking location of events; interpreting data; securing additional information; and assimilating new information into an existing framework.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-149",
+      "front": "What behaviors demonstrate Technical/Professional Knowledge?",
+      "back": "Achieving and maintaining certifications; basing a course of action on information learned through training or education; being motivated to use, expand, or share work-related knowledge and skills; and making appropriate decisions based on knowledge acquired on the job.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-150",
+      "front": "What behaviors demonstrate Communication Skills?",
+      "back": "Speaking clearly with appropriate tone, rate, and volume; using language and grammar suited to the listener(s); displaying enthusiasm and confidence; maintaining eye contact; using appropriate non-verbal language; organizing thoughts before speaking; avoiding unnecessary repetition; avoiding distracting mannerisms; and allowing others to finish speaking before responding.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-151",
+      "front": "What behaviors demonstrate Interpersonal Skills?",
+      "back": "Demonstrating genuine interest in other persons; treating people as he/she would like to be treated; handling problems with sensitivity for others' feelings; interacting without arousing antagonism; identifying the impact of decisions on others; functioning as part of a 'team'; knowing when to be flexible; developing and maintaining trusting relationships; and encouraging open communications.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-152",
+      "front": "What behaviors demonstrate favorable Appearance, Demeanor, and Bearing?",
+      "back": "Appropriate dress for the occasion; proper posture when standing or sitting; avoiding distracting or distasteful mannerisms; observance of etiquette and decorum; attention to grooming and hygiene; avoiding coarse, profane, vulgar, or objectionable language; and appropriate use of humor.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-153",
+      "front": "What behaviors demonstrate sound Judgment?",
+      "back": "Weighing alternatives; evaluating the impact of decisions; honoring confidentiality; considering the consequences of actions; and following the proper chain of command.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-154",
+      "front": "What behaviors demonstrate Dependability?",
+      "back": "Coming to work on time; minimal use of leave; responding to assignments by being cooperative and available; following through with commitments; being someone who can be counted on; and taking responsibility when accountable.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-155",
+      "front": "What behaviors demonstrate Self-Motivating Skills and Initiative?",
+      "back": "Establishing goals and priorities; developing schedules and timeliness; disseminating information; resolving problems; coordinating activities; using time efficiently; and producing results without guidelines.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-156",
+      "front": "What behaviors demonstrate Integrity, Work Ethic, and Character?",
+      "back": "Being honest and reliable; showing respect; doing what is right; being accountable for actions; having a track record of extra effort; being dedicated to the job; producing quality work; being disciplined; and working well with others.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-176",
+      "front": "What is the fallback if two qualified candidates within the Fire Marshal's Division do not exist to sit for the Fire Marshal/Chief Deputy Fire Marshal exam?",
+      "back": "The next lower rank within the Fire Marshal's Division becomes eligible.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-178",
+      "front": "If an employee assigned to the Fire Marshal's Division returns to the Operations Division, what rank do they return to?",
+      "back": "At the discretion of the Department Head, the employee returns to the last operational rank or position previously held in the Operations Division, provided the employee remains qualified and in good standing for that position.",
+      "tier": 3,
+      "article": "Definitions & General"
+    },
+    {
+      "id": "bfd-mc-179",
+      "front": "For promotional testing OUTSIDE the Fire Marshal's Division, how is an employee's eligibility status determined?",
+      "back": "Based on the last rank held in the Operations Division.",
+      "tier": 3,
+      "article": "Article XIII \u2014 Promotions"
+    },
+    {
+      "id": "bfd-mc-180",
+      "front": "What six items must every grievance submitted on the City's form include?",
+      "back": "A brief statement of the grievance and facts on which it is based; the section(s) of the Agreement alleged to have been violated; the remedy or adjustment sought; steps taken by the grievant to resolve the issue; for maintenance-of-standards or past-practice grievances, the specific right or practice at issue; and the Firefighter's signature (or the Association Grievance Committee Chair's or Association President's signature if filed by the Association).",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-181",
+      "front": "Before filing a formal grievance, what must a Firefighter first attempt?",
+      "back": "A reasonable effort to resolve the matter through the appropriate chain of command via telephone, email, or in-person meetings.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-182",
+      "front": "If the matter is not resolved through the chain of command within how many business days may the Firefighter submit a formal grievance?",
+      "back": "Ten (10) business days.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-183",
+      "front": "What happens if the grieving party fails to meet a time limit at any step of the grievance procedure?",
+      "back": "The grievance shall be considered satisfied and no further action taken.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-184",
+      "front": "What happens if the City fails to meet a time limit at any step of the grievance procedure?",
+      "back": "It shall be considered a denial of the grievance, allowing the Association or Firefighter, at their option, to proceed to the next step.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-185",
+      "front": "How is the date of receipt determined for a grievance sent by U.S. Postal Service versus by fax or email?",
+      "back": "USPS-mailed grievances are based on the USPS envelope date stamp; a facsimile transmission or email submittal is based on the date printed by the facsimile device or email.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-186",
+      "front": "What happens if a deadline in the grievance process falls on a Saturday, Sunday, or legal holiday?",
+      "back": "The deadline is extended to the next day that is not a Saturday, Sunday, or legal holiday.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-189",
+      "front": "Within how many calendar days of notification of a denied grievance may the grieving party appeal to the Association's Executive Board?",
+      "back": "Five (5) calendar days.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-195",
+      "front": "What is the arbitrator's scope of authority under the grievance procedure?",
+      "back": "The arbitrator's authority is limited to the interpretation and application of the terms of the Agreement (or as amended by the parties); the arbitrator has no jurisdiction or authority to modify or establish new provisions, or to arbitrate away, in whole or in part, the Agreement's articles or amendments.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-196",
+      "front": "On what grounds, specifically, may a party appeal a binding arbitrator's decision to district court?",
+      "back": "Strictly and solely limited to the grounds that the arbitrator exceeded his/her authority and jurisdiction under the Agreement, the decision was procured by fraud or collusion, or the decision is based upon a clear and manifest error of law.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-197",
+      "front": "Who bears the burden of proof in an appeal of an arbitrator's decision?",
+      "back": "The appealing party has the burden to prove the ground(s) upon which the appeal is based.",
+      "tier": 3,
+      "article": "Article XX \u2014 Grievances"
+    },
+    {
+      "id": "bfd-mc-198",
+      "front": "What is the full name of the union represented in this Agreement?",
+      "back": "The Bryan Firefighters Association, International Association of Firefighters (IAFF), Local 1204.",
+      "tier": 3,
+      "article": "Articles VII/VIII \u2014 Association"
+    },
+    {
+      "id": "bfd-mc-199",
+      "front": "What is the effective term of this specific Agreement as stated on the cover page?",
+      "back": "January 1, 2026 through December 31, 2029.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-200",
+      "front": "Who signed the Agreement as Mayor for the City of Bryan?",
+      "back": "Bobby Gutierrez, Mayor.",
+      "tier": 3,
+      "article": "Other Articles"
+    },
+    {
+      "id": "bfd-mc-201",
+      "front": "Who is the Fire Chief who approved the Agreement for processing?",
+      "back": "Richard G. Giusti, Fire Chief.",
+      "tier": 3,
+      "article": "Other Articles"
+    }
+  ],
+  "description": "Lower-priority context cards. Read once for coverage."
+}

@@ -1,0 +1,1276 @@
+{
+  "id": "bc-codes-numbers",
+  "title": "Building Construction - Codes, Standards & Numbers",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Codes, Standards & Numbers (all chapters)",
+  "description": "Every code and standard citation and every hard number in the 14 chapter decks, atomized one fact per card and regrouped by topic. Covers 18 NFPA standards, ASTM E119/E136/E84, ANSI/UL 263, ASME A17, and the ICC model codes, plus all hours, temperatures, dimensions, spans, and loads.",
+  "cardCount": 157,
+  "sections": [
+    "NFPA Standards",
+    "ASTM, UL & Test Standards",
+    "Model Codes & Organizations",
+    "Numbers \u2014 Fire Resistance Hours",
+    "Numbers \u2014 Temperatures",
+    "Numbers \u2014 Dimensions & Sizes",
+    "Numbers \u2014 Spans, Heights & Thresholds",
+    "Numbers \u2014 Weights, Loads & Pressures"
+  ],
+  "cards": [
+    {
+      "id": "bccode-001",
+      "front": "What does NFPA 1 cover?",
+      "back": "Fire Code.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-024, bc5-40"
+    },
+    {
+      "id": "bccode-002",
+      "front": "What does NFPA 13 cover?",
+      "back": "Standard for the Installation of Sprinkler Systems. It also sets the criteria for draft-curtain and sprinkler protection around escalators.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-219, bc4-277"
+    },
+    {
+      "id": "bccode-003",
+      "front": "What does NFPA 14 cover, and how does it address excessive standpipe pressure?",
+      "back": "Standpipe and hose systems. It mandates pressure-reducing valves that can be set according to the jurisdiction's needs.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc11-37, bc12-15"
+    },
+    {
+      "id": "bccode-004",
+      "front": "What does NFPA 80 cover?",
+      "back": "Standard for Fire Doors and Other Opening Protectives. It identifies the four styles of fire doors and provides the glazing standard for fire doors rated up to three hours.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-40, bc5-47, bc5-86"
+    },
+    {
+      "id": "bccode-005",
+      "front": "What does NFPA 80A cover, and what does it describe?",
+      "back": "Recommended Practice for Protection of Buildings from Exterior Fire Exposures. It describes three levels of exposure based on the potential severity of the exposing fire.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-047"
+    },
+    {
+      "id": "bccode-006",
+      "front": "What does NFPA 90A cover?",
+      "back": "Standard for the Installation of Air-Conditioning and Ventilating Systems \u2014 requirements for horizontal and vertical HVAC ducts penetrating a fire-rated assembly or smoke barrier.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-166"
+    },
+    {
+      "id": "bccode-007",
+      "front": "What does NFPA 90A require for shaft enclosures in buildings fewer than four stories? Four stories or higher?",
+      "back": "A one-hour fire-rated shaft enclosure under four stories; a two-hour fire-rated shaft enclosure at four stories or higher.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-169, bc4-170"
+    },
+    {
+      "id": "bccode-008",
+      "front": "What does NFPA 92 cover?",
+      "back": "Standard for Smoke-Control Systems \u2014 it contains the requirements for pressurized stairwells.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-196"
+    },
+    {
+      "id": "bccode-009",
+      "front": "How is the minimum pressure difference for a pressurized stairwell measured under NFPA 92?",
+      "back": "By water gauge; in a sprinklered building a water gauge must measure to comply with the standard.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-197"
+    },
+    {
+      "id": "bccode-010",
+      "front": "What does NFPA 101 cover?",
+      "back": "Life Safety Code.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-024"
+    },
+    {
+      "id": "bccode-011",
+      "front": "What does NFPA 101 require high-rise buildings to maintain?",
+      "back": "Building plans on the work table in the fire command center / control station.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc12-33"
+    },
+    {
+      "id": "bccode-012",
+      "front": "Where is the Flame Spread Index referenced?",
+      "back": "In NFPA 101, Life Safety Code, and Section 803.1 of the IBC.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-109"
+    },
+    {
+      "id": "bccode-013",
+      "front": "What does NFPA 204 cover?",
+      "back": "Standard for Smoke and Heat Venting \u2014 criteria for determining smoke and heat vent requirements (used with the IFC).",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-283"
+    },
+    {
+      "id": "bccode-014",
+      "front": "What does NFPA 241 cover?",
+      "back": "Standard for Safeguarding Construction, Alteration, and Demolition Operations. It requires varying levels of active and passive fire protection during the design process.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-006"
+    },
+    {
+      "id": "bccode-015",
+      "front": "What does NFPA 241 require during roofing operations?",
+      "back": "The presence of a 20-B-rated extinguisher, as a precaution against ignition of combustible materials.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc13-40"
+    },
+    {
+      "id": "bccode-016",
+      "front": "What does NFPA 252 cover?",
+      "back": "Standard Methods of Fire Tests of Door Assemblies \u2014 it tests fire doors and opening protectives.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc2-087, bc5-94"
+    },
+    {
+      "id": "bccode-017",
+      "front": "What does NFPA 257 cover?",
+      "back": "Standard on Fire Test for Window and Glass Block Assemblies.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc2-088"
+    },
+    {
+      "id": "bccode-018",
+      "front": "What is the purpose of fire tests such as NFPA 252 and NFPA 257?",
+      "back": "To determine a fire protection rating.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc2-086"
+    },
+    {
+      "id": "bccode-019",
+      "front": "What does NFPA 286 cover, and what is it commonly called?",
+      "back": "A large-scale room test commonly known as the room corner test.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-117"
+    },
+    {
+      "id": "bccode-020",
+      "front": "Why was NFPA 286 developed?",
+      "back": "To accommodate materials that may not remain in place during ASTM E84 testing, such as plastics that may melt and drip.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-118"
+    },
+    {
+      "id": "bccode-021",
+      "front": "How is material judged in the NFPA 286 room corner test?",
+      "back": "As satisfactory or unsatisfactory based on the extent of fire growth in the test room when exposed to two differently sized gas flames \u2014 not by a numerical flame spread rating.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-154"
+    },
+    {
+      "id": "bccode-022",
+      "front": "What does NFPA 288 cover?",
+      "back": "Standard Methods of Fire Tests of Horizontal Fire Door Assemblies Installed in Horizontal Fire Resistance-Rated Assemblies.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-105"
+    },
+    {
+      "id": "bccode-023",
+      "front": "What does NFPA 1300 cover?",
+      "back": "Standard on Community Risk Assessment and Community Risk Reduction Plan Development.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-051"
+    },
+    {
+      "id": "bccode-024",
+      "front": "What does NFPA 1851 cover?",
+      "back": "Selection, care, and maintenance of protective ensembles \u2014 relevant to ensembles that may be contaminated after firefighting near asbestos-containing materials.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc7-65"
+    },
+    {
+      "id": "bccode-025",
+      "front": "What does NFPA 2001 cover?",
+      "back": "Standard on Clean Agent Fire Extinguishing Systems.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc4-294"
+    },
+    {
+      "id": "bccode-026",
+      "front": "What does NFPA 5000 cover?",
+      "back": "Building Construction and Safety Code \u2014 a model code establishing building construction and fire-resistance requirements.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-024, bc2-024"
+    },
+    {
+      "id": "bccode-027",
+      "front": "What do NFPA 101 and NFPA 5000 require for openings in a fire wall?",
+      "back": "Protective assemblies, such as doors and windows, able to withstand fire conditions under a standardized fire test.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc2-085"
+    },
+    {
+      "id": "bccode-028",
+      "front": "Which NFPA codes do some jurisdictions adopt in place of the ICC family?",
+      "back": "NFPA 1 (Fire Code), NFPA 5000 (Building Construction and Safety Code), and NFPA 101 (Life Safety Code).",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc1-024"
+    },
+    {
+      "id": "bccode-029",
+      "front": "Which codes and standards contain fire door requirements?",
+      "back": "NFPA 1, NFPA 80, NFPA 101, NFPA 5000, and the IBC.",
+      "section": "NFPA Standards",
+      "tier": 1,
+      "sourceCards": "bc5-40"
+    },
+    {
+      "id": "bccode-030",
+      "front": "What are the only standardized fire test methods universally accepted by building codes?",
+      "back": "ASTM E119, Standard Test Methods for Fire Tests of Building Construction and Materials, and ANSI/UL 263.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-090"
+    },
+    {
+      "id": "bccode-031",
+      "front": "When was ASTM E119 first published, and by whom?",
+      "back": "1918, by ASTM International.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-093, bc2-094"
+    },
+    {
+      "id": "bccode-032",
+      "front": "What is ASTM International?",
+      "back": "A voluntary standards-setting organization that sets guidelines on the characteristics and performance of materials, products, systems, and services.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-192"
+    },
+    {
+      "id": "bccode-033",
+      "front": "What is the purpose of the ASTM E119 test?",
+      "back": "To quantify the performance of building materials under controlled conditions of heat and flame.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-095"
+    },
+    {
+      "id": "bccode-034",
+      "front": "What is the limitation of ASTM E119?",
+      "back": "It provides only a relative comparison between fire-resistant products and assemblies; it cannot incorporate all factors present under actual fire conditions.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-096"
+    },
+    {
+      "id": "bccode-035",
+      "front": "What three things does ASTM E119 NOT evaluate?",
+      "back": "Performance of assemblies built with components or lengths other than those tested; the extent of smoke, toxic gases, or other combustion products generated; and the degree of control or limitation of passage of smoke or combustion products.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-221"
+    },
+    {
+      "id": "bccode-036",
+      "front": "What does the standard fire follow in ASTM E119 testing?",
+      "back": "A prescribed standardized time-temperature curve, which dictates the required specimen temperature at any given time.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-101, bc2-104"
+    },
+    {
+      "id": "bccode-037",
+      "front": "What is the ASTM E119 fire load based on?",
+      "back": "Wood and paper products only \u2014 this has remained unchanged.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-102, bc2-103"
+    },
+    {
+      "id": "bccode-038",
+      "front": "How is the ASTM E119 test specimen constructed?",
+      "back": "Substantially the same way it would be constructed in the field.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-100"
+    },
+    {
+      "id": "bccode-039",
+      "front": "What is the acceptance criteria at the end of the first ASTM E119 protocol?",
+      "back": "Heat and smoke must not penetrate through or past the assembly.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-105"
+    },
+    {
+      "id": "bccode-040",
+      "front": "How far from the surface is the dry cotton pad placed in ASTM E119 testing, and what constitutes failure?",
+      "back": "1 inch (25 mm). If escaping gases ignite the pad for 30 seconds, the assembly is considered breached and the test fails.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-107, bc2-108, bc2-109"
+    },
+    {
+      "id": "bccode-041",
+      "front": "What temperature increase on the unexposed surface causes failure in ASTM E119?",
+      "back": "More than 250\u00b0F (121\u00b0C).",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-110"
+    },
+    {
+      "id": "bccode-042",
+      "front": "What occurs in the second ASTM E119 protocol?",
+      "back": "The specimen is exposed to the calibrated standard fire for half the time, not to exceed one hour.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-111"
+    },
+    {
+      "id": "bccode-043",
+      "front": "What test follows the ASTM E119 fire test, and what nozzle is used?",
+      "back": "The hose stream test, using a smooth bore nozzle.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-112, bc2-113"
+    },
+    {
+      "id": "bccode-044",
+      "front": "What nozzle pressure and standoff distance are used in the ASTM E119 hose stream test?",
+      "back": "30 psi (207 kPa) at 20 feet (6 m) from the specimen.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-114, bc2-115"
+    },
+    {
+      "id": "bccode-045",
+      "front": "How is the hose stream test duration determined in ASTM E119?",
+      "back": "By the rating of the wall.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-116"
+    },
+    {
+      "id": "bccode-046",
+      "front": "What does ASTM E136 test, and at what temperature?",
+      "back": "Combustibility \u2014 Standard Test Method for Behavior of Materials in a Vertical Tube Furnace at 750\u00b0C. It is the most commonly used combustibility test.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc2-165, bc2-166"
+    },
+    {
+      "id": "bccode-047",
+      "front": "What does ASTM E84 test, and what is it also called?",
+      "back": "Surface burning characteristics of building materials \u2014 also known as the Steiner Tunnel test.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc5-108, bc5-114"
+    },
+    {
+      "id": "bccode-048",
+      "front": "What are the dimensions of the Steiner Tunnel test furnace?",
+      "back": "25 feet long, 17-1/2 inches wide, and 12 inches high.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc5-152"
+    },
+    {
+      "id": "bccode-049",
+      "front": "What size flame is used in the Steiner Tunnel (ASTM E84) test?",
+      "back": "A 5,000 Btu (5,000 kJ) flame, with flame travel observed through ports in the side of the furnace.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc5-153"
+    },
+    {
+      "id": "bccode-050",
+      "front": "Why is ASTM E84 widely recognized despite not being directly applicable to field conditions?",
+      "back": "It provides reproducible results and creates a uniform baseline for evaluating interior finish materials subjected to fire.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc5-115, bc5-116"
+    },
+    {
+      "id": "bccode-051",
+      "front": "Which ASTM standard evaluates the duration of fire resistance for steel structural elements, and how?",
+      "back": "ASTM E119. The specimen is exposed to heat for a specified time and may then be subjected to a fire hose test.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc9-39, bc9-40"
+    },
+    {
+      "id": "bccode-052",
+      "front": "What standard establishes most regulations for new elevators, escalators, and moving walkways in the US?",
+      "back": "ASME A17.1/CSA B44, Safety Code for Elevators and Escalators, published by the American Society of Mechanical Engineers.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc4-37, bc4-38"
+    },
+    {
+      "id": "bccode-053",
+      "front": "What standard contains procedures for evacuating passengers from stalled elevator cars?",
+      "back": "ASME Standard A17.4, Guide for Emergency Personnel.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc4-135"
+    },
+    {
+      "id": "bccode-054",
+      "front": "What does ASME A17 require when an elevator hoistway or machine room is sprinklered?",
+      "back": "A shunt trip that shuts down power to the elevator before a sprinkler discharges water on the elevator equipment.",
+      "section": "ASTM, UL & Test Standards",
+      "tier": 1,
+      "sourceCards": "bc12-34"
+    },
+    {
+      "id": "bccode-055",
+      "front": "What is the purpose of the International Code Council (ICC) code collection?",
+      "back": "To provide model codes \u2014 such as the IBC, IRC, and IFC \u2014 that complement each other and work together to support building and fire safety.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-023"
+    },
+    {
+      "id": "bccode-056",
+      "front": "What three earlier model codes did the IBC succeed?",
+      "back": "The Uniform Building Code (UBC, from ICBO), the Standard Building Code (SBCCI), and the BOCA National Building Code.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-110"
+    },
+    {
+      "id": "bccode-057",
+      "front": "Who published the BOCA Basic Building Code in 1950, and why did it matter?",
+      "back": "Building Officials and Code Administrators International (BOCA); it helped establish modern building code standards and improved building safety.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-003"
+    },
+    {
+      "id": "bccode-058",
+      "front": "What is the International Fire Code (IFC)?",
+      "back": "A model code dedicated to fire prevention and public safety requirements, adopted for city or county use.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-100"
+    },
+    {
+      "id": "bccode-059",
+      "front": "According to the ICC, what two codes directly govern building occupancy?",
+      "back": "The International Building Code (IBC) and the International Residential Code (IRC).",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc2-136"
+    },
+    {
+      "id": "bccode-060",
+      "front": "What occupancies do IRC provisions apply to?",
+      "back": "One- and two-family dwellings less than three stories above grade plane \u2014 single-family homes, duplexes, and townhouses.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc2-137, bc2-138"
+    },
+    {
+      "id": "bccode-061",
+      "front": "When must standpipes be installed during construction according to the IFC?",
+      "back": "Before construction exceeds 40 feet (12 m) in height.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-009, bc13-4"
+    },
+    {
+      "id": "bccode-062",
+      "front": "What does the IFC require for stairways during construction?",
+      "back": "Stairways must extend within one floor of the highest point of construction, and above 40 feet secured decking or flooring must be provided.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc1-010"
+    },
+    {
+      "id": "bccode-063",
+      "front": "According to the IFC, what three things can trigger Phase I elevator operation?",
+      "back": "Activation of automatic smoke detectors, activation of automatic sprinkler waterflow alarms, or activation of a manual keyed switch in the terminal floor lobby.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc4-139"
+    },
+    {
+      "id": "bccode-064",
+      "front": "What does the IBC permit regarding combustible members framed into a masonry or concrete fire wall?",
+      "back": "They may be framed in from opposite sides if there is a four-inch (102 mm) separation between the ends of the members.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc5-11"
+    },
+    {
+      "id": "bccode-065",
+      "front": "Per the IBC, how far apart should steel studs be placed?",
+      "back": "12 to 24 inches (300 to 610 mm) apart.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc3-144"
+    },
+    {
+      "id": "bccode-066",
+      "front": "What NIOSH-documented hazard do translucent corrugated roof panels present?",
+      "back": "They are lightweight thermoplastic and cannot be walked or stood on; a NIOSH report documented a line-of-duty death from falling through such panels, and they are difficult to identify.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": "bc11-100"
+    },
+    {
+      "id": "bccode-067",
+      "front": "What clearance does OSHA require from overhead power lines?",
+      "back": "20 feet for lines up to 350 kilovolts; 50 feet for lines over 350 kilovolts.",
+      "section": "Model Codes & Organizations",
+      "tier": 1,
+      "sourceCards": ""
+    },
+    {
+      "id": "bccode-068",
+      "front": "What do the numbers in a construction type designation represent?",
+      "back": "The required fire-resistance rating in hours.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc2-018, bc2-023"
+    },
+    {
+      "id": "bccode-069",
+      "front": "What are the two example fire-resistance designations given for Type I construction?",
+      "back": "4-4-2 or 3-3-2 \u2014 exterior bearing walls, structural frame, floor construction, in hours.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc2-025, bc2-208"
+    },
+    {
+      "id": "bccode-070",
+      "front": "What minimum rating is required for structural components in protected Type II construction?",
+      "back": "One hour.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc2-039"
+    },
+    {
+      "id": "bccode-071",
+      "front": "What minimum rating must non-wood materials used in Type IV construction have?",
+      "back": "At least one hour.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc2-066"
+    },
+    {
+      "id": "bccode-072",
+      "front": "What rating must FRTW framing and sheathing have in Type III exterior wall assemblies?",
+      "back": "A two-hour rating or less.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc2-056"
+    },
+    {
+      "id": "bccode-073",
+      "front": "What fire-resistance ratings does the ICC allow for fire walls, and what are four-hour walls built from?",
+      "back": "Two, three, or four hours; four-hour fire walls are typically masonry or concrete.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc5-7, bc5-9"
+    },
+    {
+      "id": "bccode-074",
+      "front": "What ratings are commonly required for fire partitions and enclosure walls?",
+      "back": "One hour or two hours.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc5-16, bc5-21"
+    },
+    {
+      "id": "bccode-075",
+      "front": "What is the overall rating range for fire doors? For swinging fire doors specifically?",
+      "back": "20 minutes to four hours overall; 20 minutes to three hours for swinging fire doors.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc5-34, bc5-63"
+    },
+    {
+      "id": "bccode-076",
+      "front": "Where are 1-1/2-hour fire doors required? One-hour fire doors? 1/2- and 1/3-hour doors?",
+      "back": "1-1/2 hour on two-hour rated vertical enclosures; one-hour on one-hour vertical shaft and exit enclosures; 1/2- and 1/3-hour in smoke barriers, fire partitions, and corridor openings.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc5-43, bc5-44, bc5-35"
+    },
+    {
+      "id": "bccode-077",
+      "front": "What rating is usually required for elevator hoistway enclosures?",
+      "back": "One or two hours, depending on the height of the building.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc4-111"
+    },
+    {
+      "id": "bccode-078",
+      "front": "What rating is required for transformer rooms or vaults that are not sprinklered?",
+      "back": "Three-hour fire-rated construction.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc4-205"
+    },
+    {
+      "id": "bccode-079",
+      "front": "What ratings do codes typically require for a high-rise structural frame and floor construction?",
+      "back": "Two or three hours for the structural frame, depending on stories and occupancy; two hours for floor construction.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc12-11, bc12-12"
+    },
+    {
+      "id": "bccode-080",
+      "front": "What rating is typically required for a fire command center?",
+      "back": "A one-hour fire-rated separation from the rest of the building.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc12-22"
+    },
+    {
+      "id": "bccode-081",
+      "front": "What separation is required between individual stores within a shopping mall?",
+      "back": "One-hour fire-resistance separations from each other.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc12-62"
+    },
+    {
+      "id": "bccode-082",
+      "front": "What separation is required for an area of refuge vestibule?",
+      "back": "A minimum one-hour fire separation, plus a two-way communication system and clear identification.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc12-90"
+    },
+    {
+      "id": "bccode-083",
+      "front": "What rating range can gypsum board provide, and how are higher ratings achieved?",
+      "back": "One to four hours, achieved by installing multiple layers.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc9-48, bc9-49"
+    },
+    {
+      "id": "bccode-084",
+      "front": "What rating can an approved intumescent coating provide?",
+      "back": "Three hours or more.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc9-54"
+    },
+    {
+      "id": "bccode-085",
+      "front": "What rating range can concrete structural systems commonly provide?",
+      "back": "One to four hours.",
+      "section": "Numbers \u2014 Fire Resistance Hours",
+      "tier": 1,
+      "sourceCards": "bc10-54"
+    },
+    {
+      "id": "bccode-086",
+      "front": "At what temperature does pyrolysis begin in wood?",
+      "back": "Approximately 392\u00b0F (200\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc7-77"
+    },
+    {
+      "id": "bccode-087",
+      "front": "At what temperature does A36 steel begin to lose strength, and how?",
+      "back": "Gradually \u2014 not suddenly \u2014 beginning at approximately 570\u00b0F (300\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-34"
+    },
+    {
+      "id": "bccode-088",
+      "front": "At what temperature do open web steel bar joists become a collapse hazard?",
+      "back": "More than 1,000\u00b0F (538\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-96"
+    },
+    {
+      "id": "bccode-089",
+      "front": "At what temperature does A36 steel retain only 40% of its yield capacity?",
+      "back": "1,100\u00b0F (600\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-31"
+    },
+    {
+      "id": "bccode-090",
+      "front": "What is the theoretical minimum temperature at which a steel beam may fail?",
+      "back": "Approximately 1,100\u00b0F (600\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-30, bc9-36"
+    },
+    {
+      "id": "bccode-091",
+      "front": "At what temperature does A36 steel retain only 20% of its yield capacity?",
+      "back": "1,300\u00b0F (700\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-32"
+    },
+    {
+      "id": "bccode-092",
+      "front": "At what temperature can the high-strength steel in prestressed concrete begin to yield?",
+      "back": "Approximately 752\u00b0F (400\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc10-34"
+    },
+    {
+      "id": "bccode-093",
+      "front": "At what temperature is the ASTM E136 combustibility test conducted?",
+      "back": "750\u00b0C.",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc2-166"
+    },
+    {
+      "id": "bccode-094",
+      "front": "What temperature range is ideal for curing concrete, and what happens above 100\u00b0F?",
+      "back": "50\u00b0F to 70\u00b0F (10\u00b0C to 21\u00b0C). Above 100\u00b0F (37.7\u00b0C) the concrete will not reach its proper strength.",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc10-51, bc10-52"
+    },
+    {
+      "id": "bccode-095",
+      "front": "What unexposed-surface temperature rise fails an ASTM E119 test?",
+      "back": "More than 250\u00b0F (121\u00b0C).",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc2-110"
+    },
+    {
+      "id": "bccode-096",
+      "front": "Give the A36 yield-strength retention values from Table 9.1.",
+      "back": "68\u00b0F 100%, 212\u00b0F 98%, 390\u00b0F 95%, 570\u00b0F 88%, 750\u00b0F 77%, 860\u00b0F 68%, 930\u00b0F 60%, 970\u00b0F 58%, 1,100\u00b0F 40%, 1,300\u00b0F 20%.",
+      "section": "Numbers \u2014 Temperatures",
+      "tier": 1,
+      "sourceCards": "bc9-89"
+    },
+    {
+      "id": "bccode-097",
+      "front": "What size lumber characterizes Type IV mass timber construction?",
+      "back": "Large-dimension timber greater than 4 inches (100 mm) on all sides.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc2-062, bc2-183"
+    },
+    {
+      "id": "bccode-098",
+      "front": "What are the minimum dimensions for Type IV internal support columns and beams?",
+      "back": "Internal columns not less than 8 x 8 inches; beams other than roof beams not less than 6 x 10 inches.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-176"
+    },
+    {
+      "id": "bccode-099",
+      "front": "What lengths is dimensional lumber typically available in?",
+      "back": "8 to 24 feet, in 2-foot increments.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-6"
+    },
+    {
+      "id": "bccode-100",
+      "front": "What standard sheet size is plywood produced in?",
+      "back": "4 feet by 8 feet.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-166"
+    },
+    {
+      "id": "bccode-101",
+      "front": "What thickness of gypsum board is typically used to add fire resistance?",
+      "back": "5/8-inch (15.5 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-191"
+    },
+    {
+      "id": "bccode-102",
+      "front": "What thickness of lumber is used for draftstopping? For fire stops?",
+      "back": "1-inch nominal lumber for draftstopping; 2-inch nominal lumber for fire stops.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-56, bc7-169"
+    },
+    {
+      "id": "bccode-103",
+      "front": "At what interval must brick or stone veneer be tied to a wood frame wall?",
+      "back": "Every 16 inches (400 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-172"
+    },
+    {
+      "id": "bccode-104",
+      "front": "How thin can the web of a residential wood I-joist be?",
+      "back": "As thin as 7/16 inch.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-189"
+    },
+    {
+      "id": "bccode-105",
+      "front": "What common depths and lengths are available for wood I-joists?",
+      "back": "Depths of 9-1/2 to 16 inches or more; lengths such as 48 and 60 feet.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-190"
+    },
+    {
+      "id": "bccode-106",
+      "front": "CLT: grain alternation angle, lamination thickness, and maximum panel thickness?",
+      "back": "Grain alternated 90 degrees between laminations; laminations 5/8 to 2 inches; panels up to 20 inches thick.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-164, bc7-165"
+    },
+    {
+      "id": "bccode-107",
+      "front": "What size members do mass timber trusses use?",
+      "back": "Members up to 8 or 10 inches.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-123"
+    },
+    {
+      "id": "bccode-108",
+      "front": "How thick can the insulating core of a SIP be?",
+      "back": "Up to 1 foot (300 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc7-47"
+    },
+    {
+      "id": "bccode-109",
+      "front": "What are the nominal dimensions of a standard CMU in the United States?",
+      "back": "8 x 8 x 16 inches (203 x 203 x 406 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc8-19"
+    },
+    {
+      "id": "bccode-110",
+      "front": "What is the range of standard rebar sizes, and what are the diameters of #3, #5, and #18?",
+      "back": "#3 to #18. #3 = 3/8 inch, #5 = 5/8 inch (commonly used), #18 = 2-1/4 inches. The number is a standardized designation, not the actual diameter.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc10-96"
+    },
+    {
+      "id": "bccode-111",
+      "front": "What is the typical thickness of a concrete slab in a flat-slab frame? In slab and beam construction?",
+      "back": "6 to 12 inches in a flat-slab frame; as thin as 2 inches in slab and beam construction.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc10-60, bc10-65"
+    },
+    {
+      "id": "bccode-112",
+      "front": "What minimum thickness of concrete is poured over corrugated steel decking?",
+      "back": "2 inches (50 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc9-81"
+    },
+    {
+      "id": "bccode-113",
+      "front": "What depths and spacing are used for light-gauge steel joists?",
+      "back": "Depths of 6 to 12 inches; spacing of 16 to 48 inches, depending on span and load.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc9-103"
+    },
+    {
+      "id": "bccode-114",
+      "front": "What are common steel stud wall dimensions, and what spacing does the IBC give?",
+      "back": "2x4 and 2x6 studs, spaced 12 to 24 inches apart.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc3-144, bc3-145"
+    },
+    {
+      "id": "bccode-115",
+      "front": "What size are posts in post and beam construction supporting roofs?",
+      "back": "6 x 8 inches (150 x 200 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc3-146"
+    },
+    {
+      "id": "bccode-116",
+      "front": "What is the typical thickness range of single-ply roofing membranes?",
+      "back": "Approximately 0.03 to 0.10 inches (0.75 to 2.5 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc11-59"
+    },
+    {
+      "id": "bccode-117",
+      "front": "What is the most common size of asphalt shingle?",
+      "back": "12 x 36 inches (300 x 900 mm).",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc11-115"
+    },
+    {
+      "id": "bccode-118",
+      "front": "What is the maximum glass area allowed on fire doors rated 1 to 3 hours?",
+      "back": "100 square inches (64,500 mm2) per door.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc5-88"
+    },
+    {
+      "id": "bccode-119",
+      "front": "What thickness of surface treatment do building codes usually exclude from interior finish requirements?",
+      "back": "Surface treatments 1/28 inch (1 mm) or less thick.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc5-110"
+    },
+    {
+      "id": "bccode-120",
+      "front": "How thin is the interior finish that propagates flame faster over an air space than over gypsum board?",
+      "back": "1/4 inch (6.5 mm) or less.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc5-148"
+    },
+    {
+      "id": "bccode-121",
+      "front": "What is the typical diameter of a caisson? Of a mini-pile or micro-pile?",
+      "back": "Caissons approximately 24 inches (610 mm) or greater; mini-piles approximately 8 to 18 inches.",
+      "section": "Numbers \u2014 Dimensions & Sizes",
+      "tier": 1,
+      "sourceCards": "bc6-19, bc6-21"
+    },
+    {
+      "id": "bccode-122",
+      "front": "What is the high-rise definition?",
+      "back": "A building with an occupied floor more than 75 feet (23 m) above the lowest level of fire department vehicle access.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc12-1"
+    },
+    {
+      "id": "bccode-123",
+      "front": "At what height are smokeproof exit enclosures required?",
+      "back": "For stairs serving floors 75 feet (23 m) or higher.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc12-19"
+    },
+    {
+      "id": "bccode-124",
+      "front": "What defines an underground building?",
+      "back": "Occupancy areas 30 feet (9 m) or more below the primary exit.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc12-35"
+    },
+    {
+      "id": "bccode-125",
+      "front": "At what depth below exit discharge are smokeproof enclosures required in underground buildings? At what depth may levels be compartmented?",
+      "back": "Smokeproof enclosures more than 30 feet (9 m) below; compartmentation into two roughly equal parts more than 60 feet (18 m) below.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc12-37, bc12-41"
+    },
+    {
+      "id": "bccode-126",
+      "front": "What stair protection do recent codes require below the level of exit discharge?",
+      "back": "Protection for stairs serving floor levels more than 30 feet (10 m) below the level of exit discharge.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-28"
+    },
+    {
+      "id": "bccode-127",
+      "front": "At what vertical travel is elevator Phase I recall required?",
+      "back": "Exceeding 25 feet (7.5 m).",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-138"
+    },
+    {
+      "id": "bccode-128",
+      "front": "What is the practical height limitation of geared elevators?",
+      "back": "250 feet (76.2 m).",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-83"
+    },
+    {
+      "id": "bccode-129",
+      "front": "What is the minimum run width usually required for curved stairs?",
+      "back": "10 inches (250 mm).",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-267"
+    },
+    {
+      "id": "bccode-130",
+      "front": "What is the typical slope of a ship's stairs or ladder?",
+      "back": "50 to 70 degrees.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-271"
+    },
+    {
+      "id": "bccode-131",
+      "front": "What minimum height do most smoke/heat vent hatchways open to?",
+      "back": "A minimum of 4 feet (1.2 m) in either direction.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-280"
+    },
+    {
+      "id": "bccode-132",
+      "front": "What depth should a draft curtain (curtain board) be?",
+      "back": "No less than 20 percent of the ceiling height.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-281"
+    },
+    {
+      "id": "bccode-133",
+      "front": "How may combined sprinkler and draft curtain features be arranged?",
+      "back": "An 18-inch (450 mm) deep draft curtain with a row of automatic sprinklers on all sides outside the curtain.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-41"
+    },
+    {
+      "id": "bccode-134",
+      "front": "What minimum CO2 concentration do total flooding systems deliver?",
+      "back": "At least 34 percent.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc4-292"
+    },
+    {
+      "id": "bccode-135",
+      "front": "At what height must standpipes be installed during construction, and when is a lighted stairway required?",
+      "back": "Standpipes before construction exceeds 40 feet; at least one lighted stairway once construction exceeds four stories or 50 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc1-009, bc13-32"
+    },
+    {
+      "id": "bccode-136",
+      "front": "What is the '20 feet above the floor' roof exception, and in which three contexts does it appear?",
+      "back": "The fire-resistance rating may be omitted for roof construction more than 20 feet (6 m) above the floor \u2014 in Type II noncombustible construction, in sprinklered wood frame buildings, and in steel roof construction.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc2-044, bc7-73, bc9-104"
+    },
+    {
+      "id": "bccode-137",
+      "front": "How tall can reinforced load-bearing masonry walls be built with only a 12-inch wall thickness?",
+      "back": "Ten stories or more.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc8-39"
+    },
+    {
+      "id": "bccode-138",
+      "front": "What are typical truss spans versus modern truss spans?",
+      "back": "Typical trusses span 22 to 70 feet; modern construction spans may exceed 100 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc3-147"
+    },
+    {
+      "id": "bccode-139",
+      "front": "What depths and spans are available for open web steel joists?",
+      "back": "Depths up to 6 feet and spans up to 144 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc9-70"
+    },
+    {
+      "id": "bccode-140",
+      "front": "What span range are gabled steel rigid frames used for? What can steel arches span?",
+      "back": "Gabled rigid frames 40 to 200 feet; steel arches over 300 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc9-100, bc9-101"
+    },
+    {
+      "id": "bccode-141",
+      "front": "When is two-way slab construction preferred over a flat slab?",
+      "back": "For spans longer than 40 feet or when heavy loads are anticipated.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc10-95"
+    },
+    {
+      "id": "bccode-142",
+      "front": "What span ranges do precast solid slabs and double tee slabs cover?",
+      "back": "Solid slabs up to about 30 feet; double tee slabs up to about 120 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc10-99"
+    },
+    {
+      "id": "bccode-143",
+      "front": "How are storage racks and aisles typically dimensioned?",
+      "back": "Racks can be wider than 12 feet, with aisles narrower than 3.5 feet.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc12-84"
+    },
+    {
+      "id": "bccode-144",
+      "front": "What is the expected service life of a slate roof?",
+      "back": "Approximately 150 years.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc11-74"
+    },
+    {
+      "id": "bccode-145",
+      "front": "What moisture content does most structural lumber have?",
+      "back": "19 percent or less.",
+      "section": "Numbers \u2014 Spans, Heights & Thresholds",
+      "tier": 1,
+      "sourceCards": "bc7-7"
+    },
+    {
+      "id": "bccode-146",
+      "front": "How much does water weigh?",
+      "back": "62.4 pounds per cubic foot and 8.33 pounds per gallon.",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc3-018"
+    },
+    {
+      "id": "bccode-147",
+      "front": "What is the impact force of a stream discharging 250 gpm?",
+      "back": "2,082 pounds of water per minute (944.3 kg/min).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc3-019"
+    },
+    {
+      "id": "bccode-148",
+      "front": "What static load does water at a depth of 3 inches add?",
+      "back": "15.6 pounds per square foot (1 kPa).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc3-139"
+    },
+    {
+      "id": "bccode-149",
+      "front": "What additional dead load can a green roof add?",
+      "back": "Approximately 20 to 150 pounds per square foot, depending on the depth of the growing medium.",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc11-87"
+    },
+    {
+      "id": "bccode-150",
+      "front": "What do membrane fabrics weigh compared to other roof systems?",
+      "back": "About 2 pounds per square foot (0.1 kPa).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc3-086"
+    },
+    {
+      "id": "bccode-151",
+      "front": "What is the approximate density of steel?",
+      "back": "490 pounds per cubic foot (7,850 kg/m3).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc9-28"
+    },
+    {
+      "id": "bccode-152",
+      "front": "How much can an unrestrained 20-foot steel beam expand during a fire?",
+      "back": "Approximately 1.4 inches (35 mm).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc9-26"
+    },
+    {
+      "id": "bccode-153",
+      "front": "What compressive strengths are common for mortar in basic masonry walls?",
+      "back": "Approximately 75 psi (525 kPa) to 2,500 psi (17,500 kPa).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc8-6"
+    },
+    {
+      "id": "bccode-154",
+      "front": "What pressure does a standpipe pressure-reducing valve usually limit discharge to?",
+      "back": "Usually about 100 psi (700 kPa).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc12-95"
+    },
+    {
+      "id": "bccode-155",
+      "front": "What nozzle pressure and standoff are used in the ASTM E119 hose stream test?",
+      "back": "30 psi (207 kPa) at 20 feet (6 m).",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc2-114, bc2-115"
+    },
+    {
+      "id": "bccode-156",
+      "front": "What size flame is used in the Steiner Tunnel test?",
+      "back": "A 5,000 Btu (5,000 kJ) flame.",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc5-153"
+    },
+    {
+      "id": "bccode-157",
+      "front": "What extinguisher rating does NFPA 241 require during roofing operations?",
+      "back": "A 20-B-rated extinguisher.",
+      "section": "Numbers \u2014 Weights, Loads & Pressures",
+      "tier": 1,
+      "sourceCards": "bc13-40"
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "id": "mc-key-provisions",
+  "title": "Meet and Confer Agreement \u2014 Key Provisions Drill",
+  "bookTitle": "Meet and Confer Agreement",
+  "chapterTitle": "Key Provisions (all articles)",
+  "description": "Atomic one-fact-per-card drill deck built directly from the Agreement. Every percentage, deadline, headcount, formula, and statutory citation, regrouped by article. Article XIII governs the Apparatus Operator promotional exam itself.",
+  "cardCount": 94,
+  "sections": [
+    "Article XIII \u2014 Your Exam",
+    "Article XIII \u2014 Process & Appeals",
+    "Article XIII \u2014 Fire Marshal & Crossover",
+    "Article XII \u2014 Hiring Process",
+    "Article XX \u2014 Grievances",
+    "Staffing & Definitions",
+    "Management Rights & Appointments",
+    "Other Provisions",
+    "Statutory Citations",
+    "Number Clusters \u2014 Trap Drill"
+  ],
+  "cards": [
+    {
+      "id": "mckey-001",
+      "front": "What two parts make up the promotional process?",
+      "back": "A written examination of 100 multiple choice questions, and \u2014 upon passing \u2014 participation in an Assessment Center.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-002",
+      "front": "How many questions are on the promotional written examination?",
+      "back": "One hundred (100) multiple choice questions.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-003",
+      "front": "What is the minimum passing score on the promotional written examination?",
+      "back": "70%.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-004",
+      "front": "For Apparatus Operator, what percentage of the composite score is the written exam?",
+      "back": "60%.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-005",
+      "front": "For Apparatus Operator, what percentage of the composite score is the Assessment Center?",
+      "back": "40%.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-006",
+      "front": "For Fire Battalion Chief, what is the written / Assessment Center split?",
+      "back": "50% written and 50% Assessment Center.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-007",
+      "front": "For Assistant Chief or Fire Marshal, what is the written / Assessment Center split?",
+      "back": "40% written and 60% Assessment Center.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-008",
+      "front": "Which classifications use the 60/40 written-to-Assessment-Center split?",
+      "back": "Apparatus Operator, Fire Lieutenant, and Deputy Fire Marshal Lieutenant.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-009",
+      "front": "Which classifications use the 50/50 split?",
+      "back": "Fire Battalion Chief and Deputy Fire Marshal Battalion Chief.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-010",
+      "front": "Which classifications use the 40/60 split?",
+      "back": "Assistant Chief and Fire Marshal.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-011",
+      "front": "Write the composite score formula for Apparatus Operator.",
+      "back": "(Passing Score on Written Examination x 60%) + (Assessment Center Score x 40%) = Composite Score.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-012",
+      "front": "Write the composite score formula for Battalion Chief.",
+      "back": "(Passing Score on Written Examination x 50%) + (Assessment Center Score x 50%) = Composite Score.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-013",
+      "front": "Write the composite score formula for Assistant Chief or Fire Marshal.",
+      "back": "(Passing Score on Written Examination x 40%) + (Assessment Center Score x 60%) = Composite Score.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-014",
+      "front": "How is the Final Score computed from the Composite Score?",
+      "back": "Composite Score + Seniority Points (not to exceed 10 seniority points) = Final Score.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-015",
+      "front": "What is the maximum number of seniority points?",
+      "back": "Ten (10).",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-016",
+      "front": "Through what point are seniority points calculated?",
+      "back": "At their accrued value through the day the Assessment Center exercises are completed.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-017",
+      "front": "As rank rises, how does the weighting shift between the written exam and the Assessment Center?",
+      "back": "The written exam counts for less and the Assessment Center for more \u2014 60/40 at Apparatus Operator, 50/50 at Battalion Chief, 40/60 at Assistant Chief.",
+      "section": "Article XIII \u2014 Your Exam",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-018",
+      "front": "Who re-evaluates the source materials lists, and how often?",
+      "back": "The Department Head and the Civil Service Director, each January or as needed.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-019",
+      "front": "What is the stated role of the source materials lists?",
+      "back": "They serve as the official reference for candidates preparing for promotional testing, made available through standard Department communication channels.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-020",
+      "front": "Under what condition may promotional candidates waive the Assessment Center?",
+      "back": "When the number of candidates qualified after the written examination equals the number of positions available. The waiver is voluntary.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-021",
+      "front": "Under what code section may a promotional candidate appeal the written examination?",
+      "back": "Texas Local Government Code Section 143.034.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-022",
+      "front": "If a question on the written examination is invalidated, what happens to the rest of the exam?",
+      "back": "Invalidation of any question or component does not invalidate the remainder of the examination.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-023",
+      "front": "On what single ground may the Assessment Center be appealed?",
+      "back": "Fraud committed by an assessor. Otherwise it may not be appealed or disputed to an administrative or judicial body.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-024",
+      "front": "Which code sections govern a passover appeal, and who may use them?",
+      "back": "Sections 143.036(f) and (g), applying to the person with the highest overall score who is not appointed by the Department Head.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-025",
+      "front": "Which Texas Local Government Code sections does Article XIII supersede?",
+      "back": "Sections 143.032(a), (b), (c), and (d).",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-026",
+      "front": "Why does Article XIII supersede those sections?",
+      "back": "To provide for an Assessment Center process as part of the promotional process.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-027",
+      "front": "Who adopts the rules governing the promotional process and eligibility lists?",
+      "back": "The Civil Service Commission.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-028",
+      "front": "When do the Parties convene regarding the Assessment Center consultant?",
+      "back": "Prior to an Assessment Center process, at a date set by the Department Head, to provide input on selecting the consultant.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-029",
+      "front": "How may the promotional process be amended?",
+      "back": "By mutual agreement of the Parties with approval from the Commission.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-030",
+      "front": "What is the stated intent of adding an Assessment Center component?",
+      "back": "It improves the promotional system beyond the written examination alone.",
+      "section": "Article XIII \u2014 Process & Appeals",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-031",
+      "front": "What are the initial posting requirements for Fire Marshal and Chief Deputy Fire Marshal?",
+      "back": "At least two fully qualified candidates within the Fire Marshal's Division, with a minimum of one.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-032",
+      "front": "How many points are applied to a current Chief Deputy Fire Marshal's overall score?",
+      "back": "Five (5) points.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-033",
+      "front": "How many points are applied to a current Deputy Fire Marshal's overall score?",
+      "back": "Three (3) points.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-034",
+      "front": "Under the Crossover Clause, what rank does an employee return to from the Administrative Division?",
+      "back": "The last operational rank or position previously held in the Operations Division.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-035",
+      "front": "When may an employee retain a promotion earned in the Administrative Division?",
+      "back": "When the promotion is no more than one rank above the last operational rank held.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-036",
+      "front": "For promotional testing outside the Administrative Division, how is eligibility determined?",
+      "back": "By the last operational rank held, or the retained rank where applicable.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-037",
+      "front": "From what date do the Crossover Clause terms apply?",
+      "back": "To employees newly assigned to the Administrative Division on or after 1 January 2026.",
+      "section": "Article XIII \u2014 Fire Marshal & Crossover",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-038",
+      "front": "What is the minimum passing grade on the entrance written examination?",
+      "back": "Seventy percent (70%).",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-039",
+      "front": "How is the entrance final score weighted?",
+      "back": "40% weighted written exam and 60% of the Oral Interview Board score, plus any additional points.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-040",
+      "front": "How many points are added for military service, and what qualifies?",
+      "back": "Five (5) points, for a minimum of 180 active days in the United States Armed Forces with an honorable discharge.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-041",
+      "front": "How many points are added for Paramedic certification?",
+      "back": "Three (3) points, through the Texas Department of State Health Services.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-042",
+      "front": "What is the maximum cumulative additional points for an entrance candidate?",
+      "back": "Ten (10) points, for any combination of additional points criteria.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-043",
+      "front": "Into how many pools is the secondary eligibility list divided?",
+      "back": "Four (4) pools or groups.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-044",
+      "front": "How many members serve on the Oral Interview Board?",
+      "back": "Seven (7), approved by the Department Head or designee.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-045",
+      "front": "How many categories is each candidate rated in by the Oral Interview Board?",
+      "back": "Ten (10) categories.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-046",
+      "front": "What score may each Oral Interview Board member assign?",
+      "back": "From zero (0) to ten (10) points.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-047",
+      "front": "How closely must Oral Interview Board members' scores agree?",
+      "back": "All scores must be within three (3) points of one another per category.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-048",
+      "front": "What happens if one of the seven Oral Interview Board positions cannot be filled?",
+      "back": "The Department Head chooses a representative replacement.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-049",
+      "front": "How long is the probationary period for a new hire?",
+      "back": "One (1) year from the date of swearing in.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-050",
+      "front": "What code section governs tie-breaking on entrance examinations?",
+      "back": "Texas Local Government Code Section 143.025, Entrance Examinations.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-051",
+      "front": "When a vacancy occurs, whom does the Department Head appoint?",
+      "back": "The eligible, suitable applicant having the highest final overall score on the Final Eligibility List, unless the Department Head has a valid reason otherwise.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-052",
+      "front": "Compare the entrance weighting to the Apparatus Operator promotional weighting.",
+      "back": "Entrance is 40% written / 60% oral interview. Apparatus Operator promotion is 60% written / 40% Assessment Center \u2014 the exact inverse.",
+      "section": "Article XII \u2014 Hiring Process",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-053",
+      "front": "How long may a matter remain in the chain of command before a grievance may be submitted?",
+      "back": "Ten (10) business days.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-054",
+      "front": "Within what period must a Firefighter file a grievance, and from what date?",
+      "back": "Within thirty (30) calendar days of the date the Firefighter knew of or should have known of the facts.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-055",
+      "front": "With whom is a grievance filed?",
+      "back": "The Association's Grievance Committee or the Department Head.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-056",
+      "front": "How long does a Firefighter have to appeal a denied grievance to the Executive Board?",
+      "back": "Five (5) calendar days of notification of the denial.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-057",
+      "front": "How long does the Executive Board have to make a final determination?",
+      "back": "Five (5) calendar days.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-058",
+      "front": "How is a valid grievance submitted to the Department Head, and within what time?",
+      "back": "By hand-delivery and in writing, within ten (10) calendars of the Step 1 ruling.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-059",
+      "front": "If a grievance is not resolved at Step 2, what is the next step and the deadline?",
+      "back": "The Association has ten (10) business days from receipt of the Department Head's decision to submit the matter to the Human Resources Director.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-060",
+      "front": "If a grievance is not resolved at Step 3, what is the deadline to request arbitration?",
+      "back": "Ten (10) business days from receipt of the City Manager's decision.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-061",
+      "front": "Who must agree before a matter proceeds to arbitration?",
+      "back": "Both the City \u2014 through the City Manager's sole discretion \u2014 and the Association.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-062",
+      "front": "How long do the parties have to mutually agree on an arbitrator?",
+      "back": "Ten (10) business days of the request.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-063",
+      "front": "If the parties cannot agree on an arbitrator, what happens?",
+      "back": "The City's Human Resources Director shall, within five (5) business days, jointly request a list of seven (7) arbitrators from the American Arbitration Association.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-064",
+      "front": "Is an arbitrator's decision binding?",
+      "back": "Yes. An appeal of an arbitrator's decision under this Article is strictly and expressly limited.",
+      "section": "Article XX \u2014 Grievances",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-065",
+      "front": "What is the minimum staffing for an engine?",
+      "back": "One Company Officer, one Apparatus Operator, and two Firefighters, or those eligible to step up to these ranks.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-066",
+      "front": "What is the minimum staffing for a ladder?",
+      "back": "One Company Officer, two Apparatus Operators, and one Firefighter, or those eligible to step up to these ranks.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-067",
+      "front": "What is the minimum staffing for a medic?",
+      "back": "Two Firefighters.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-068",
+      "front": "How does engine staffing differ from ladder staffing?",
+      "back": "An engine has one Apparatus Operator and two Firefighters; a ladder has two Apparatus Operators and one Firefighter.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-069",
+      "front": "What work schedule defines the Administrative Division?",
+      "back": "A forty (40) hour work schedule.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-070",
+      "front": "What work schedule defines the Operations Division?",
+      "back": "A fifty-six (56) hour work schedule, for personnel assigned to fire suppression and emergency medical services.",
+      "section": "Staffing & Definitions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-071",
+      "front": "How many authorized positions sit immediately below Department Head, and what are they?",
+      "back": "Two (2) \u2014 Deputy Fire Chief and Assistant Fire Chief. Assistant Fire Chief ranks immediately below Deputy Fire Chief.",
+      "section": "Management Rights & Appointments",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-072",
+      "front": "Within what period are appointed positions reviewed after a change of Department Head?",
+      "back": "The first one hundred eighty (180) days in office.",
+      "section": "Management Rights & Appointments",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-073",
+      "front": "How many Fire Specialist positions are available, and on what term?",
+      "back": "Up to five (5) assigned positions, serving at the pleasure of the Department Head in any division, on a one-year term.",
+      "section": "Management Rights & Appointments",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-074",
+      "front": "Within what period are assigned positions reviewed after a change of Department Head?",
+      "back": "The first one hundred eighty (180) days.",
+      "section": "Management Rights & Appointments",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-075",
+      "front": "How far in advance must Association business leave be requested?",
+      "back": "Forty-eight (48) hours in advance, in writing to the Association President.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-076",
+      "front": "Within what period must a former Firefighter request reappointment?",
+      "back": "Within twenty-four (24) months from the date of separation.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-077",
+      "front": "Who makes the final recommendation on a reappointment request?",
+      "back": "The Department Head, who recommends to the Commission.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-078",
+      "front": "How many comparable cities are used for the salary survey?",
+      "back": "Eight (8) \u2014 the only cities to be used, with the survey conducted each year of the Agreement.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-079",
+      "front": "How many members serve on the Health and Safety Committee, and how many from the Association?",
+      "back": "Seven (7) members appointed by the Department Head, with at least four (4) from the Association.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-080",
+      "front": "What is the composition of the CPSE committee?",
+      "back": "Three (3) designated Bryan Fire Department members selected by the Fire Chief, and two (2) City of Bryan staff representatives.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-081",
+      "front": "What are the term dates of this Agreement?",
+      "back": "1 January 2026 through 31 December 2029.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-082",
+      "front": "By when must an initial meeting be held to discuss extending the Agreement, and by how long?",
+      "back": "No later than 1 June 2029, to discuss extending the Agreement by two (2) years.",
+      "section": "Other Provisions",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-083",
+      "front": "What chapter of the Texas Local Government Code governs municipal civil service?",
+      "back": "Chapter 143.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-084",
+      "front": "What does Section 143.023(d) cover?",
+      "back": "Firefighter eligibility minimum standards and requirements.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-085",
+      "front": "What does Section 143.025 cover?",
+      "back": "Entrance Examinations \u2014 used for tie-breaking.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-086",
+      "front": "What do Sections 143.032(a) through (d) cover, and what is their status?",
+      "back": "Promotional provisions \u2014 superseded by Article XIII to provide for the Assessment Center process.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-087",
+      "front": "What does Section 143.034 cover?",
+      "back": "Appeal of the multiple-choice written examination.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-088",
+      "front": "What do Sections 143.036(f) and (g) cover?",
+      "back": "Passover appeal provisions.",
+      "section": "Statutory Citations",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-089",
+      "front": "Four provisions use 40/50/60. Name all four and what each pairs.",
+      "back": "Apparatus Operator promotion 60 written / 40 Assessment Center; Battalion Chief 50/50; Assistant Chief 40 written / 60 Assessment Center; entrance hiring 40 written / 60 oral interview.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-090",
+      "front": "Which two provisions both use a 40/60 split, and how do they differ?",
+      "back": "Assistant Chief promotion (40 written / 60 Assessment Center) and entrance hiring (40 written / 60 Oral Interview Board). One pairs with an Assessment Center, the other with an oral board.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-091",
+      "front": "Name the three things in the Agreement that come in sevens.",
+      "back": "Oral Interview Board members, Health and Safety Committee members, and arbitrators on the AAA list.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-092",
+      "front": "Name the things in the Agreement capped or counted at ten.",
+      "back": "Maximum additional entrance points, maximum seniority points, Oral Interview Board rating categories, maximum score per board member, and the business-day interval at several grievance steps.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-093",
+      "front": "What are the only six percentages that appear in the Agreement?",
+      "back": "25, 40, 50, 60, 70, and 100.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    },
+    {
+      "id": "mckey-094",
+      "front": "Which passing score applies to both entrance and promotional written examinations?",
+      "back": "70%.",
+      "section": "Number Clusters \u2014 Trap Drill",
+      "tier": 1,
+      "source": "2026 Meet and Confer Agreement, City of Bryan / IAFF Local 1204"
+    }
+  ]
+}

@@ -1,0 +1,1786 @@
+{
+  "id": "sul-tier2",
+  "title": "Step Up and Lead \u2014 Tier 2 Deck",
+  "bookTitle": "Step Up and Lead",
+  "chapterTitle": "Tier 2 (all chapters)",
+  "cards": [
+    {
+      "id": "sul-c1-001",
+      "front": "What is the difference between an incident commander and a leader?",
+      "back": "An incident commander is identified by position, while a leader is identified by actions.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-003",
+      "front": "What is one of the biggest problems in organizations according to the author?",
+      "back": "People are often great at criticizing others but reluctant to lead.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-010",
+      "front": "What does the author mean by \"step up\"?",
+      "back": "Take initiative to improve yourself and develop leadership ability.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-012",
+      "front": "What does ownership mean in leadership?",
+      "back": "Taking responsibility for your own growth and potential.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-013",
+      "front": "According to the author, what must a person do before leading others?",
+      "back": "Learn to lead themselves.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-014",
+      "front": "What is leadership fundamentally about?",
+      "back": "Taking charge and influencing others to follow a vision.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-024",
+      "front": "What is one quality that serves leaders well both in the fire service and in life?",
+      "back": "Humility.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-025",
+      "front": "What should leaders do when things go right?",
+      "back": "Give credit to the team.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-026",
+      "front": "What should leaders do when things go wrong?",
+      "back": "Accept responsibility.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-028",
+      "front": "What is one of the greatest obstacles to leadership growth?",
+      "back": "Remaining in a comfort zone, which the author describes as the \"coma of complacency.\"",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-032",
+      "front": "What should a leader communicate to followers regarding the mission?",
+      "back": "What the mission is and what the organization is trying to accomplish.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-033",
+      "front": "What is a leader's job regarding the future?",
+      "back": "To see the organization not as it is, but as it will be.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-037",
+      "front": "What is one of a leader's most important responsibilities?",
+      "back": "Taking care of the people who work hard and protecting their well-being.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-039",
+      "front": "According to the author, who is expected to lead in modern organizations?",
+      "back": "Everyone, not just the highest-ranking person.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-040",
+      "front": "What is the difference between managers and leaders?",
+      "back": "Managers maintain processes, while leaders create change.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-043",
+      "front": "What is courage according to the author?",
+      "back": "The absence of fear's control, not the absence of fear itself.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-045",
+      "front": "What must leaders understand about themselves?",
+      "back": "Their strengths and weaknesses.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-051",
+      "front": "According to the author, what is one of the most valuable assets on the fireground?",
+      "back": "A firefighter who thinks like a leader.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-055",
+      "front": "According to the author and Seth Godin, what is a \"sleepwalker\"?",
+      "back": "A person who passively accepts the status quo, ignores opportunities to lead, and fails to take initiative.",
+      "tier": 2,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c2-002",
+      "front": "What should a smart firefighter concentrate on developing?",
+      "back": "The leadership qualities and traits necessary for success before becoming an officer.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-011",
+      "front": "What must firefighters who want respect and confidence from others regularly demonstrate?",
+      "back": "Leadership traits.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-018",
+      "front": "What is the bottom line about firefighter families?",
+      "back": "Firefighters need to take care of both families.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-022",
+      "front": "According to the author, what is a privilege of the fire service?",
+      "back": "Being able to provide the best service possible to customers.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-023",
+      "front": "What is the simple act of shaking hands with someone before leaving a scene an example of?",
+      "back": "Customer service and loyalty to the public.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-026",
+      "front": "Who can be loyal in the fire service?",
+      "back": "Firefighters, officers, and mentors.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-028",
+      "front": "What does being loyal mean in the chapter summary?",
+      "back": "Being devoted to your organization, community, and team.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-029",
+      "front": "What should loyalty show toward the chain of command, seniors, subordinates, and peers?",
+      "back": "It should flow evenly up and down the chain.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-030",
+      "front": "What does it mean to be dependable and trustworthy?",
+      "back": "You can be relied on to perform your duties properly and complete your assignment every time.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-031",
+      "front": "What should firefighters avoid discussing with outsiders?",
+      "back": "Problems of the organization.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-032",
+      "front": "What should firefighters avoid doing in front of subordinates?",
+      "back": "Talking about superior officers or those in managerial positions unfavorably.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-033",
+      "front": "What should firefighters do when given an order after a decision is made?",
+      "back": "Carry it out willingly as if it were their own decision.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-043",
+      "front": "How much reading time equals 15 minutes per day for a year?",
+      "back": "5,475 minutes.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-044",
+      "front": "How much time is 5,475 minutes equivalent to?",
+      "back": "Over 91 hours in a year.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-046",
+      "front": "What did Mark Twain say about people who do not read good books?",
+      "back": "They have no advantage over people who cannot read.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-049",
+      "front": "What is one of the most important ways to learn in firefighting?",
+      "back": "On-the-job training.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-051",
+      "front": "What should a firefighter do if they have not been assigned a mentor?",
+      "back": "Ask someone they respect to mentor them.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-056",
+      "front": "What does being educated mean in the summary?",
+      "back": "Continuing to acquire appropriate information from reliable sources to understand your duties, policies, and procedures.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-057",
+      "front": "What should firefighter education be?",
+      "back": "Broad and never-ending.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-058",
+      "front": "What should you do every day to increase knowledge?",
+      "back": "Consider retiring better informed each day.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-059",
+      "front": "What is \u201cthe biggest room in the fire station\u201d?",
+      "back": "The room for improvement.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-060",
+      "front": "What are the author\u2019s suggestions for becoming more educated?",
+      "back": "Commit to continual learning, remain alert, listen, observe, learn from everything, read textbooks, attend classes, talk to great people, and ask questions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-064",
+      "front": "What is the objective behind standard operating procedures?",
+      "back": "To provide information on the best way to operate.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-066",
+      "front": "What must a leader sometimes do even when SOPs are not enough?",
+      "back": "Adapt and make tough decisions without hesitation.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-067",
+      "front": "What does being adaptable mean?",
+      "back": "Being able to adjust quickly to rapidly changing conditions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-070",
+      "front": "What must firefighters do in today\u2019s fire service?",
+      "back": "Revise strategies on the fly.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-071",
+      "front": "What does being resourceful mean?",
+      "back": "Skillfully, safely, and promptly navigating situations regardless of available tools, staffing, or resources.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-072",
+      "front": "What should firefighters do when resources are not available?",
+      "back": "Find a way below, at, or around the problem and show initiative.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-076",
+      "front": "What are today\u2019s leaders expected to do?",
+      "back": "Anticipate problems and meet them as they come.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-079",
+      "front": "What should adaptable firefighters do regardless of tools, staffing, and resources?",
+      "back": "Skillfully, safely, and promptly navigate a variety of situations.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-080",
+      "front": "What are the author\u2019s suggestions for becoming more adaptable?",
+      "back": "Educate yourself, practice being proactive, consider alternatives, make tough decisions quickly, and stay mentally and physically alert.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-081",
+      "front": "What is the word determined synonymous with in firefighting?",
+      "back": "Heroic.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-082",
+      "front": "What does it mean to be determined?",
+      "back": "To have the end goal in mind and not stop until that goal is achieved.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-083",
+      "front": "What must every firefighter in the country have on their wall?",
+      "back": "The risk assessment statement.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-084",
+      "front": "What is the risk assessment statement?",
+      "back": "Risk a lot to save savable lives; risk little to save savable property; risk nothing for lives and property already lost.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-088",
+      "front": "What are determined leaders able to communicate?",
+      "back": "The goal to others.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-089",
+      "front": "What is the easy part of setting a goal?",
+      "back": "Setting the goal.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-090",
+      "front": "What is the hard part of setting a goal?",
+      "back": "Following through.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-095",
+      "front": "What must a firefighter still have along with determination?",
+      "back": "Proper risk assessment and calculated actions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-099",
+      "front": "What must fire service leaders set goals around?",
+      "back": "The fire station, training ground, and incident scene.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-101",
+      "front": "What does being determined mean in the summary?",
+      "back": "Having laser-sharp focus on the goal you are trying to achieve.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-102",
+      "front": "What is the difference between determined and aggressive?",
+      "back": "Determined in firefighting is synonymous with heroic, not aggressive or strong-minded.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-110",
+      "front": "What should leaders be enthusiastic about?",
+      "back": "The job and their vision.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-111",
+      "front": "What should leaders do when dealing with problems?",
+      "back": "Talk to someone about the right way to handle the situation.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-113",
+      "front": "What should firefighters remember about the chain of command?",
+      "back": "Respect it and solve problems through the proper level when possible.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-114",
+      "front": "What should firefighters ask before criticizing, condemning, or complaining?",
+      "back": "\u201cIs mine worth catching?\u201d",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-116",
+      "front": "What should enthusiasm be used as?",
+      "back": "A springboard.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-120",
+      "front": "What are enthusiastic people like?",
+      "back": "Optimistic, cheerful, and willing to accept challenges.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-122",
+      "front": "What are the author\u2019s suggestions for improving enthusiasm?",
+      "back": "Understand and believe in the mission of your organization and reduce loss of life and property.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-128",
+      "front": "What is reliability?",
+      "back": "The ability of a person to perform and maintain his or her functions in routine and hostile circumstances.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-129",
+      "front": "What should people be able to count on a reliable fire service leader to do?",
+      "back": "Get the job done every time.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-133",
+      "front": "What is integrity according to the author?",
+      "back": "Doing the right thing when no one is watching.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-139",
+      "front": "What are the suggestions for improving reliability?",
+      "back": "Complete chores and assignments daily, become proficient, take initiative, and verbalize commitment to quality leaders.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-141",
+      "front": "What must a selfless leader do in the fire service?",
+      "back": "Take one step further than what happens on the fireground.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-145",
+      "front": "What should leaders do when a firefighter does something right?",
+      "back": "Give credit and offer praise.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-147",
+      "front": "What should leaders do if they want credit when things go right?",
+      "back": "Be willing to take blame when things go wrong.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-151",
+      "front": "What should talented people know?",
+      "back": "That you feel that way about them.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-152",
+      "front": "What should a great leader say as often as possible?",
+      "back": "\u201cGreat job!\u201d and \u201cThank you!\u201d",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-157",
+      "front": "What is the true definition of selfless?",
+      "back": "Having little or no concern for oneself.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-158",
+      "front": "What is arguably the most selfless job on the planet?",
+      "back": "Firefighting.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-169",
+      "front": "What is the 3U method?",
+      "back": "A method to help determine how to handle a situation.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-170",
+      "front": "What should leaders always keep in mind about people?",
+      "back": "People want someone to lead them.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-172",
+      "front": "What does being tough mean in the summary?",
+      "back": "Being strong and resilient, able to withstand adverse conditions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-175",
+      "front": "What must be balanced with toughness?",
+      "back": "The ability to endure great strain without breaking.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-176",
+      "front": "What are the suggestions for improving toughness?",
+      "back": "Learn to love the fight, cultivate the love of competition, improve mental toughness, and maintain consistent physical training.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-177",
+      "front": "What are firefighters expected to show the public?",
+      "back": "Respect, compassion, and consideration.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-179",
+      "front": "What are firefighters described as in the figure?",
+      "back": "The epitome of public servants.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-183",
+      "front": "What should firefighters treat people\u2019s personal possessions as?",
+      "back": "As if they are their own.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-192",
+      "front": "What does showing empathy mean?",
+      "back": "Being kind and tactful when dealing with people who have just lost property, valuables, or loved ones.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-193",
+      "front": "What is the suggestion for improving empathy?",
+      "back": "Treat others the way you would like to be treated.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-194",
+      "front": "What is assertiveness?",
+      "back": "A core communication skill.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-195",
+      "front": "What does being assertive mean?",
+      "back": "Expressing yourself effectively and standing up for your point of view while respecting others.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-197",
+      "front": "What is assertiveness not about?",
+      "back": "Being confrontational and direct just for its own sake.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-198",
+      "front": "What is assertiveness about?",
+      "back": "Being firm.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-201",
+      "front": "What should firefighters always remember about risk assessment?",
+      "back": "Risk a lot to save savable lives, little for savable property, and nothing for already-lost lives or property.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-203",
+      "front": "What is posture?",
+      "back": "A summary of character qualities, including attitude, belief system, commitment, and self-image.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-204",
+      "front": "What is true command presence?",
+      "back": "An incident commander in control, giving precise instructions, and making proactive decisions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-205",
+      "front": "What is assertive communication based on?",
+      "back": "Mutual respect.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-206",
+      "front": "What must assertive leaders do?",
+      "back": "Make decisions, communicate decisions, and give direction.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-207",
+      "front": "What should assertive leaders avoid doing?",
+      "back": "Thinking about doing something without acting.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-208",
+      "front": "What is the quoted definition of assertive leaders?",
+      "back": "They express themselves effectively and stand up for their point of view while respecting others.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-212",
+      "front": "What are the suggestions for improving assertiveness?",
+      "back": "Develop self-awareness, know your opinion, be self-assured when making decisions, and remain adaptable.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-221",
+      "front": "What must politicians and community leaders understand about fire department reductions?",
+      "back": "Understaffing and delayed response can affect life safety and incident outcomes.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-224",
+      "front": "What is moral courage?",
+      "back": "Inner strength to stand up for what is right and accept blame when something is your fault.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-225",
+      "front": "What is physical courage?",
+      "back": "Continuing to function effectively when physical danger is present.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-226",
+      "front": "What is courageous communication?",
+      "back": "Having necessary hard conversations during difficult circumstances.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-227",
+      "front": "What does courageous communication mean?",
+      "back": "Not allowing how you want things to be to color how things actually are.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-234",
+      "front": "What is the difference between courage and fearlessness?",
+      "back": "Courage manages fear; it does not require the absence of fear.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-235",
+      "front": "What are the suggestions for improving courage?",
+      "back": "Practice self-discipline and calmness, do what is required, and keep in mind that courage is the management of fear.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-238",
+      "front": "What is the fire service rich in?",
+      "back": "Tradition and honor.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-241",
+      "front": "What is honorable about firefighter brotherhood?",
+      "back": "It is more than a bumper sticker; it is shown through action.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-246",
+      "front": "What must firefighters work to preserve?",
+      "back": "Their honorable reputation.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-252",
+      "front": "What is strong leadership based on?",
+      "back": "Character.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-253",
+      "front": "What is character built on?",
+      "back": "Honor and integrity.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-257",
+      "front": "Who should firefighters surround themselves with?",
+      "back": "Ethical people.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-267",
+      "front": "What is a senior firefighter who does not share knowledge \u201cmore valuable than\u201d?",
+      "back": "A door chock.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-268",
+      "front": "What is a firefighter\u2019s duty as a leader?",
+      "back": "Pass knowledge and experience to new members.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-269",
+      "front": "According to the author, what is a fire service leader's job?",
+      "back": "To make good decisions.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-277",
+      "front": "What are gesture clusters?",
+      "back": "When a person is nervous, he or she subconsciously groups together gestures that make him or her easy to read.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-278",
+      "front": "According to the author, what simple guide should you remember when making changes?",
+      "back": "(1) Get the facts, (2) prepare, and (3) present.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-280",
+      "front": "What does moral courage mean?",
+      "back": "Having the inner strength to stand up for what is right and to accept blame when something is your fault.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-281",
+      "front": "What does physical courage mean?",
+      "back": "That you can continue to function effectively when there is physical danger present.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-282",
+      "front": "What does courageous communication mean?",
+      "back": "That you are willing to have the hard conversations that are necessary to lead during difficult circumstances.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-283",
+      "front": "According to the author, how should you communicate courageously?",
+      "back": "You never allow the way you would like things to be to color the way they really are.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-285",
+      "front": "According to the author, what is the four-step learning process?",
+      "back": "You do it, they watch.\nYou do it along with them.\nThey do it, you watch.\nYou let them do the task alone.",
+      "tier": 2,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c3p1-009",
+      "front": "What should leaders do instead of taking credit?",
+      "back": "Utilize the talents of their team.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-011",
+      "front": "What is a true leader's role regarding team talents?",
+      "back": "Know the talents of team members and utilize them.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-013",
+      "front": "What should leaders identify in team members?",
+      "back": "Their gifts, strengths, and weaknesses.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-015",
+      "front": "What is delegation one of the most important aspects of?",
+      "back": "Time management.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-020",
+      "front": "What should delegation demonstrate to team members?",
+      "back": "Faith and confidence in them.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-022",
+      "front": "What should leaders avoid after delegating?",
+      "back": "Constantly looking over shoulders and micromanaging.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-023",
+      "front": "What is delegation NOT?",
+      "back": "Passing the buck.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-030",
+      "front": "What should be considered when selecting a delegate?",
+      "back": "Talent, skills, ability, knowledge, enthusiasm, and time.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-037",
+      "front": "What should delegates be encouraged to do?",
+      "back": "Ask questions.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-039",
+      "front": "What should the delegate clearly understand?",
+      "back": "The desired outcome and expectations.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-041",
+      "front": "What should communication lines remain?",
+      "back": "Open.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-042",
+      "front": "What should occur on long projects?",
+      "back": "Regular progress meetings.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-045",
+      "front": "What should leaders do when honest mistakes occur?",
+      "back": "Provide guidance and support.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-050",
+      "front": "What should leaders avoid when rewarding high performers?",
+      "back": "Overloading them with all the work.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-051",
+      "front": "What is the purpose of delegation?",
+      "back": "Team success and development.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-052",
+      "front": "What is the 3U Method used for?",
+      "back": "Dealing with subordinate problems.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-054",
+      "front": "What is a subordinate?",
+      "back": "Someone lower in rank or subject to authority.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-055",
+      "front": "What is insubordinate?",
+      "back": "Disobedient to authority.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-056",
+      "front": "What is the purpose of a subordinate interview?",
+      "back": "Fact-finding and problem resolution.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-078",
+      "front": "What should occur if an employee is unable?",
+      "back": "Additional intervention and documentation.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-079",
+      "front": "What should occur if an employee is unwilling?",
+      "back": "Immediate corrective measures and discipline.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-080",
+      "front": "What is wrong when addressing employee problems?",
+      "back": "Assuming deliberate wrongdoing immediately.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-082",
+      "front": "What is constructive criticism?",
+      "back": "Criticism intended to improve performance.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-089",
+      "front": "What is the sandwich technique?",
+      "back": "Positive comment, criticism, positive comment.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-090",
+      "front": "What is freelancing?",
+      "back": "Acting outside the established action plan.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-095",
+      "front": "What is one negative result of repeated freelancing?",
+      "back": "Being viewed as unreliable or cowardly.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-096",
+      "front": "What must leaders determine before preventing freelancing?",
+      "back": "Why it occurred.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-098",
+      "front": "Who is responsible for organizational freelancing problems?",
+      "back": "The organization and its leaders.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-110",
+      "front": "What are positional leaders?",
+      "back": "Positional leaders are those who simply have a title, rank, or position of authority.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-112",
+      "front": "What is the sandwich technique?",
+      "back": "Placing the performance issue between two compliments.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-113",
+      "front": "According to the author, where should training begin when preventing freelancing?",
+      "back": "By reviewing your organization's policies and procedures (or standard operating procedures) and other related documents.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-114",
+      "front": "What should occur after reviewing policies and procedures when preventing freelancing?",
+      "back": "Practice daily.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-115",
+      "front": "According to the author, training is fantastic, but what is just as important?",
+      "back": "Follow-up.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-118",
+      "front": "What must a prospective mentee be willing to do?",
+      "back": "Grow and change.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-121",
+      "front": "According to the author, who gets things done?",
+      "back": "Busy people.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-122",
+      "front": "Who should mentors seek to mentor?",
+      "back": "People who value their time and act on the knowledge passed down to them.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-124",
+      "front": "According to the author, what is the future of your organization?",
+      "back": "The attitude of the person who holds the job.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-128",
+      "front": "What is a purposeful mentee?",
+      "back": "A person who has a specific intent to apply what he or she receives from mentoring.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-132",
+      "front": "According to the author, what could happen if you invest time and effort into someone who has not displayed loyalty?",
+      "back": "It could come back to bite you in the end.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-133",
+      "front": "According to the author, loyalty is not only a requirement for those who join your department, but also what?",
+      "back": "A requirement for success in general.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-134",
+      "front": "According to Zig Ziglar, what is the number one key to success?",
+      "back": "Loyalty.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-136",
+      "front": "What is accountability the best way to measure?",
+      "back": "A mentor's work progress.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-137",
+      "front": "What is accountability the modern-day form of?",
+      "back": "A progress report.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-139",
+      "front": "What should mentors remember when choosing individuals to mentor?",
+      "back": "These people are future leaders and their success will provide a win-win scenario for both the individual and the organization.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-140",
+      "front": "According to the author, when do people rarely improve?",
+      "back": "When they only have themselves to copy.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-141",
+      "front": "Who should you surround yourself with to increase your chances of success?",
+      "back": "People who are smarter, more talented, and just as driven.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-142",
+      "front": "According to the author, what will profoundly increase your chances of success?",
+      "back": "Surrounding yourself with people who are smarter, more talented, and just as driven.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-143",
+      "front": "According to the author, what should you never believe at any point in your career?",
+      "back": "That you don't need a mentor of your own.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-144",
+      "front": "What should you remind yourself every day?",
+      "back": "That you will not learn anything new by talking more than listening.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-146",
+      "front": "According to the author, what must a leader do to solve morale problems in the workplace?",
+      "back": "Step up and begin to develop an action plan.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-147",
+      "front": "According to the author, who is responsible for morale in the workplace?",
+      "back": "Every firefighter is responsible for his or her actions, and every individual's actions are part of the overall level of morale around the workplace.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-148",
+      "front": "According to the author, what is one cause of low morale in the workplace?",
+      "back": "People who \"drag around dead weight,\" otherwise known as lazy coworkers who will not discipline themselves.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-149",
+      "front": "According to the author, what causes more resentment than anything else?",
+      "back": "Gossip and rumor.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-150",
+      "front": "According to the author, what should you do instead of letting individual concerns linger?",
+      "back": "Have an open-door policy and listen to the concerns of your coworkers.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-006",
+      "front": "What should leaders praise?",
+      "back": "The act, not just the person.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-007",
+      "front": "What is a performance evaluation (PE)?",
+      "back": "A tool to express appreciation and ensure accountability.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-010",
+      "front": "What should PEs be used for?",
+      "back": "Both recognition and accountability.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-012",
+      "front": "What should every meeting have?",
+      "back": "An agenda.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-027",
+      "front": "What should occur during the planning stage?",
+      "back": "Form a committee and define goals and objectives.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-028",
+      "front": "What should be done during research?",
+      "back": "Gather facts and seek existing successful models.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-029",
+      "front": "What should a developed SOP include?",
+      "back": "Purpose, scope, responsibility, and procedures.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-030",
+      "front": "What should happen before implementation?",
+      "back": "Pilot testing and review.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-031",
+      "front": "What should be asked during evaluation?",
+      "back": "Is the program still meeting objectives?",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-033",
+      "front": "What are three subconscious aspects of communication?",
+      "back": "Voice, body language, and appearance.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-035",
+      "front": "What are gesture clusters?",
+      "back": "Groups of gestures that reveal attitudes or emotions.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-054",
+      "front": "How much time should an IC spend listening versus talking?",
+      "back": "About 80% listening and 20% talking.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-055",
+      "front": "What is one of the most dangerous problems on the fireground?",
+      "back": "Poor communication.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-058",
+      "front": "What should be obtained before using a structure for training?",
+      "back": "Written permission and legal authorization.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-060",
+      "front": "What should a lesson plan include?",
+      "back": "Objectives, safety precautions, and drill details.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-061",
+      "front": "What should firefighters do before training begins?",
+      "back": "Inspect hazards and secure unsafe areas.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-062",
+      "front": "What is one major challenge in fire service report writing?",
+      "back": "Lack of training and writing skills.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-069",
+      "front": "What is the goal of a report?",
+      "back": "Prove it.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-076",
+      "front": "According to the author, what should organizations do a year or two after implementing a program?",
+      "back": "Revisit the program, review the standards, and revise them.",
+      "tier": 2,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c4-001",
+      "front": "What is Chapter 4 about?",
+      "back": "Customer Service.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-009",
+      "front": "What is a smart leader able to recognize?",
+      "back": "When a person representing the organization does something good, it makes the organization shine.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-012",
+      "front": "What must customer service culture have?",
+      "back": "A clear and focused objective or mission.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-013",
+      "front": "Who plays a role in creating culture?",
+      "back": "Everyone.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-014",
+      "front": "Who usually has the greatest impact on an organization?",
+      "back": "Those at the top of the organization.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-022",
+      "front": "What is the right result for a service-based organization?",
+      "back": "Providing the best customer care possible.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-028",
+      "front": "According to the chapter, the customer is always what?",
+      "back": "Right.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-030",
+      "front": "Who is a customer?",
+      "back": "Anyone who interacts with your organization on any level.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-034",
+      "front": "What is your purpose in customer service?",
+      "back": "Find a need and fill it.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-057",
+      "front": "What should firefighters do when dealing with civilians?",
+      "back": "Be professional at all times.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-058",
+      "front": "What should firefighters control when dealing with the public?",
+      "back": "Their emotions.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-071",
+      "front": "According to Henry Ford, who pays the wages?",
+      "back": "The customer.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-072",
+      "front": "How should firefighters show appreciation?",
+      "back": "By providing the highest level of customer service possible.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-074",
+      "front": "What is the responsibility of readers of this book?",
+      "back": "Educate newer members.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-082",
+      "front": "What should leaders do when members act inappropriately?",
+      "back": "Correct behavior immediately.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-084",
+      "front": "What is service really about?",
+      "back": "Meeting customers\u2019 needs and adding value.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-088",
+      "front": "What is the lifeblood of the fire service?",
+      "back": "Customer service.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-094",
+      "front": "What is the purpose of a team's existence?",
+      "back": "To serve.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-095",
+      "front": "According to Gary Vaynerchuk, what is the best marketing strategy?",
+      "back": "Care.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-099",
+      "front": "How many opportunities does a department with 6,000 calls have to pursue excellence?",
+      "back": "6,000 opportunities.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-100",
+      "front": "What should firefighters do before forcing entry if possible?",
+      "back": "Consider less damaging alternatives.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-125",
+      "front": "What does 'The customer is the event' mean?",
+      "back": "Focus on the customer, not yourself.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-138",
+      "front": "Who can you manage?",
+      "back": "Yourself.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-141",
+      "front": "What should always prevail when dealing with customers?",
+      "back": "A cooler head.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-147",
+      "front": "What should firefighters portray during downtime?",
+      "back": "Professionalism.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-149",
+      "front": "What is one of the chapter's central themes?",
+      "back": "Customer service is everyone's responsibility.",
+      "tier": 2,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c5-001",
+      "front": "What is the title of Chapter 5?",
+      "back": "Call to Action.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-002",
+      "front": "What is the difference between a problem and an opportunity?",
+      "back": "Attitude and perspective.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-006",
+      "front": "What is a leader's job regarding adversity?",
+      "back": "Prepare for success and become the solution.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-010",
+      "front": "What is situational awareness?",
+      "back": "Gathering all available facts and assessing the situation.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-012",
+      "front": "What is risk versus reward?",
+      "back": "Weighing pros and cons based on knowledge and experience.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-015",
+      "front": "What does getting comfortable being uncomfortable mean?",
+      "back": "Accepting discomfort as necessary for growth.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-016",
+      "front": "Who are the critical few?",
+      "back": "Influential people who impact others.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-018",
+      "front": "What does edifying mean?",
+      "back": "Encouraging and building up others.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-019",
+      "front": "What is delayed gratification?",
+      "back": "Working now for rewards later.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-021",
+      "front": "What is the brotherhood of the fire service based on?",
+      "back": "Reliance on one another during difficult times.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-025",
+      "front": "What is a dominant thought?",
+      "back": "The thought you think about most.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-029",
+      "front": "What are we the sum total of?",
+      "back": "Our thoughts.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-031",
+      "front": "What is vision?",
+      "back": "Long-range goals.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-032",
+      "front": "What is more important than knowing how?",
+      "back": "Knowing why.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-035",
+      "front": "What should leaders do before starting projects?",
+      "back": "Establish goals.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-036",
+      "front": "What is a dream?",
+      "back": "The desired destination.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-037",
+      "front": "What is a goal?",
+      "back": "The process that gets you to the dream.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-041",
+      "front": "What is an attainable goal?",
+      "back": "A realistic goal that can be achieved in a timeframe.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-042",
+      "front": "What is a measurable goal?",
+      "back": "A goal with criteria to track progress.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-046",
+      "front": "What are long-range goals?",
+      "back": "Big-picture goals extending beyond one year.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-058",
+      "front": "What should be included when writing goals?",
+      "back": "Goal priority and how success will be measured.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-061",
+      "front": "What does upholding integrity mean?",
+      "back": "Aligning goals with values.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-062",
+      "front": "What does suspend reality mean?",
+      "back": "Think beyond limitations.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-064",
+      "front": "What is the biggest communication mistake?",
+      "back": "Lack of clarity.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-068",
+      "front": "What is the foundation of trust?",
+      "back": "Being true to your word.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-075",
+      "front": "What should leaders focus on instead of critics?",
+      "back": "Those they are reaching and influencing.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-076",
+      "front": "What must followers see from leaders?",
+      "back": "Commitment through action.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-077",
+      "front": "What is the final call of the chapter?",
+      "back": "Step up and lead.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-078",
+      "front": "According to the author, what do successful people look at when they are in a room full of their peers?",
+      "back": "Those who have failed the most.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-079",
+      "front": "According to the author, what do successful people look at when they are looking at a person who has failed the most?",
+      "back": "Success.",
+      "tier": 2,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-081",
+      "front": "According to the author, what develops character?",
+      "back": "Crisis.",
+      "tier": 2,
+      "chapter": 5
+    }
+  ]
+}

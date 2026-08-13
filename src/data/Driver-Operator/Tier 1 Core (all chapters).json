@@ -1,0 +1,1849 @@
+{
+  "id": "do-tier1",
+  "title": "Driver/Operator \u2014 Tier 1 Core Deck",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Tier 1 Core (all chapters)",
+  "cards": [
+    {
+      "id": "c1-007",
+      "front": "What are the three levels of EVT (Emergency Vehicle Technician) certification?",
+      "back": "Level I, Level II, and Level III (also known as Master EVT).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-018",
+      "front": "List the systems NFPA 1010 requires the D/O to visually and operationally check.",
+      "back": "Batteries, coolant, fuel, oil, steering, tools/appliances/equipment, braking, electrical, hydraulic fluids, tires, belts, and built-in safety systems.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-028",
+      "front": "What are the NFPA 1910 minimum tread depth requirements?",
+      "back": "No less than 4/32 inch (3.2 mm) on any steering axle tire, and 2/32 inch (1.6 mm) on any non-steering axle, measured at any two adjacent major tread grooves.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-029",
+      "front": "What is the maximum tire age per NFPA 1910, and how is age determined?",
+      "back": "A maximum of seven years, determined by the DOT code on the sidewall (date of manufacture).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-038",
+      "front": "What is the maximum acceptable steering wheel play, and on what size wheel?",
+      "back": "No more than 10 degrees in either direction on a 20-inch (500 mm) diameter steering wheel, which is about 2 inches (50 mm) of play in either direction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-051",
+      "front": "How often must apparatus brakes be tested, and what test is required?",
+      "back": "Thoroughly tested at least annually per NFPA 1910. An air brake test is required by many states/provinces before road operation of a commercial vehicle, per AHJ definition.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-056",
+      "front": "What is the composition of diesel exhaust fluid (DEF)?",
+      "back": "A solution of 67.5% deionized water and 32.5% high-purity urea, used in SCR systems to reduce NOx.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-074",
+      "front": "What are the D/O's four documented follow-up actions after checks?",
+      "back": "Conduct daily/weekly checks to find systems needing repair, document the defective system per local policy, notify the immediate supervisor, and follow up until repaired; NFPA 1910 out-of-service items require immediate action.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c1-086",
+      "front": "Scenario: Steering axle tread is below 4/32 inch. What action is required?",
+      "back": "This is below the NFPA 1910 minimum for a steering axle tire; report it and have the apparatus removed from service per AHJ due to unsafe tire condition.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "c2-026",
+      "front": "What are the three NFPA 1550 exceptions to wearing a seat belt while the apparatus is in motion?",
+      "back": "Medical care, tiller training, and hose loading.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-086",
+      "front": "How does center of gravity affect apparatus, and what does NFPA 1550 require regarding speed?",
+      "back": "Fire apparatus are relatively top-heavy with a high center of gravity, making them prone to skidding and rollover from lateral weight transfer. NFPA 1550 requires the AHJ to install a maximum-speed plaque on the dashboard stating the top speed a D/O should never exceed.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-106",
+      "front": "What is the 2-4-12 rule?",
+      "back": "Maintain a two-second interval behind the vehicle ahead for speeds below 55 mph (88 km/h), a four-second interval for speeds above 55 mph (88 km/h), and a 12-second visual lead time (look ahead for hazards and alternate paths of travel).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-111",
+      "front": "What does NFPA 1550 require of non-ABS apparatus carrying 1,000 gallons of water or more?",
+      "back": "They must respond in nonemergency mode.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-112",
+      "front": "At what GVWR does NFPA 1900 require an auxiliary braking system?",
+      "back": "36,000 pounds (18,000 kg) or greater.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-125",
+      "front": "At what speed may an emergency vehicle outrun its audible warning device, and how does speed affect audible distance?",
+      "back": "Above 50 mph (80 km/h) it may outrun the effective range of its siren. Increasing speed by 20 mph (30 km/h) can decrease the audible distance by 250 feet (75 m) or more.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c2-135",
+      "front": "Define baffle and large-diameter hose (LDH).",
+      "back": "Baffle: an intermediate partial bulkhead/partition in a water tank that reduces shifting (surge) of the water load when starting, stopping, or turning. LDH: relay-supply hose 3.5 to 6 inches (90 to 150 mm) in diameter, used to move large volumes of water with minimal pumpers and personnel.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "c3-9",
+      "front": "Why should the apparatus be pulled past the front of the structure when no fire is visible?",
+      "back": "To allow personnel to view three sides of the structure.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-12",
+      "front": "When should the driver/operator remain with the apparatus?",
+      "back": "When connections for water supply or FDCs are needed, or to assist with hoselines, pump operation, or equipment distribution.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-15",
+      "front": "What is the first tactical priority at any incident scene?",
+      "back": "Life safety.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-16",
+      "front": "How should the apparatus be positioned in an obvious rescue situation?",
+      "back": "For the most efficient deployment of all necessary equipment.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-17",
+      "front": "How should apparatus be positioned when protecting exposures?",
+      "back": "So fire streams can be deployed to protect the exposures.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-34",
+      "front": "When is the attack pumper positioned closest to the structure in the inside/outside method?",
+      "back": "When the structure is fewer than five floors tall; the aerial is placed outboard and is assumed long enough to reach over the pumper to the roof.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-35",
+      "front": "Where are aerial apparatus placed when the structure is fewer than five floors?",
+      "back": "Outboard of the pumper.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-37",
+      "front": "When does the attack pumper take the outside position?",
+      "back": "When the structure is five floors or more, so the aerial apparatus gets maximum reach.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-41",
+      "front": "Where should the pumper be positioned to efficiently supply a fire department connection (FDC)?",
+      "back": "As close as possible to the water source.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-47",
+      "front": "Why must the distance between the apparatus and hydrant be judged from the hydrant?",
+      "back": "Because hydrants are located at different distances from curbs.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-51",
+      "front": "Why should the apparatus stop short of the hydrant?",
+      "back": "To allow the intake hose to curve slightly and prevent kinks.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-55",
+      "front": "Where should personnel stand when opening hydrants?",
+      "back": "Behind the hydrant.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-56",
+      "front": "Why must personnel stand behind the hydrant when opening it?",
+      "back": "To prevent injury if a coupling or hydrant cap disconnects or fails.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-57",
+      "front": "What is tandem pumping?",
+      "back": "A form of relay pumping with pumpers positioned close together in the supply hose layout.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-62",
+      "front": "What is an important safety caution during tandem pumping?",
+      "back": "Do not exceed the maximum operating pressure recommended by the hose manufacturer.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-63",
+      "front": "What is dual pumping?",
+      "back": "Using one hydrant with sufficient capacity to supply two pumpers.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-68",
+      "front": "When is Level I staging applied?",
+      "back": "During the initial response of more than one fire department unit.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-69",
+      "front": "When is Level II staging used?",
+      "back": "When a large number of units are responding to an incident.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-76",
+      "front": "When is Level II staging implemented?",
+      "back": "When numerous units are responding, especially during mutual aid or multiple alarms.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-90",
+      "front": "What is the hot zone?",
+      "back": "The area closest to the incident site.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-93",
+      "front": "What is the warm zone?",
+      "back": "The area that abuts the hot zone and extends to the border of the cold zone.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-98",
+      "front": "What is the cold zone?",
+      "back": "The area surrounding the warm zone where support functions are conducted.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-145",
+      "front": "What is a relay?",
+      "back": "Use of two or more pumpers to move water distances that would require excessive pressure if only one pumper were used, or to shuttle water between a source and the scene.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-150",
+      "front": "What is a standpipe system?",
+      "back": "A wet or dry system of pipes in a building that allows firefighters or occupants to connect hoses on different levels for fire fighting operations.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-151",
+      "front": "What is a draft?",
+      "back": "The process of acquiring water from a static source and transferring it into a pump by atmospheric pressure.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-152",
+      "front": "What is a fire department connection (FDC)?",
+      "back": "The point at which the fire department can connect to a sprinkler or standpipe system to boost water pressure and flow.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-153",
+      "front": "What is friction loss?",
+      "back": "The part of total pressure lost as water moves through hose or pipe due to turbulence and roughness of the hose or pipe interior.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-157",
+      "front": "What is static water supply?",
+      "back": "Supply of water at rest that does not provide a pressure head for fire suppression but may be used as a suction source.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-159",
+      "front": "What is a master stream?",
+      "back": "A large-caliber water stream usually supplied by combining two or more hoselines into a manifold or fixed piping that delivers 350 gpm or more.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-166",
+      "front": "What is cavitation?",
+      "back": "A condition in which vacuum pockets form due to localized regions of low pressure at the pump impeller, causing vibration and loss of efficiency.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-172",
+      "front": "Where should supply lines be laid so they do not create problems for later-arriving apparatus?",
+      "back": "Where they are accessible to later-arriving apparatus, so hose does not block access.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-176",
+      "front": "How large should a structural collapse zone be?",
+      "back": "At least one and a half times the height of any structure determined likely to collapse.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-177",
+      "front": "Which positions around a structure are generally considered the safest should a collapse occur?",
+      "back": "The corners of the structure.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-183",
+      "front": "When are drafting operations required?",
+      "back": "When a pumper must be supplied from a static water source such as a hydrant, cistern, storage tank, lake, or stream.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-189",
+      "front": "Only what kind of supply hose may be connected to a fire hydrant?",
+      "back": "Only supply hose that has been designed and tested to withstand positive pressure.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-194",
+      "front": "How should apparatus be positioned so that a collision deflects it safely?",
+      "back": "So that if the vehicle is struck, the apparatus deflects away from the scene rather than toward it.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-195",
+      "front": "How much of the roadway should the apparatus block at a traffic incident?",
+      "back": "The lanes where firefighters are operating, plus one additional lane as a safety zone.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c3-200",
+      "front": "Where should apparatus be positioned relative to the wind at an incident?",
+      "back": "Upwind of the incident whenever possible.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "c4-121",
+      "front": "In the standpipe example of equal transmission, what happens to gauge pressure at the bottom?",
+      "back": "With 100 psi (700 kPa) applied to a 100 ft (30 m) standpipe, the top reads 100 psi but the bottom reads about 143.4 psi (1 000 kPa) due to the water's weight.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-122",
+      "front": "How much does atmospheric pressure drop with altitude, and why does it matter?",
+      "back": "About 1 in Hg or 0.5 psi (3.5 kPa) per 1,000 ft (300 m); this reduces a pumper's effective lift when drafting.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-51",
+      "front": "What is the formula to convert head (feet) to pressure (psi)?",
+      "back": "Pressure (psi) = 0.434 \u00d7 height (ft).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-52",
+      "front": "What pressure is produced by 100 feet of head?",
+      "back": "43.4 psi (300 kPa).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-123",
+      "front": "What is the elevation pressure gain per foot and per meter?",
+      "back": "0.434 psi is gained for every 1 foot of elevation; 9.82 kPa is gained for every 1 meter.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-60",
+      "front": "What does a gauge reading of 10 psi at sea level actually represent?",
+      "back": "10 psig plus 14.7 psi atmospheric pressure (24.7 psia total).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-67",
+      "front": "How does friction loss change when velocity increases in the same size hose?",
+      "back": "It increases by the square of the velocity (doubling velocity = 4\u00d7, tripling = 9\u00d7).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-68",
+      "front": "How does the diameter example illustrate the third principle?",
+      "back": "3\u2075 = 243 and 2.5\u2075 \u2248 97.66, so 243 \u00f7 97.66 \u2248 2.48 \u2014 a 2.5-inch hose has about 2.48\u00d7 the friction loss of a 3-inch hose.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c4-80",
+      "front": "What do hydrant bonnet colors indicate about flow capacity (NFPA color code)?",
+      "back": "Blue = 1,500+ gpm; Green = 1,000\u20131,499 gpm; Orange = 500\u2013999 gpm; Red = less than 500 gpm; Black = out of service.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "c5-4",
+      "front": "What is the typical nozzle pressure for solid stream nozzles on handlines?",
+      "back": "Approximately 50 psi (350 kPa) at the nozzle.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-5",
+      "front": "What is the typical nozzle pressure for solid stream master stream applications?",
+      "back": "Approximately 80 psi (560 kPa) at the nozzle.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-8",
+      "front": "How is the horizontal reach formula adjusted for smooth bore tips larger than \u215e inch?",
+      "back": "Add 5 feet to the 26 for each additional \u215b inch increase in tip size.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-9",
+      "front": "A 1 inch smooth bore tip operating at 50 psi has an approximate reach of how many feet?",
+      "back": "R = \u00bdP + 26 + 5 + 5\nR = \u00bd(50) + 26 + 5 + 5\nR = 25 + 26 + 5 + 5\nR = 61 feet",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-10",
+      "front": "What is the formula for calculating discharge rate (GPM) for a smooth bore nozzle, and what do the variables represent?",
+      "back": "GPM = 29.7 \u00d7 d\u00b2 \u00d7 \u221aNP, where GPM = discharge rate, d = diameter of the orifice (inches), NP = nozzle pressure (psi), and 29.7 is a constant. (Metric: L/min = 0.067 \u00d7 d\u00b2 \u00d7 \u221aNP, d in mm, NP in kPa.)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-11",
+      "front": "Determine the water flow from a 1 inch smooth bore tip operating at 50 psi.",
+      "back": "GPM = (29.7)(d\u00b2)(\u221aNP)\nGPM = (29.7)(1\u00b2)(\u221a50)\nGPM = 210.01 (approx. 210 gpm)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-19",
+      "front": "At what nozzle pressures do most constant flow fog nozzles operate?",
+      "back": "Most operate at 100 psi (700 kPa); some operate at 50 psi (350 kPa) or 75 psi (525 kPa).",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-29",
+      "front": "What are master stream nozzles designed to deliver and how must they be operated?",
+      "back": "Flows greater than 350 gpm (1 400 L/min); they must be properly secured for safe operation due to high nozzle reaction.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-31",
+      "front": "What are the typical operating pressures for master stream appliances?",
+      "back": "Smooth bore streams generally operate at 80 psi (560 kPa); fog appliances generally operate at 100 psi (700 kPa), with some low (50 psi) and high (100 psi) settings.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-34",
+      "front": "What are cellar nozzles and how do they operate?",
+      "back": "Nozzles with a rotating head spun by discharged water through miniature outlets resembling periphery fog nozzles; generally operate at 100 psi (700 kPa), spreading water 360\u00b0.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-35",
+      "front": "What are distributor nozzles and how do they differ from cellar nozzles?",
+      "back": "They have a rotating head but discharge through miniature smooth bore tips (a broken stream) rather than fog outlets, and generally operate at 50 psi (350 kPa).",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-39",
+      "front": "What flow and pressure does the impinging jet section of a piercing nozzle produce?",
+      "back": "A broken stream of approximately 125 gpm (500 L/min) at 100 psi (700 kPa).",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-42",
+      "front": "At what flow rate and pressure do chimney nozzles operate?",
+      "back": "1.5 to 3 gpm (6 to 12 L/min) at a nozzle pressure of 100 psi (700 kPa).",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-44",
+      "front": "What is the formula for solid stream nozzle reaction, and what do the variables represent?",
+      "back": "NR = 1.57 \u00d7 d\u00b2 \u00d7 NP, where NR = reaction (lb), d = nozzle diameter (inches), NP = nozzle pressure (psi), 1.57 = constant. (Metric: NR = 0.0015 \u00d7 d\u00b2 \u00d7 NP, d in mm, NP in kPa, NR in Newtons.)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-46",
+      "front": "Determine the nozzle reaction from a hoseline with a 1\u00bc inch tip operating at 50 psi.",
+      "back": "NR = (1.57)(d\u00b2)(NP)\nNR = (1.57)(1.25\u00b2)(50)\nNR = 122.66 lb (approx. 120 lb)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-61",
+      "front": "What is the field shortcut for solid stream nozzle reaction (customary)?",
+      "back": "NR = Q/3, where Q is the total flow of water in gpm.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-47",
+      "front": "What is the formula for fog stream nozzle reaction, and what do the variables represent?",
+      "back": "NR = 0.0505 \u00d7 Q \u00d7 \u221aNP, where NR = reaction (lb), Q = total flow (gpm), NP = nozzle pressure (psi), 0.0505 = constant. (Metric: NR = 0.022563 \u00d7 Q \u00d7 \u221aNP, Q in L/min, NP in kPa, NR in Newtons.)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-48",
+      "front": "Find the nozzle reaction of a hoseline with a high-rise fog nozzle flowing 200 gpm at 100 psi.",
+      "back": "NR = (0.0505)(Q)(\u221aNP)\nNR = (0.0505)(200)(\u221a100)\nNR = (0.0505)(200)(10)\nNR = 101 lb (approx. 100 lb)",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-62",
+      "front": "What is the field shortcut for fog stream nozzle reaction (customary)?",
+      "back": "NR = Q/2, where Q is the total flow of water in gpm through the nozzle.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c5-64",
+      "front": "What is a handline nozzle?",
+      "back": "Any nozzle that can be safely handled by one to three firefighters and flows less than 350 gpm (1 400 L/min).",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "c8-3",
+      "front": "What is the minimum flow capacity for a fire pump?",
+      "back": "250 gpm (1 000 L/min).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-4",
+      "front": "At what pressure must fire pumps rated up to 3,000 gpm deliver their capacity, and what changes above that?",
+      "back": "Up to 3,000 gpm (12 000 L/min) they deliver capacity at 150 psi (1 000 kPa) NPDP; above 3,000 gpm the NPDP becomes 100 psi (700 kPa).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-121",
+      "front": "In parallel (volume) mode, how much does each impeller supply?",
+      "back": "Each impeller delivers 50% of the pump's rated capacity; combined they equal the full rated flow. Example: a 1,000 gpm pump at 150 psi \u2014 each impeller supplies 500 gpm, combining for 1,000 gpm.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-119",
+      "front": "At what pressure should manual transfer-valve changeovers generally be performed?",
+      "back": "Below about 200 psi (1 400 kPa); many manual valves operate at discharge pressures as high as 200 psi.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-53",
+      "front": "What are common uses of auxiliary engine-driven pumps?",
+      "back": "ARFF vehicles, wildland apparatus, mobile water supply apparatus, trailer-mounted pumps, and portable pumps (skid units up to 500 gpm / 2 000 L/min).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-56",
+      "front": "What type of gauge is the master intake gauge, and what is its range?",
+      "back": "A compound gauge reading 0 to 600 psi (0 to 4 200 kPa) positive and 0 to 30 in Hg (0 to \u2013100 kPa) vacuum.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-60",
+      "front": "Per NFPA 1900, how close must an individual discharge gauge be to its discharge control?",
+      "back": "Within 6 inches (150 mm).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-61",
+      "front": "Per NFPA 1900, how close must a flowmeter be to the pressure gauge for an individual discharge?",
+      "back": "Within 2 inches (50 mm).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-66",
+      "front": "What intake flow must be provided for apparatus with a water tank of less than 500 gallons?",
+      "back": "Piping capable of flowing 250 gpm (1 000 L/min).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-67",
+      "front": "What intake flow must be provided for apparatus with a tank of 500 gallons or greater?",
+      "back": "At least 500 gpm (2 000 L/min) or the capacity of the pump, whichever is less.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-68",
+      "front": "What is a common diameter for tank-to-pump piping?",
+      "back": "Up to 4 inches (100 mm).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-69",
+      "front": "Per NFPA 1900, what size discharge openings must be provided to flow the pump's rated capacity?",
+      "back": "2\u00bd inch (65 mm) discharge openings.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-72",
+      "front": "Per NFPA 1900, to what pressure must all valves be designed and maintained to operate?",
+      "back": "Up to 250 psi (1 750 kPa).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-73",
+      "front": "What minimum tank fill line is required for apparatus with a tank of less than 1,000 gallons?",
+      "back": "At least a 1 inch (25 mm) tank fill line.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-74",
+      "front": "What minimum tank fill line is required for apparatus with a tank of 1,000 gallons or greater?",
+      "back": "At least a 2 inch (50 mm) tank fill line.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-76",
+      "front": "Per NFPA 1900, what must intakes or discharges 3 inches (77 mm) or greater be equipped with?",
+      "back": "Slow-acting valve controls.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-128",
+      "front": "What are discharge drains/bleeders used for?",
+      "back": "Draining or bleeding off water/pressure from the discharge side of a control valve; spool drains handle standing water below 50 psi (350 kPa), and quarter-turn bleeder valves bleed higher pressures.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-129",
+      "front": "What does NFPA 1900 require of a pressure control device's response?",
+      "back": "It must operate within 3 to 10 seconds after the discharge pressure rises and restrict the rise from exceeding 30 psi (210 kPa) above the set level.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-131",
+      "front": "How does an electronic governor protect against cavitation?",
+      "back": "It returns the engine to idle when intake pressure drops below about 30 psi (210 kPa).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c8-132",
+      "front": "At what point above operating pressure should an intake relief valve open?",
+      "back": "When the intake pressure rises more than 10 psi (70 kPa) above the required operating pressure.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "c9-004",
+      "front": "According to NFPA 1900, what must a water tank be capable of supplying?",
+      "back": "The tank must be able to supply the rated capacity of the pump for at least 80% of its volume.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-018",
+      "front": "What minimum residual pressure should be maintained on the master intake gauge during pumping operations?",
+      "back": "At least 20 psi (140 kPa).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-024",
+      "front": "According to NFPA 291, what hydrant classification provides 1,500 gpm or greater?",
+      "back": "Class AA.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-034",
+      "front": "What is the standard rated pressure for hydrant classifications shown in NFPA 291?",
+      "back": "20 psi (140 kPa).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-041",
+      "front": "What are the required outlet components for a standard hydrant?",
+      "back": "One large pumper outlet (4\u20134\u00bd inches) and two 2\u00bd inch hose outlets.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-056",
+      "front": "What size hoselines are typically used for soft intake connections from hydrants?",
+      "back": "Two 2\u00bd inch (65 mm) hoselines or one 3 inch (77 mm) hoseline.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-057",
+      "front": "What is the minimum intake hose size that can connect directly to a pump?",
+      "back": "2\u00bd inches (65 mm).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-058",
+      "front": "How can a D/O increase efficiency when a hydrant only has 2\u00bd inch outlets?",
+      "back": "By connecting a 4 inch (102 mm) or larger intake hose to the 2\u00bd inch (65 mm) hydrant outlet using a 2\u00bd inch (65 mm) reducer coupling.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-065",
+      "front": "What formula is used to calculate percent drop in the percentage method?",
+      "back": "Percent Drop = ((Static \u2212 Residual) \u00d7 100) / Static",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-074",
+      "front": "In Example 9.1, what is the percent drop when static pressure is 70 psi and residual pressure is 63 psi?",
+      "back": "Percent Drop = ((70 \u2212 63) \u00d7 100) / 70 = 10%",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-082",
+      "front": "In Example 9.2, what is the psi drop when static pressure is 65 psi and residual pressure is 58 psi?",
+      "back": "65 \u2212 58 = 7 psi.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-089",
+      "front": "In Example 9.3, how many 250 gpm handlines can operate without dropping residual pressure below 20 psi?",
+      "back": "Four handlines.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-090",
+      "front": "In Example 9.3, what is the initial pressure drop when static pressure is 60 psi and residual pressure is 52 psi?",
+      "back": "60 \u2212 52 = 8 psi.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-092",
+      "front": "What is the new pressure drop when the multiplication factor is applied in Example 9.3?",
+      "back": "4 \u00d7 8 = 32 psi.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-093",
+      "front": "Why would adding another hoseline not be advisable in Example 9.3?",
+      "back": "Because the resulting residual pressure would drop to about 28 psi (60 \u2212 32), too close to the 20 psi minimum to safely add another line.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-105",
+      "front": "What is a pumper outlet nozzle?",
+      "back": "A large hydrant outlet, typically 4 inches (100 mm) or larger.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-106",
+      "front": "What is a steamer connection?",
+      "back": "A large-diameter hydrant outlet, usually 4\u00bd inches (115 mm) or larger.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c9-114",
+      "front": "Why can most electronic governors and relief valves not control discharge pressures below about 90 psi (630 kPa)?",
+      "back": "Because that is their lower control limit; below it, the governor cannot reduce speed or the relief valve cannot open enough to control the low discharge pressure.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "c11-22",
+      "front": "What NFPA standard covers the installation of sprinkler systems?",
+      "back": "NFPA 13.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-23",
+      "front": "What NFPA standard covers sprinkler systems in one- and two-family dwellings and manufactured homes?",
+      "back": "NFPA 13D.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-24",
+      "front": "What NFPA standard provides recommended practices for fire department operations in sprinkler-protected properties?",
+      "back": "NFPA 13E.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-25",
+      "front": "What NFPA standard covers sprinkler systems in low-rise residential occupancies?",
+      "back": "NFPA 13R.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-29",
+      "front": "According to NFPA 13E, what should fire companies do when arriving at a building with an automatic sprinkler system?",
+      "back": "Take prompt action to supply the system by connecting one or more lines to the FDC.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-30",
+      "front": "What is a common configuration of a fire department connection (FDC)?",
+      "back": "A siamese connection with two 2\u00bd inch (65 mm) female inlets leading to a larger pipe (3\u20135 inches).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-35",
+      "front": "According to NFPA 13E, what is the general guideline for supplying pressure to an FDC when specific system information is not available?",
+      "back": "Supply 150 psi (1,050 kPa) into the FDC.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-36",
+      "front": "According to NFPA 13E, what is the maximum pressure for a residential sprinkler system?",
+      "back": "It should not be pressurized more than the water main pressure.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-37",
+      "front": "What NFPA standard covers the installation of standpipe and hose systems?",
+      "back": "NFPA 14.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-39",
+      "front": "What variable affects PDP when supplying standpipe systems with flows exceeding 350 gpm?",
+      "back": "Pressure loss (25 psi [175 kPa]) for flows exceeding 350 gpm (1,400 L/min) in the standpipe.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-42",
+      "front": "Why are pressure-regulating devices important for 1\u00bd inch hose discharges?",
+      "back": "Because the 100 psi (700 kPa) limit for 1\u00bd inch discharges is set so the system is properly designed to flow 500 gpm (2,000 L/min) from the two most remote discharges.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-44",
+      "front": "How much pressure should be added for each floor above the FDC in standpipe operations?",
+      "back": "5 psi (35 kPa) per floor.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-45",
+      "front": "What is the general PDP limit for standpipe operations?",
+      "back": "Do not exceed 200 psi (1,400 kPa) unless the system is designed for higher pressures.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-65",
+      "front": "What does NFPA 1900 require regarding intake relief valves (IRVs)?",
+      "back": "That an intake relief valve be present in a pump\u2019s piping to assist when a surge occurs in the supply system.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-66",
+      "front": "What is the typical pressure setting for intake relief valves (IRVs) in a municipal system?",
+      "back": "Generally 10 psi (70 kPa) above the highest expected system pressure at a hydrant in a municipal system.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-67",
+      "front": "What is the typical pressure setting for intake relief valves (IRVs) in a relay operation?",
+      "back": "20 to 50 psi (140 to 210 kPa) above intake pressure.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-72",
+      "front": "At what pressure are centrifugal pumps rated to deliver maximum volume?",
+      "back": "150 psi (1,050 kPa) at draft.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-75",
+      "front": "What residual pressure is typically maintained at the next pumper in relay operations?",
+      "back": "20 to 50 psi (140 to 210 kPa).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-76",
+      "front": "What is the general discharge pressure limit for relay pumping operations?",
+      "back": "200 psi (1,400 kPa).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-79",
+      "front": "What formula is used to determine the number of pumpers needed in relay operations?",
+      "back": "P = (R \u00f7 D) + 1",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-80",
+      "front": "In the relay distance formula, what does \u201cP\u201d represent?",
+      "back": "Total number of pumpers needed.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-81",
+      "front": "In the relay distance formula, what does \u201cR\u201d represent?",
+      "back": "Total relay distance.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-82",
+      "front": "In the relay distance formula, what does \u201cD\u201d represent?",
+      "back": "Distance between pumpers (from relay tables).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-83",
+      "front": "How should answers be handled when using the relay distance formula?",
+      "back": "Always round up to the nearest whole number.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-84",
+      "front": "What pump capacity is required to flow 750 gpm (3,000 L/min) in relay operations?",
+      "back": "A 250 gpm (1,000 L/min) pumper.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-85",
+      "front": "What pump capacity is required to flow 1,250 gpm (5,000 L/min)?",
+      "back": "A 750 gpm (3,000 L/min) pumper.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-86",
+      "front": "What pump capacity is required to flow 1,500 gpm (6,000 L/min)?",
+      "back": "A 1,000 gpm (4,000 L/min) pumper.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-87",
+      "front": "What pump capacity is required to flow 1,750 gpm (7,000 L/min)?",
+      "back": "A 1,250 gpm (5,000 L/min) pumper.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-92",
+      "front": "How should intake relief valves (IRVs) be set for relay pumpers?",
+      "back": "For a relay pumper, set the adjustable IRV to 10 psi (70 kPa) above the static pressure of the water system it's attached to, or 10 psi (70 kPa) above the discharge pressure of the previous pumper in the relay.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-130",
+      "front": "During relay pumping, at what intake pressure should the D/O stop increasing the throttle to avoid cavitation?",
+      "back": "When the master intake gauge drops below 20 psi (140 kPa).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-138",
+      "front": "Why should standpipe PDPs not exceed 200 psi (1,400 kPa) unless the system is designed for it?",
+      "back": "Because a failure in the standpipe system may occur if it is not designed to exceed 200 psi (1,400 kPa).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c11-139",
+      "front": "In dual pumping, what hydrant flow makes the operation appropriate?",
+      "back": "A hydrant with a flow greater than 1,000 gpm (4,000 L/min), used to supply two pumps acting as attack pumpers on the same hydrant.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "c13-12",
+      "front": "What is the standard application ratio for durable agents when used as an extinguishing agent?",
+      "back": "1:100 (1% solution in water).",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-30",
+      "front": "How does foam stability and performance compare between 0.5% and 1% concentrations with a standard fog nozzle?",
+      "back": "Foam is more stable at 1%, but using more than 0.5% may not increase firefighting performance.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-42",
+      "front": "What is the typical proportioning range for Class B foams?",
+      "back": "1%\u20136%.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-44",
+      "front": "What are the typical concentration percentages for Class B foam?",
+      "back": "1% or 3% for hydrocarbon fuels and 3% or 6% for polar solvent fuels.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-51",
+      "front": "What is the fourth common foam storage method (besides pails, barrels, and totes), and what capacities are typical?",
+      "back": "Apparatus tanks. Foam concentrate tanks on municipal pumpers generally range from 20 to 200 gallons (80 to 800 L), while foam pumpers or tenders may carry 8,000 gallons (32,000 L) or more.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-63",
+      "front": "What is the typical expansion ratio range for most fog nozzles using foam?",
+      "back": "2:1 to 4:1.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-65",
+      "front": "What is the typical pressure required at the eductor for foam operations?",
+      "back": "150 to 200 psi (1,035 to 1,380 kPa).",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-66",
+      "front": "What is the maximum allowable discharge pressure at the eductor?",
+      "back": "It must not exceed 70% of the eductor inlet pressure.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-102",
+      "front": "In batch mixing, how much concentrate and water make 100 gallons of 3% foam solution?",
+      "back": "3 gallons of concentrate added to 97 gallons of water.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-103",
+      "front": "What is the maximum height the eductor should be above the liquid surface of the foam concentrate (pickup tube lift)?",
+      "back": "A maximum of 6 feet (2 m); a higher lift means the inlet is too lean or foam may not be inducted.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-104",
+      "front": "What flow range can a self-educting master stream nozzle deliver?",
+      "back": "In excess of 350 gpm (1,400 L/min), with some master stream foam nozzles delivering up to 14,000 gpm (56,000 L/min).",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c13-106",
+      "front": "According to NFPA 11, what are the expansion ratio ranges for low-, medium-, and high-expansion foam?",
+      "back": "Low-expansion up to 20:1, medium-expansion 20:1 to 200:1, and high-expansion 200:1 to 1,000:1.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "c14-5",
+      "front": "What is the acceleration requirement during a road test?",
+      "back": "The apparatus must accelerate to 35 mph (56 km/h) from a standstill within 25 seconds.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-7",
+      "front": "What is the braking requirement during a road test?",
+      "back": "The apparatus must come to a full stop from 20 mph (30 km/h) within 35 feet (10.5 m).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-8",
+      "front": "What is required in the first hydrostatic test for fire apparatus pumps?",
+      "back": "The pump casing and associated piping must withstand 500 psi (3,500 kPa) for 10 minutes.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-9",
+      "front": "What is required in the second (manufacturer\u2019s predelivery) hydrostatic test?",
+      "back": "The pump and intake piping system must withstand 250 psi (1,750 kPa) for 3 minutes.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-13",
+      "front": "What is the pumping capacity range that requires certification testing under NFPA 1900?",
+      "back": "750 to 3,000 gpm.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-18",
+      "front": "What are the minimum performance tests required by NFPA 1910 for fire pumps?",
+      "back": "Engine speed check, pump engine control interlock, vacuum test, overload test, intake relief valve system test, tank-to-pump flow rate, pump shift indicator, priming system test, pumping test, pressure control test, gauge test, and flowmeter test.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-21",
+      "front": "What is the minimum water level required above the strainer when using a static water source?",
+      "back": "At least 4 feet (1.2 m).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-23",
+      "front": "What is the maximum lift for pumps rated at 1,500 gpm or less?",
+      "back": "10 feet (3 m).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-24",
+      "front": "What is the maximum lift for pumps rated at 1,750 gpm?",
+      "back": "8 feet (2.5 m).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-25",
+      "front": "What is the maximum lift for pumps rated at 2,000 gpm?",
+      "back": "6 feet (2 m).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-28",
+      "front": "What is the minimum barometric pressure required during testing (corrected to sea level)?",
+      "back": "At least 29 inches of mercury (Hg) (100 kPa).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-29",
+      "front": "Up to what altitude are NFPA 1900 suction hose arrangement charts considered accurate?",
+      "back": "Up to 2,000 feet (600 m) above sea level.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-32",
+      "front": "What are the required NPDPs for pump performance testing?",
+      "back": "Performance tests are conducted at four NPDP points: 150 psi (1,050 kPa), 165 psi (1,150 kPa), 200 psi (1,400 kPa), and 250 psi (1,750 kPa). (Note: these are test pressures, not the pumping-test capacity percentages.)",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-34",
+      "front": "What is the required calibration range for pressure gauges used in pump testing?",
+      "back": "A compound gauge from 30 in Hg vacuum to 150 psi (1,050 kPa) for intake, and a gauge from 0 to at least 400 psi (0 to 2,800 kPa) with \u00b15% accuracy to determine pump discharge.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-38",
+      "front": "According to NFPA 1910, how quickly must pumpers be primed based on rating?",
+      "back": "A pumper rated at 1,250 gpm must be primed within 30 seconds, and a pumper rated at 1,500 gpm must be primed within 45 seconds.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-40",
+      "front": "How is an overload test performed on a fire pump?",
+      "back": "By pumping 100% rated capacity at 165 psi NPDP for at least 5 minutes immediately after the rated capacity test at 150 psi.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-41",
+      "front": "What is the acceptable difference between flowmeter and pitot gauge readings during testing?",
+      "back": "They must not differ by more than 10%.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-43",
+      "front": "What are the NFPA 1900 minimum tank-to-pump flow requirements?",
+      "back": "Pumps with tanks under 500 gallons must supply 250 gpm, and tanks of 500 gallons or more must supply at least 500 gpm.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-61",
+      "front": "What are the pumping test capacity percentages and their NPDPs?",
+      "back": "100% of rated capacity at 150 psi (1,050 kPa), 70% of capacity at 200 psi (1,400 kPa), and 50% of capacity at 250 psi (1,750 kPa).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-62",
+      "front": "How long is each portion of the pumping test conducted?",
+      "back": "100% capacity for 20 minutes, then the overload test, then the 200 psi (70%) and 250 psi (50%) tests each for 10 minutes.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-64",
+      "front": "What NPDP and duration are used for the overload test, and where must it be performed in jurisdictions above 2,000 ft?",
+      "back": "100% rated capacity at 165 psi (1,150 kPa) NPDP for at least 5 minutes; in jurisdictions above 2,000 ft (600 m) above sea level, the overload test should be performed as part of acceptance testing.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-67",
+      "front": "What is the minimum hose diameter used to discharge water during the pump test?",
+      "back": "2\u00bd inch (65 mm) hose, though larger diameter hoselines may be used if desired.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c14-68",
+      "front": "What is the required range for a pitot tube gauge when a flowmeter is not used?",
+      "back": "0 to at least 160 psi (0 to 1,100 kPa).",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "c15-001",
+      "front": "What are the three categories of aerial devices according to NFPA 1900?",
+      "back": "Aerial ladders, elevating platforms, and water towers.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-009",
+      "front": "What are the minimum design requirements for folding steps (and the single-step option) at the tip of an aerial ladder?",
+      "back": "Each folding step: minimum design load 500 lb (227 kg) and minimum area 35 in\u00b2 (0.2 m\u00b2). A single step option: minimum design load 500 lb (227 kg) and minimum area 100 in\u00b2 (0.65 m\u00b2).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-011",
+      "front": "What is the minimum tip load capacity required for aerial ladders?",
+      "back": "At least 250 lb (110 kg) when fully extended in the horizontal position.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-015",
+      "front": "What is the minimum floor area required for elevating platforms according to NFPA 1900?",
+      "back": "14 ft\u00b2 (1.3 m\u00b2).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-017",
+      "front": "What is the minimum height required for elevating platform railings?",
+      "back": "At least 42 inches (1,070 mm).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-019",
+      "front": "What is the required flow rate for the platform fog curtain nozzle?",
+      "back": "At least 75 gpm (300 L/min).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-020",
+      "front": "What is the minimum load capacity for elevating platforms when no water is flowing?",
+      "back": "750 lb (375 kg) at any elevation within the normal operating range.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-022",
+      "front": "What minimum water delivery capacity is required for elevating platforms?",
+      "back": "At least 1,000 gpm (4,000 L/min) at 100 psi (700 kPa) nozzle pressure.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-023",
+      "front": "What are the deployment time requirements for elevating platforms?",
+      "back": "Devices 110 ft (34 m) or shorter must go from bedded position to maximum elevation and rotate 90\u00b0 in 150 seconds or less; devices taller than 110 ft (34 m) have no time requirement.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-025",
+      "front": "What are common sizes of telescoping aerial platforms used in North America?",
+      "back": "Common sizes range from 75 to 100 feet (20\u201330 m), though many manufacturers now produce platforms beyond 100 feet (30 m).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-037",
+      "front": "What is the typical flow range of water towers?",
+      "back": "1,000 to 5,000 gpm (4,000 to 20,000 L/min).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-040",
+      "front": "What are the five requirements for a quint apparatus according to NFPA 1900?",
+      "back": "Water tank \u2013 minimum 300 gallons (1,200 L)\nFire pump \u2013 minimum 1,000 gpm (4,000 L/min)\nSupply and attack hose \u2013 at least 30 ft\u00b3 of storage for 2\u00bd-inch (65 mm) or larger hose, plus 3.5 ft\u00b3 of storage for 1\u00bd-inch (38 mm) or larger preconnect hose\nGround ladders \u2013 minimum 85 feet (25 m)\nAerial device or elevated platform \u2013 must meet NFPA 1900 requirements",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-056",
+      "front": "What is the normal hydraulic pressure range for aerial hoisting cylinders?",
+      "back": "850 to 3,000 psi (5,950 to 21,000 kPa).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-067",
+      "front": "What is the minimum internal diameter of telescoping waterway piping?",
+      "back": "Generally at least 4 inches (100 mm).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-077",
+      "front": "What is the typical size and placement of a detachable hoseline for a ladder pipe on an aerial ladder?",
+      "back": "A single 3 or 3\u00bd inch (77 or 90 mm) hoseline running directly up the center of the ladder rungs; it must be attached before the ladder is elevated.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-092",
+      "front": "What is the maximum recommended length for electrical power cords?",
+      "back": "They should not exceed 200 feet (60 m) per reel or cord.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-162",
+      "front": "By how much do aerial ladder tip-load ratings increase, and what is a common example set of ratings?",
+      "back": "Tip load ratings increase in increments of 250 lb (110 kg). Common ratings include 500 lb (227 kg), and in some instances 750 and 1,000 lb (340 and 450 kg).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-164",
+      "front": "What is the minimum height NFPA 1900 requires for the top rails of an aluminum aerial ladder?",
+      "back": "A minimum height of 12 inches (300 mm).",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-165",
+      "front": "What is the fully extended (working) length range for aerial ladders made in North America, and how is working height measured?",
+      "back": "The working length ranges from 50 to over 100 feet (15 to 30 m). Working height is measured from the ground to the highest ladder rung with the ladder at maximum elevation and extension.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c15-177",
+      "front": "What NFPA 1900 quint requirement covers supply and attack hose storage?",
+      "back": "A minimum of 30 ft\u00b3 (1 m\u00b3) of storage for 2\u00bd-inch (65 mm) or larger hose, and 3.5 ft\u00b3 (0.12 m\u00b3) of storage for 1\u00bd-inch (38 mm) or larger preconnect hose.",
+      "tier": 1,
+      "chapter": 15
+    },
+    {
+      "id": "c16-001",
+      "front": "Why should long aerial extensions at low angles be avoided when possible?",
+      "back": "Because they place the maximum amount of stress on the aerial device and can reduce its load-carrying capacity.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-014",
+      "front": "How should aerial apparatus and engines be positioned at buildings up to and including four stories and/or no greater than 60 feet (20 m)?",
+      "back": "Engine companies park on the side of the street closest to the building, and aerial apparatus park on the outside of the engines (so aerials can still reach over the closer engines).",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-016",
+      "front": "What is a scrub area in aerial apparatus operations?",
+      "back": "The footprint of the building or structure that can be covered or reached with the tip of the aerial ladder or elevating platform.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-022",
+      "front": "What defines a rear-mount aerial apparatus?",
+      "back": "Its reach extends from the rear of the apparatus.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-024",
+      "front": "What is a key limitation of rear-mount aerial apparatus compared to mid-mount?",
+      "back": "Less side/tail reach because the vehicle chassis gets in the way when used over the front of the vehicle.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-025",
+      "front": "How does tail swing differ between rear-mount and mid-mount aerial apparatus?",
+      "back": "Rear-mount apparatus can have less tail swing than mid-mount apparatus.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-027",
+      "front": "What is a key advantage of mid-mount aerial apparatus related to height?",
+      "back": "They have a lower overall travel height.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-030",
+      "front": "What is a limitation of mid-mount aerial apparatus regarding scrub area?",
+      "back": "They can provide a limited scrub area \u2014 the entire area that can be reached with the tip of the aerial ladder or bucket.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-032",
+      "front": "Where is an aerial device most stable during operation?",
+      "back": "When it operates in line with the longitudinal axis (apparatus body) \u2014 directly over the front or rear of the vehicle; it is least stable perpendicular to the longitudinal axis.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-033",
+      "front": "How does increasing the aerial device angle away from the longitudinal axis affect tip load?",
+      "back": "It decreases the tip load weight that can be carried safely.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-037",
+      "front": "When approaching from the uphill side of a grade, how should the D/O position the apparatus?",
+      "back": "Drive the apparatus past the fire building and operate the aerial device over the apparatus\u2019s rear.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-038",
+      "front": "When approaching from the downhill side of a grade, how should the D/O position the apparatus?",
+      "back": "Stop the apparatus short of the fire building and operate the aerial device over the front of the apparatus.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-053",
+      "front": "What is aerial reach?",
+      "back": "The functional part of the aerial device that extends away from the apparatus (horizontal and vertical).",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-054",
+      "front": "What are dynamic loads on an aerial device?",
+      "back": "Loads that involve motion \u2014 wind, moving vehicles, earthquakes, vibration, falling objects, and the addition of a mass force to an aerial device or structure. Also known as shock loading.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-055",
+      "front": "What is jackknifing in a tractor-trailer apparatus, and where is stability greatest?",
+      "back": "Turning the tractor at an angle from the trailer. Greatest stability occurs at approximately 60 degrees from in-line with the aerial extending away from this angle; good stability occurs up to 90 degrees; beyond 90 degrees stability decreases rapidly.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-056",
+      "front": "What is short-jacking?",
+      "back": "Setting the stabilizers on one side of an apparatus shorter than the stabilizers on the other side, usually done when access for full stabilization is restricted.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-059",
+      "front": "How large is a building's collapse zone?",
+      "back": "The collapse zone is equal to 1.5 times the building\u2019s height.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-062",
+      "front": "Why must the D/O never set up an aerial apparatus on soft surfaces?",
+      "back": "Because of unanticipated ground settling, which can destabilize the apparatus.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c16-064",
+      "front": "On a crowned street, how can the D/O level the apparatus, and what is the limitation?",
+      "back": "By using the stabilizers to raise one side of the truck. This works only on grades perpendicular to the long centerline of the apparatus, depends on stabilizer type, and generally can only be done with single-chassis vehicles designed to be lifted off the ground.",
+      "tier": 1,
+      "chapter": 16
+    },
+    {
+      "id": "c17-003",
+      "front": "Why are stabilizers lowered before raising the aerial device?",
+      "back": "To eliminate stress on the suspension.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-005",
+      "front": "How is power transferred to the aerial hydraulic system?",
+      "back": "By engaging the power take-off (PTO) or another hydraulic system.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-006",
+      "front": "What is the function of the power take-off (PTO) in aerial apparatus operation?",
+      "back": "It powers the hydraulic pump, which pressurizes fluid in the hydraulic system.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-007",
+      "front": "When should the driver/operator engage the PTO?",
+      "back": "After properly positioning the aerial apparatus.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-010",
+      "front": "What must be done before engaging the hydraulic system PTO while the fire pump is operating?",
+      "back": "Notify personnel on handlines and other nozzles.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-012",
+      "front": "What is the ideal surface for stabilizing an aerial apparatus?",
+      "back": "Near-level pavement, approximately within 2 degrees laterally and longitudinally.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-014",
+      "front": "Why should a stabilizer never be fully activated alone?",
+      "back": "Due to the risk of chassis and torque box damage.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-015",
+      "front": "How should stabilizers be deployed?",
+      "back": "In a multiple-step process (side-to-side or front-to-back).",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-017",
+      "front": "How much grade can an aerial device generally be set to work below?",
+      "back": "About 5 degrees below the level of the turntable.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-018",
+      "front": "What is the \u201c5-degree rule\u201d for stabilizing aerial apparatus?",
+      "back": "Stabilizers can overcome about 5 degrees of grade or terrain unevenness.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-019",
+      "front": "What does it mean for an apparatus to be \u201ckneeling\u201d?",
+      "back": "When the front wheels are off the ground.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-020",
+      "front": "How does kneeling affect the allowable grade for aerial operation?",
+      "back": "It adds about 10 degrees below the level of the turntable.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-021",
+      "front": "When must fulcrum-type stabilizers be fully extended?",
+      "back": "They must be fully extended and not used in all obstruction conditions.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-025",
+      "front": "How much lateral unevenness can most aerial apparatus correct on a grade?",
+      "back": "Up to about 5% grade (5 ft rise over 100 ft).",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-029",
+      "front": "What happens to the center of gravity as the aerial device elevates from the cradle?",
+      "back": "It shifts, placing more weight on the stabilizers.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-030",
+      "front": "As the aerial device rotates while extended, how does the center of gravity change?",
+      "back": "It shifts with the movement of the device, affecting stability.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-031",
+      "front": "If the driver/operator parks on a lateral grade, what happens to the center of gravity?",
+      "back": "It shifts toward the lower side of the apparatus, reducing stability.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-038",
+      "front": "What is a box stabilizer?",
+      "back": "A two-piece stabilizing device with an extension arm that extends from the vehicle and a lifting jack that reaches the ground.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-039",
+      "front": "What is cracking pressure?",
+      "back": "The minimum pressure needed for a check valve to open and permit detectable flow.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-040",
+      "front": "What is a gravity circle in aerial apparatus operations?",
+      "back": "The theoretical safety zone surrounding the center of gravity.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c17-041",
+      "front": "What is a stabilizer shoe?",
+      "back": "A flat metal plate attached to the stabilizer to provide firm footing on the ground.",
+      "tier": 1,
+      "chapter": 17
+    },
+    {
+      "id": "c18-013",
+      "front": "What does NFPA 1910 require regarding load charts on aerial devices?",
+      "back": "NFPA 1910 requires a load limit indicator (load chart) in the form of an instruction plate or indicator that shows the operator\u2019s position and displays the recommended safe load at any combination of aerial extension and elevation.",
+      "tier": 1,
+      "chapter": 18
+    },
+    {
+      "id": "c18-015",
+      "front": "What are the general operating limits for a detachable ladder pipe?",
+      "back": "For safe operation, the aerial should be raised to a steep angle (75\u201380\u00b0) to reduce stress, extended no more than about 80% of its total length, and operated at a maximum of 80 psi (560 kPa) nozzle pressure for a smooth bore tip. These limits help maintain stability and prevent overloading the aerial device.",
+      "tier": 1,
+      "chapter": 18
+    },
+    {
+      "id": "c18-026",
+      "front": "What is the minimum clearance between an aerial device and energized overhead power lines?",
+      "back": "10 feet (3 m).",
+      "tier": 1,
+      "chapter": 18
+    },
+    {
+      "id": "c19-003",
+      "front": "What must the driver/operator (D/O) consider when using an aerial master stream?",
+      "back": "Water volume, stream type, and placement.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-005",
+      "front": "When should aerial master streams NOT be used during fire operations?",
+      "back": "When fire crews are operating inside the building.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-006",
+      "front": "Why are external master stream operations dangerous to interior crews?",
+      "back": "Because they pose a serious safety threat to firefighters inside the structure.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-007",
+      "front": "How much weight does water add to a structure during fire operations?",
+      "back": "About 2,000 pounds for every 250 gpm (1,000 kg per 100 L/min).",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-010",
+      "front": "When is using an aerial device as an exterior standpipe effective?",
+      "back": "When there is no operable standpipe system available.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-012",
+      "front": "Why should victims be lowered from an aerial device instead of jumping?",
+      "back": "Because jumping can create a dynamic load and increase the risk of device failure and injury.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-017",
+      "front": "What is the correct priority order for victim rescue using aerial apparatus?",
+      "back": "1. Most severely threatened by hazard conditions; 2. Largest number of people; 3. People remaining in the hazard area; 4. People in exposed areas.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-019",
+      "front": "How should an aerial platform be positioned for roof rescue?",
+      "back": "The bottom of the platform should be just above and over the edge of the roof.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-027",
+      "front": "What is the recommended safe distance when operating near solar panels?",
+      "back": "15 feet (5 m) with a straight stream; 20 feet (6 m) with a solid stream.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-037",
+      "front": "What are the two safety reasons aerial devices are limited to light- and medium-duty use in water rescues?",
+      "back": "1. Difficulty finding a suitable location to stabilize the apparatus; 2. Risk of the aerial device contacting swift-moving water, which can exert dangerous forces.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-042",
+      "front": "What is a defensive fire attack?",
+      "back": "An attack made from the exterior when interior operations are unsafe.",
+      "tier": 1,
+      "chapter": 19
+    },
+    {
+      "id": "c19-046",
+      "front": "What are the three advantages of positioning aerial apparatus at a corner?",
+      "back": "Access to two sides of the building; improved reach and flexibility; better positioning options for operations.",
+      "tier": 1,
+      "chapter": 19
+    }
+  ]
+}

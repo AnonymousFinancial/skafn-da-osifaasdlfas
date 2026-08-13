@@ -1,0 +1,558 @@
+{
+  "id": "chapter-8",
+  "title": "Chapter 8",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 8 - Fire Pump Characteristics",
+  "cards": [
+    {
+      "id": "c8-1",
+      "front": "What determines the size (rating) of a fire pump?",
+      "back": "Its rated capacity in gallons per minute (gpm) or liters per minute (L/min), per NFPA 1900."
+    },
+    {
+      "id": "c8-3",
+      "front": "What is the minimum flow capacity for a fire pump?",
+      "back": "250 gpm (1 000 L/min)."
+    },
+    {
+      "id": "c8-4",
+      "front": "At what pressure must fire pumps rated up to 3,000 gpm deliver their capacity, and what changes above that?",
+      "back": "Up to 3,000 gpm (12 000 L/min) they deliver capacity at 150 psi (1 000 kPa) NPDP; above 3,000 gpm the NPDP becomes 100 psi (700 kPa)."
+    },
+    {
+      "id": "c8-32",
+      "front": "What does NPDP stand for?",
+      "back": "Net pump discharge pressure."
+    },
+    {
+      "id": "c8-5",
+      "front": "What type of pumps are single- and double-acting piston pumps, rotary gear, and vane pumps?",
+      "back": "Positive displacement pumps."
+    },
+    {
+      "id": "c8-6",
+      "front": "What defines a positive displacement pump?",
+      "back": "It delivers a definite (fixed) volume of water or air with each cycle and is self-priming."
+    },
+    {
+      "id": "c8-7",
+      "front": "What type of pump is the main fire pump on modern apparatus?",
+      "back": "A centrifugal pump."
+    },
+    {
+      "id": "c8-11",
+      "front": "How does a centrifugal pump build pressure?",
+      "back": "By increasing the velocity of the water as it leaves the pump (velocity is converted to pressure)."
+    },
+    {
+      "id": "c8-9",
+      "front": "How are positive displacement pumps used on modern apparatus?",
+      "back": "As priming pumps and for foam concentrate injection."
+    },
+    {
+      "id": "c8-10",
+      "front": "Why is a centrifugal pump called a non-positive displacement pump?",
+      "back": "It does not pump a definite amount of water with each revolution."
+    },
+    {
+      "id": "c8-12",
+      "front": "What is the impeller eye?",
+      "back": "The center opening through which water enters the impeller from the intake."
+    },
+    {
+      "id": "c8-13",
+      "front": "What happens to water once it enters the spinning impeller?",
+      "back": "It is thrown outward to the outer edge of the pump housing, gaining velocity."
+    },
+    {
+      "id": "c8-14",
+      "front": "What dictates the pressure a centrifugal pump develops?",
+      "back": "The speed of the impeller."
+    },
+    {
+      "id": "c8-15",
+      "front": "What dictates a centrifugal pump's capacity (volume)?",
+      "back": "The size of the impeller; a larger impeller has a larger eye allowing greater flow."
+    },
+    {
+      "id": "c8-17",
+      "front": "What is the volute?",
+      "back": "The off-center casing passage that gradually enlarges toward the discharge, converting water velocity into pressure."
+    },
+    {
+      "id": "c8-88",
+      "front": "What are the three factors that influence a centrifugal pump's discharge pressure?",
+      "back": "The amount of water being discharged, the speed at which the impeller turns, and the pressure of the water when it enters from a pressurized source."
+    },
+    {
+      "id": "c8-21",
+      "front": "How does impeller speed relate to pressure developed?",
+      "back": "Pressure increases roughly as the square of the change in impeller speed — doubling impeller speed produces about four times the pressure."
+    },
+    {
+      "id": "c8-22",
+      "front": "How does incoming pressure from a pressurized source affect discharge pressure?",
+      "back": "Incoming pressure adds to the pressure developed by the impeller, increasing discharge pressure."
+    },
+    {
+      "id": "c8-23",
+      "front": "What are the two key limitations of a centrifugal pump?",
+      "back": "It cannot pump air and is not self-priming."
+    },
+    {
+      "id": "c8-102",
+      "front": "What is air lock in a centrifugal pump?",
+      "back": "A condition where trapped air prevents the pump from developing discharge pressure."
+    },
+    {
+      "id": "c8-26",
+      "front": "What is a double-suction impeller and why is it used in single-stage pumps?",
+      "back": "An impeller that takes water in from both sides (both eyes); the two opposing forces cancel lateral thrust, balancing the pump. It also provides a larger waterway for greater flow."
+    },
+    {
+      "id": "c8-108",
+      "front": "What is lateral thrust in a centrifugal pump?",
+      "back": "Side (axial) forces on the impeller, which a double-suction impeller balances by drawing water from both sides."
+    },
+    {
+      "id": "c8-110",
+      "front": "What is radial thrust in a centrifugal pump?",
+      "back": "A side force that develops on the impeller as water goes to the discharge outlet; stripping edges divert water into two streams 180° apart to cancel it."
+    },
+    {
+      "id": "c8-91",
+      "front": "How many impellers does a two-stage centrifugal pump have?",
+      "back": "Two — one per stage, mounted on a single shaft, connected by a transfer valve."
+    },
+    {
+      "id": "c8-111",
+      "front": "What does the transfer valve do on a two-stage pump?",
+      "back": "It switches the pump between series (pressure) and parallel (volume) operation."
+    },
+    {
+      "id": "c8-27",
+      "front": "What are the two operating modes of a two-stage pump?",
+      "back": "Series (pressure) position and parallel (volume) position."
+    },
+    {
+      "id": "c8-94",
+      "front": "What is the difference between series and parallel pumping modes?",
+      "back": "Series (pressure) increases maximum pressure by sending all water through both impellers in sequence; parallel (volume) increases available volume by having each impeller draw from the source."
+    },
+    {
+      "id": "c8-120",
+      "front": "In series (pressure) mode, what limits the maximum volume?",
+      "back": "Volume is limited to what one impeller can supply — normally about ½ the pump's rated capacity."
+    },
+    {
+      "id": "c8-121",
+      "front": "In parallel (volume) mode, how much does each impeller supply?",
+      "back": "Each impeller delivers 50% of the pump's rated capacity; combined they equal the full rated flow. Example: a 1,000 gpm pump at 150 psi — each impeller supplies 500 gpm, combining for 1,000 gpm."
+    },
+    {
+      "id": "c8-103",
+      "front": "What is changeover on a two-stage pump?",
+      "back": "The process of switching the transfer valve between pressure (series) and volume (parallel) operation."
+    },
+    {
+      "id": "c8-29",
+      "front": "What is the danger when switching from volume to pressure?",
+      "back": "It can nearly double the discharge pressure, which can injure firefighters and damage the pump and hoselines."
+    },
+    {
+      "id": "c8-31",
+      "front": "What NPDP should the D/O not exceed when making a changeover?",
+      "back": "50 psi (350 kPa) NPDP."
+    },
+    {
+      "id": "c8-119",
+      "front": "At what pressure should manual transfer-valve changeovers generally be performed?",
+      "back": "Below about 200 psi (1 400 kPa); many manual valves operate at discharge pressures as high as 200 psi."
+    },
+    {
+      "id": "c8-105",
+      "front": "What is a clapper valve and why is it important on a two-stage pump?",
+      "back": "A hinged one-way valve essential to two-stage operation; it must be able to swing freely for the pump to work properly in series (pressure)."
+    },
+    {
+      "id": "c8-33",
+      "front": "What is a multistage centrifugal pump?",
+      "back": "A pump using up to four impellers connected in series to develop high pressure."
+    },
+    {
+      "id": "c8-34",
+      "front": "In a multistage/two-stage pump in series, how do the stages build pressure?",
+      "back": "The first stage raises the pressure and each successive impeller boosts it further; the second stage can raise pressure above 250 psi (1 750 kPa)."
+    },
+    {
+      "id": "c8-35",
+      "front": "Where are multistage high-pressure pumps commonly used?",
+      "back": "In cities with many high-rise buildings, to supply sprinklers and standpipes on upper floors."
+    },
+    {
+      "id": "c8-84",
+      "front": "What is the function of wear rings in a centrifugal pump?",
+      "back": "They maintain a close tolerance between the impeller hub and casing, preventing most water from leaking back from the discharge to the intake."
+    },
+    {
+      "id": "c8-81",
+      "front": "What happens as wear rings wear down?",
+      "back": "More water slips back to the intake, the pump loses efficiency, and eventually it cannot pump its rated capacity; replacing the rings restores capacity."
+    },
+    {
+      "id": "c8-93",
+      "front": "What is deadheading?",
+      "back": "Operating the pump when no water flows from the discharge side."
+    },
+    {
+      "id": "c8-122",
+      "front": "Why is deadheading dangerous?",
+      "back": "With no flow, the energy in the pump heats and can boil the water into steam; the heat can warp or weld the wear rings to the impeller and destroy the pump."
+    },
+    {
+      "id": "c8-36",
+      "front": "What are the two types of seals that seal the pump shaft?",
+      "back": "Packing (mechanical packing) and mechanical seals."
+    },
+    {
+      "id": "c8-37",
+      "front": "What material makes up the most common shaft packing?",
+      "back": "Fibers impregnated with graphite or lead."
+    },
+    {
+      "id": "c8-38",
+      "front": "What is the purpose of a lantern (slinger) ring in shaft packing?",
+      "back": "It provides cooling; a small amount of water leaks around the packing to prevent buildup of excessive heat that could damage the shaft."
+    },
+    {
+      "id": "c8-39",
+      "front": "What problem results if pump packings are too loose?",
+      "back": "Excessive air can be introduced into the pump intake."
+    },
+    {
+      "id": "c8-40",
+      "front": "What problem results if a shaft seal leaks excessively on the intake side?",
+      "back": "It can hinder priming from the onboard tank or during a drafting operation."
+    },
+    {
+      "id": "c8-41",
+      "front": "What is an advantage of mechanical seals over packing?",
+      "back": "They use materials like ceramics or graphite that resist warping, stretching, and corrosion and need no periodic adjustment (but must not run dry or freeze)."
+    },
+    {
+      "id": "c8-123",
+      "front": "What is a thermal relief valve, and what is its limitation?",
+      "back": "A valve mounted on the pump case that automatically opens when the pump overheats to circulate cooling water; however, it cannot save a pump that is running dry."
+    },
+    {
+      "id": "c8-42",
+      "front": "Where is a midship transfer case pump mounted?",
+      "back": "On the frame, in line behind the engine and transmission, driven through a split-shaft transfer (gear) case."
+    },
+    {
+      "id": "c8-124",
+      "front": "How does the impeller speed compare to engine speed on a midship pump, and what are typical ratings?",
+      "back": "The impeller turns about 1.5 to 2.5 times engine speed; midship pump ratings range from 500 to 2,250 gpm (2 000 to 9 000 L/min)."
+    },
+    {
+      "id": "c8-43",
+      "front": "What speedometer reading should a midship transfer case pump show with the engine idling and pump engaged?",
+      "back": "About 10 to 15 mph (15 to 25 km/h)."
+    },
+    {
+      "id": "c8-44",
+      "front": "What does NFPA 1900 require regarding pump engagement in the cab?",
+      "back": "An 'OK to pump' indicator light that signals when the pump is engaged, mirrored at the pump operator's panel."
+    },
+    {
+      "id": "c8-45",
+      "front": "Besides the indicator light, what other signs confirm pump readiness?",
+      "back": "A speedometer reading, transmission gear indicator, and the sound of the pump engaging (fail-safes against a light malfunction)."
+    },
+    {
+      "id": "c8-96",
+      "front": "What is a PTO drive?",
+      "back": "A power take-off drive in which a driveshaft connected to the transmission's PTO drives the pump; used for initial attack, wildland, and mobile water supply, and it allows pump-and-roll."
+    },
+    {
+      "id": "c8-46",
+      "front": "What is a REPTO drive?",
+      "back": "A rear-engine power take-off that drives off the engine's flywheel; used in agriculture, construction, and refuse industries and on some structural apparatus."
+    },
+    {
+      "id": "c8-109",
+      "front": "What is pump-and-roll operation?",
+      "back": "Pumping water while the apparatus is moving."
+    },
+    {
+      "id": "c8-47",
+      "front": "What is a disadvantage of front-mount pumps in cold weather?",
+      "back": "Their exposed position makes the pump and gauges susceptible to freezing; circulating radiator fluid through the pump body can reduce this."
+    },
+    {
+      "id": "c8-50",
+      "front": "What positioning danger applies to front-mount pumps?",
+      "back": "The pump location is in front of the apparatus, which may place the D/O in a vulnerable position exposed to traffic and front-end collision damage."
+    },
+    {
+      "id": "c8-125",
+      "front": "What is a disadvantage of rear-mount pumps regarding the operator?",
+      "back": "A rear-mount configuration can expose the D/O to oncoming traffic more than other mounting positions."
+    },
+    {
+      "id": "c8-51",
+      "front": "What are auxiliary engine-driven pumps?",
+      "back": "Pumps powered by a separate gasoline or diesel engine, independent of the vehicle drive engine."
+    },
+    {
+      "id": "c8-53",
+      "front": "What are common uses of auxiliary engine-driven pumps?",
+      "back": "ARFF vehicles, wildland apparatus, mobile water supply apparatus, trailer-mounted pumps, and portable pumps (skid units up to 500 gpm / 2 000 L/min)."
+    },
+    {
+      "id": "c8-95",
+      "front": "What is the purpose of the transfer (gear) case in a midship pump?",
+      "back": "It transfers engine power from the drivetrain to the pump."
+    },
+    {
+      "id": "c8-54",
+      "front": "What does NFPA 1900 require regarding pump controls and instruments?",
+      "back": "That all controls and instruments necessary to operate the pump be located at the pump operator's panel."
+    },
+    {
+      "id": "c8-55",
+      "front": "What do the master intake and master discharge gauges measure?",
+      "back": "The master intake gauge measures water pressure entering the pump; the master discharge gauge measures pressure as water leaves the pump."
+    },
+    {
+      "id": "c8-56",
+      "front": "What type of gauge is the master intake gauge, and what is its range?",
+      "back": "A compound gauge reading 0 to 600 psi (0 to 4 200 kPa) positive and 0 to 30 in Hg (0 to –100 kPa) vacuum."
+    },
+    {
+      "id": "c8-57",
+      "front": "What does a negative (vacuum) reading on the master intake gauge indicate?",
+      "back": "A vacuum is present — typically when the pump is priming or drafting."
+    },
+    {
+      "id": "c8-58",
+      "front": "What does a master intake vacuum reading of about 20 in Hg (–70 kPa) indicate?",
+      "back": "The pump is approaching capacity and cannot supply additional lines."
+    },
+    {
+      "id": "c8-60",
+      "front": "Per NFPA 1900, how close must an individual discharge gauge be to its discharge control?",
+      "back": "Within 6 inches (150 mm)."
+    },
+    {
+      "id": "c8-61",
+      "front": "Per NFPA 1900, how close must a flowmeter be to the pressure gauge for an individual discharge?",
+      "back": "Within 2 inches (50 mm)."
+    },
+    {
+      "id": "c8-62",
+      "front": "What does the voltmeter on the pump panel indicate?",
+      "back": "The relative condition of the battery/charge."
+    },
+    {
+      "id": "c8-63",
+      "front": "What does the ammeter indicate?",
+      "back": "The status of the vehicle's alternator and charging system."
+    },
+    {
+      "id": "c8-126",
+      "front": "Which electrical gauge does NFPA 1900 require on the panel, and which is optional?",
+      "back": "A voltmeter is required; an ammeter is optional and may also be provided."
+    },
+    {
+      "id": "c8-64",
+      "front": "What does NFPA 1900 require regarding pump piping materials?",
+      "back": "All piping components must be corrosion-resistant."
+    },
+    {
+      "id": "c8-65",
+      "front": "What hydrostatic test must the pump system pass before being placed in service?",
+      "back": "A test of 500 psi (3 500 kPa)."
+    },
+    {
+      "id": "c8-66",
+      "front": "What intake flow must be provided for apparatus with a water tank of less than 500 gallons?",
+      "back": "Piping capable of flowing 250 gpm (1 000 L/min)."
+    },
+    {
+      "id": "c8-67",
+      "front": "What intake flow must be provided for apparatus with a tank of 500 gallons or greater?",
+      "back": "At least 500 gpm (2 000 L/min) or the capacity of the pump, whichever is less."
+    },
+    {
+      "id": "c8-68",
+      "front": "What is a common diameter for tank-to-pump piping?",
+      "back": "Up to 4 inches (100 mm)."
+    },
+    {
+      "id": "c8-112",
+      "front": "What does the tank-to-pump valve control?",
+      "back": "The flow of water from the onboard tank to the fire pump."
+    },
+    {
+      "id": "c8-104",
+      "front": "What is a check valve's purpose in tank-to-pump piping?",
+      "back": "It allows one-way flow, opening when the pump operates under pressure and preventing backflow (e.g., during relay operations)."
+    },
+    {
+      "id": "c8-69",
+      "front": "Per NFPA 1900, what size discharge openings must be provided to flow the pump's rated capacity?",
+      "back": "2½ inch (65 mm) discharge openings."
+    },
+    {
+      "id": "c8-70",
+      "front": "How many 2½-inch discharges must a pump rated 750 gpm or greater have?",
+      "back": "At least two 2½ inch (65 mm) discharges."
+    },
+    {
+      "id": "c8-71",
+      "front": "How many 2½-inch discharges must a pump rated less than 750 gpm have?",
+      "back": "Only one 2½ inch (65 mm) discharge."
+    },
+    {
+      "id": "c8-72",
+      "front": "Per NFPA 1900, to what pressure must all valves be designed and maintained to operate?",
+      "back": "Up to 250 psi (1 750 kPa)."
+    },
+    {
+      "id": "c8-73",
+      "front": "What minimum tank fill line is required for apparatus with a tank of less than 1,000 gallons?",
+      "back": "At least a 1 inch (25 mm) tank fill line."
+    },
+    {
+      "id": "c8-74",
+      "front": "What minimum tank fill line is required for apparatus with a tank of 1,000 gallons or greater?",
+      "back": "At least a 2 inch (50 mm) tank fill line."
+    },
+    {
+      "id": "c8-75",
+      "front": "What is the purpose of a circulator or booster cooling valve (bypass valve)?",
+      "back": "It prevents pump overheating during periods of low or no flow by diverting some discharge water back to the tank."
+    },
+    {
+      "id": "c8-76",
+      "front": "Per NFPA 1900, what must intakes or discharges 3 inches (77 mm) or greater be equipped with?",
+      "back": "Slow-acting valve controls."
+    },
+    {
+      "id": "c8-77",
+      "front": "How slowly must slow-acting valves move from open to closed, and why?",
+      "back": "No less than 3 seconds, to minimize the risk of water hammer when large volumes of water move."
+    },
+    {
+      "id": "c8-127",
+      "front": "What are the two common actuators for ball-type valves?",
+      "back": "Push-pull handles (T-handles) and quarter-turn handles; quarter-turn handles lock by rotating clockwise 90°."
+    },
+    {
+      "id": "c8-128",
+      "front": "What are discharge drains/bleeders used for?",
+      "back": "Draining or bleeding off water/pressure from the discharge side of a control valve; spool drains handle standing water below 50 psi (350 kPa), and quarter-turn bleeder valves bleed higher pressures."
+    },
+    {
+      "id": "c8-78",
+      "front": "What is the purpose of a pressure control device (relief valve or governor)?",
+      "back": "To prevent dangerous pressure increases (overpressure) when a nozzle or line closes suddenly."
+    },
+    {
+      "id": "c8-129",
+      "front": "What does NFPA 1900 require of a pressure control device's response?",
+      "back": "It must operate within 3 to 10 seconds after the discharge pressure rises and restrict the rise from exceeding 30 psi (210 kPa) above the set level."
+    },
+    {
+      "id": "c8-99",
+      "front": "What is a pressure governor and how does it control pressure?",
+      "back": "A device that regulates engine speed to match pump discharge requirements; it cuts engine rpm to reduce pressure rather than dumping water."
+    },
+    {
+      "id": "c8-130",
+      "front": "What are the two operating modes of an electronic pressure governor?",
+      "back": "PSI/PRESSURE mode (used when supplying/pumping) and RPM/THROTTLE mode (used when drafting or supplying)."
+    },
+    {
+      "id": "c8-131",
+      "front": "How does an electronic governor protect against cavitation?",
+      "back": "It returns the engine to idle when intake pressure drops below about 30 psi (210 kPa)."
+    },
+    {
+      "id": "c8-98",
+      "front": "What is a discharge relief valve?",
+      "back": "A pressure control device sensitive to pressure change that relieves excess discharge pressure by dumping water back to the pump intake side; slower to reset than a governor."
+    },
+    {
+      "id": "c8-97",
+      "front": "What is an intake relief valve?",
+      "back": "A valve that protects the pump from excessive intake pressure and water hammer caused by discharge lines closing quickly."
+    },
+    {
+      "id": "c8-79",
+      "front": "What are the two basic types of intake pressure relief valves?",
+      "back": "A master intake relief valve (MIRV), integral to the intake manifold, and an external piston intake relief valve (PIRV), an add-on device."
+    },
+    {
+      "id": "c8-132",
+      "front": "At what point above operating pressure should an intake relief valve open?",
+      "back": "When the intake pressure rises more than 10 psi (70 kPa) above the required operating pressure."
+    },
+    {
+      "id": "c8-133",
+      "front": "How does a priming device enable drafting?",
+      "back": "It creates a vacuum (lower pressure) in the pump and intake hose so atmospheric pressure forces water from the static source into the pump."
+    },
+    {
+      "id": "c8-134",
+      "front": "What are the main categories of primers?",
+      "back": "Positive displacement, exhaust, vacuum, and air primers."
+    },
+    {
+      "id": "c8-135",
+      "front": "How do rotary gear primers work?",
+      "back": "Two gears rotate in a tightly meshed pattern in a watertight case; each tooth pocket carries a definite amount of air/water (positive displacement), using oil/fluid to seal gaps and preserve the pump."
+    },
+    {
+      "id": "c8-136",
+      "front": "Why are rotary vane primers more efficient than rotary gear primers?",
+      "back": "Their moveable vanes automatically compensate for wear, maintaining a tight fit, which makes them much more efficient at pumping air."
+    },
+    {
+      "id": "c8-137",
+      "front": "How does a vacuum primer work and when does it work best?",
+      "back": "It uses the intake-manifold vacuum of a gasoline engine (with a float valve to keep water out of the manifold); it works best at low engine rpm, where engine vacuum peaks."
+    },
+    {
+      "id": "c8-113",
+      "front": "What is the Venturi effect?",
+      "back": "A drop in pressure that occurs as fluid velocity increases through a constriction."
+    },
+    {
+      "id": "c8-138",
+      "front": "How does an air primer work?",
+      "back": "It uses the apparatus air-brake compressor to supply an airline to a jet pump that creates a Venturi effect, priming the pump with no moving parts or lubricants."
+    },
+    {
+      "id": "c8-139",
+      "front": "What are the four temperature control devices used on fire pumps?",
+      "back": "Pump cooler valves, thermal relief valves, engine coolers, and pump heaters."
+    },
+    {
+      "id": "c8-140",
+      "front": "How does a pump cooler valve work?",
+      "back": "It recirculates water from the discharge side back to the intake side of the pump (piping may be only ½ inch / 13 mm) to regulate heat during low/no-flow operation."
+    },
+    {
+      "id": "c8-141",
+      "front": "What is the purpose of engine coolers (marine, radiator, immersion types)?",
+      "back": "They cool the apparatus engine coolant during pumping using water from the fire pump, while keeping fire pump water separate from the engine coolant."
+    },
+    {
+      "id": "c8-142",
+      "front": "What is the purpose of a pump heater?",
+      "back": "A winterization component that keeps the pump and surrounding area warm to prevent freezing damage to the pump, small piping, and gauges."
+    }
+  ]
+}

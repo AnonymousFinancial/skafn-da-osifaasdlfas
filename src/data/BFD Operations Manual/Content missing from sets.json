@@ -1,0 +1,680 @@
+{
+  "id": "ops-gap-fill",
+  "title": "BFD Operations Manual \u2014 Gap-Fill Deck",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Content missing from sets",
+  "description": "Built directly from the source manual, not from the existing decks. Covers the pump pressure charts, friction loss chart, master stream tip flows, standpipe calculation, and appliance pressure add-ons from Chapter 12 (all absent from the existing 1,539 cards), the whole of Chapter 40 Expanding Incidents (uncovered), and other verified facts the existing decks missed.",
+  "cardCount": 82,
+  "sections": [
+    "Pump Pressures \u2014 Preconnects",
+    "Pump Pressures \u2014 2\u00bd\" and 3\"",
+    "Pump Pressures \u2014 Small Lines",
+    "Pump Pressures \u2014 Combined Lays",
+    "Standpipe Calculation",
+    "Friction Loss Chart",
+    "Master Stream Tips",
+    "Pressure Limits & Add-Ons",
+    "Foam Operations",
+    "Hose Loads & Attack Lines",
+    "Chapter 40 \u2014 Expanding Incidents",
+    "Other Source-Verified Facts"
+  ],
+  "cards": [
+    {
+      "id": "opsgap-001",
+      "front": "Pump pressure: 200' of 1\u00be\" (TruID) with a 15/16\" smooth bore?",
+      "back": "130 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-002",
+      "front": "Pump pressure: 200' of 1\u00be\" (Combat) with a 75 PSI fog nozzle?",
+      "back": "135 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-003",
+      "front": "Pump pressure: 200' of 1\u00be\" (Combat) with a 15/16\" smooth bore?",
+      "back": "110 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-004",
+      "front": "Which 1\u00be\" setup requires the highest pump pressure, and what is it?",
+      "back": "200' of 1\u00be\" Combat with a 75 PSI fog nozzle \u2014 135 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-005",
+      "front": "Which 1\u00be\" setup requires the lowest pump pressure, and what is it?",
+      "back": "200' of 1\u00be\" Combat with a 15/16\" smooth bore \u2014 110 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-006",
+      "front": "Both TruID and Combat 1\u00be\" lines can use a 15/16\" smooth bore. What are the two pump pressures?",
+      "back": "TruID: 130 PSI. Combat: 110 PSI.",
+      "section": "Pump Pressures \u2014 Preconnects",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-007",
+      "front": "Pump pressure: 200' of 2\u00bd\" with a 15/16\" smooth bore (high-rise with tip attached)?",
+      "back": "65 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-008",
+      "front": "Pump pressure: 200' of 2\u00bd\" with a 1\u215b\" smooth bore (high-rise without tip)?",
+      "back": "80 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-009",
+      "front": "Pump pressure: 200' of 2\u00bd\" with a 1 3/16\" smooth bore (preconnect)?",
+      "back": "85 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-010",
+      "front": "Pump pressure: 200' of 2\u00bd\" with a Blitz fog?",
+      "back": "180 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-011",
+      "front": "Pump pressure: 200' of 2\u00bd\" with a Blitz 1\u00bd\" smooth bore?",
+      "back": "165 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-012",
+      "front": "Pump pressure: 200' of 3\" with a Blitz fog?",
+      "back": "135 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-013",
+      "front": "Pump pressure: 200' of 3\" with a Blitz 1\u00bd\" smooth bore?",
+      "back": "115 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-014",
+      "front": "How much does switching the Blitz from 2\u00bd\" to 3\" hose reduce pump pressure?",
+      "back": "Fog: 180 down to 135 PSI (45 PSI less). Smooth bore: 165 down to 115 PSI (50 PSI less).",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-015",
+      "front": "Which two nozzle setups on the chart require the highest pump pressures?",
+      "back": "2\u00bd\" Blitz fog at 180 PSI and 2\u00bd\" Blitz 1\u00bd\" smooth bore at 165 PSI.",
+      "section": "Pump Pressures \u2014 2\u00bd\" and 3\"",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-016",
+      "front": "Pump pressure and flow: 100' of 1\u00bd\" with a 100 PSI automatic nozzle?",
+      "back": "125 PSI \u2014 100 GPM.",
+      "section": "Pump Pressures \u2014 Small Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-017",
+      "front": "Pump pressure and flow: 200' booster line with a 100 PSI automatic nozzle?",
+      "back": "175 PSI \u2014 50 GPM.",
+      "section": "Pump Pressures \u2014 Small Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-018",
+      "front": "Which line on the chart requires 175 PSI, and what does it flow?",
+      "back": "The 200' booster line with a 100 PSI automatic nozzle \u2014 50 GPM.",
+      "section": "Pump Pressures \u2014 Small Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-019",
+      "front": "Pump pressure: 200' of 2\u00bd\" plus 200' of 1\u00be\" with a fog nozzle (Combat)?",
+      "back": "155 PSI.",
+      "section": "Pump Pressures \u2014 Combined Lays",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-020",
+      "front": "Pump pressure: 200' of 2\u00bd\" plus 200' of 1\u00be\" with a smooth bore (TruID)?",
+      "back": "150 PSI.",
+      "section": "Pump Pressures \u2014 Combined Lays",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-021",
+      "front": "Pump pressure: 200' of 2\u00bd\" plus 200' of 1\u00be\" with a smooth bore (Combat)?",
+      "back": "130 PSI.",
+      "section": "Pump Pressures \u2014 Combined Lays",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-022",
+      "front": "Give all three combined 2\u00bd\" + 1\u00be\" pump pressures.",
+      "back": "Combat fog 155 PSI, TruID smooth bore 150 PSI, Combat smooth bore 130 PSI.",
+      "section": "Pump Pressures \u2014 Combined Lays",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-023",
+      "front": "What attack line pressures are used in the standpipe calculation?",
+      "back": "80 PSI / 65 PSI.",
+      "section": "Standpipe Calculation",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-024",
+      "front": "How much is added for standpipe friction loss?",
+      "back": "25 PSI.",
+      "section": "Standpipe Calculation",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-025",
+      "front": "How much is added for elevation in a standpipe operation?",
+      "back": "5 PSI per floor, not counting the first floor.",
+      "section": "Standpipe Calculation",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-026",
+      "front": "What can gate the pressure in the stairwell during standpipe operations?",
+      "back": "Standpipe control.",
+      "section": "Standpipe Calculation",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-027",
+      "front": "Build the standpipe pump pressure: what are the components?",
+      "back": "Attack line pressure (80 or 65 PSI), plus 25 PSI standpipe friction loss, plus 5 PSI per floor above the first, plus 3\" friction loss.",
+      "section": "Standpipe Calculation",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-028",
+      "front": "Friction loss at 150 GPM: 100', 300', and 700'?",
+      "back": "5 PSI at 100', 5 PSI at 300', 15 PSI at 700'.",
+      "section": "Friction Loss Chart",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-029",
+      "front": "Friction loss at 200 GPM: 100', 300', 500', and 800'?",
+      "back": "5 PSI at 100', 10 PSI at 300', 15 PSI at 500', 25 PSI at 800'.",
+      "section": "Friction Loss Chart",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-030",
+      "front": "Friction loss at 300 GPM: 100', 300', 500', and 800'?",
+      "back": "10 PSI at 100', 20 PSI at 300', 40 PSI at 500', 60 PSI at 800'.",
+      "section": "Friction Loss Chart",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-031",
+      "front": "Friction loss at 400 GPM: 100', 300', 500', and 800'?",
+      "back": "15 PSI at 100', 40 PSI at 300', 65 PSI at 500', 105 PSI at 800'.",
+      "section": "Friction Loss Chart",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-032",
+      "front": "At 800 feet, how does friction loss compare across 150, 300, and 400 GPM?",
+      "back": "150 GPM is 15 PSI, 300 GPM is 60 PSI, and 400 GPM is 105 PSI.",
+      "section": "Friction Loss Chart",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-033",
+      "front": "Master stream GPM: 1\u00bc\" tip?",
+      "back": "400 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-034",
+      "front": "Master stream GPM: 1\u215c\" tip?",
+      "back": "500 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-035",
+      "front": "Master stream GPM: 1\u00bd\" tip?",
+      "back": "600 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-036",
+      "front": "Master stream GPM: 1\u00be\" tip?",
+      "back": "800 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-037",
+      "front": "Master stream GPM: 2\" tip?",
+      "back": "1,000 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-038",
+      "front": "List all five master stream tip sizes with their flows.",
+      "back": "1\u00bc\" = 400 GPM, 1\u215c\" = 500 GPM, 1\u00bd\" = 600 GPM, 1\u00be\" = 800 GPM, 2\" = 1,000 GPM.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-039",
+      "front": "What nozzle pressures are used for straight tips versus fog nozzles?",
+      "back": "80 PSI for a straight tip; 100 PSI for a fog nozzle.",
+      "section": "Master Stream Tips",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-040",
+      "front": "What is the maximum operating pressure when pumping 5-inch hose to a ground monitor?",
+      "back": "185 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-041",
+      "front": "What pressure is added for a master stream appliance?",
+      "back": "25 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-042",
+      "front": "What pressure is added for a standpipe?",
+      "back": "25 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-043",
+      "front": "What pressure is added for a gated wye?",
+      "back": "15 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-044",
+      "front": "What pressure is maintained for sprinkler systems?",
+      "back": "150 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-045",
+      "front": "At what pressure does relay pump operation start?",
+      "back": "100 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-046",
+      "front": "What are the three appliance pressure add-ons?",
+      "back": "Master stream appliance 25 PSI, standpipe 25 PSI, gated wye 15 PSI.",
+      "section": "Pressure Limits & Add-Ons",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-047",
+      "front": "What pressure must be maintained to the eductor?",
+      "back": "200 PSI.",
+      "section": "Foam Operations",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-048",
+      "front": "What handline size is used with the eductor?",
+      "back": "1\u00be-inch.",
+      "section": "Foam Operations",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-049",
+      "front": "What is the maximum hose length past the eductor?",
+      "back": "300 feet.",
+      "section": "Foam Operations",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-050",
+      "front": "What flow must each engine's foam eductor be capable of?",
+      "back": "95 GPM.",
+      "section": "Foam Operations",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-051",
+      "front": "State all three eductor operating requirements.",
+      "back": "Maintain 200 PSI to the eductor, use a 1\u00be-inch handline, and no more than 300 feet past the eductor.",
+      "section": "Foam Operations",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-052",
+      "front": "How many preconnected 1\u00be-inch attack lines does each apparatus carry, and how long?",
+      "back": "Four 200-foot preconnected 1\u00be-inch lines.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-053",
+      "front": "In what hose load are the 1\u00be-inch preconnects configured?",
+      "back": "The minute-man hose load.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-054",
+      "front": "What is the minimum flow for initial attack lines at structure fires?",
+      "back": "150 GPM. Additional lines must be of equal or greater GPM capacity.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-055",
+      "front": "What is the maximum interior advancement distance for initial attack hose lines?",
+      "back": "200 feet.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-056",
+      "front": "What are the two methods of extending an attack line, and what reach does each add?",
+      "back": "Attaching 1\u00be-inch to the preconnected rear 2\u00bd-inch line \u2014 quicker, but limited to an additional 200 feet. Attaching 1\u00be-inch via a gated wye to 3-inch \u2014 slower, but adds up to 400 feet.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-057",
+      "front": "What does the high-rise hose pack consist of?",
+      "back": "200 feet of 2\u00bd-inch tan hose divided into four 50-foot bundles.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-058",
+      "front": "What fold method is used for the high-rise hose pack bundles?",
+      "back": "The New York Fold.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-059",
+      "front": "What flow does the 2\u00bd-inch line typically provide?",
+      "back": "Around 300 GPM.",
+      "section": "Hose Loads & Attack Lines",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-060",
+      "front": "What is the objective of the Expanding Incidents guideline?",
+      "back": "To appropriately plan and implement the actions needed for large-scale, expanding incidents.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-061",
+      "front": "Give examples of expanding incidents.",
+      "back": "Tornadoes, hurricanes, winter weather events, flood events, missing persons, evacuations, and any incident warranting the response of every city unit over a large geographic area.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-062",
+      "front": "Who can activate the Expanding Incident Plan?",
+      "back": "Any first arriving officer, or any member of the Immediate Command Staff as deemed appropriate.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-063",
+      "front": "What four positions are assigned on activation of the Emergency Operations Plan for an expanding incident?",
+      "back": "First Arriving Officer, Dispatch, Emergency Operations Center, and Mobile Command Post.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-064",
+      "front": "Whom must Dispatch notify on receiving an expanding incident transmission?",
+      "back": "Fire Administration, PD Administration, and the COB EMC.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-065",
+      "front": "Where should the mobile command post be established?",
+      "back": "Near the affected area, but out of range of the affected public.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-066",
+      "front": "What is the common operating platform for expanding incidents?",
+      "back": "SARCOP \u2014 units log into the Quick Capture application via unit cell phone for live tracking.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-067",
+      "front": "Under what username should each fire unit log into Quick Capture?",
+      "back": "The corresponding squad username \u2014 for example, Engine 1 logs in as Bryan_Squad1.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-068",
+      "front": "How many people should be logged into Quick Capture per fire unit?",
+      "back": "Only one person per fire unit.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-069",
+      "front": "Do EMS units log into Quick Capture, and why?",
+      "back": "No \u2014 they remain available at Casualty Collection Points for possible transport of the sick or injured.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-070",
+      "front": "What search types are logged and tracked in Quick Capture?",
+      "back": "Recon, hasty, primary, and secondary \u2014 as required by Command.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-071",
+      "front": "Where does Incident Command log in to maintain full accountability?",
+      "back": "responsesystem.org.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-072",
+      "front": "What documentation must every Company Officer and above complete on deactivation?",
+      "back": "A daily unit log, ICS 214, detailing the events each unit under their supervision performed.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-073",
+      "front": "When severe weather occurs, what triggers consideration of activation?",
+      "back": "When three or more companies are committed to separate incidents, or when forecast conditions warrant pre-staging of resources.",
+      "section": "Chapter 40 \u2014 Expanding Incidents",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-074",
+      "front": "What is the fire flow formula example given in the manual for a 60 x 20 foot floor?",
+      "back": "60 x 20 = 1,200 square feet; 1,200 divided by 3 = 400 GPM for 100 percent involvement.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-075",
+      "front": "What is the PROpak inlet pressure, flow, and tank size?",
+      "back": "1-inch booster line at an ideal inlet pressure of 100 PSI for an optimal flow of 12 GPM, supplied by a 2.5-gallon onboard foam tank.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-076",
+      "front": "How far below the fire floor do elevator cars stop, and what if heavy smoke is present there?",
+      "back": "Two floors below the fire. If heavy smoke is encountered two floors below, personnel take an alternate route.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-077",
+      "front": "Where is high-rise staging typically established?",
+      "back": "Two floors below the lowest fire floor, provided the atmosphere remains clear and safe.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-078",
+      "front": "How far from the entry point is a PPV fan positioned?",
+      "back": "12 to 15 feet, to create a pressurized seal around the door.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-079",
+      "front": "Above what wind speed does horizontal ventilation become particularly useful?",
+      "back": "When wind speeds exceed 6 to 8 mph.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-080",
+      "front": "What is the maximum speed when laying supply lines, and why?",
+      "back": "10 mph \u2014 it prevents excessive hose being left on the roadway and reduces the risk of couplings hanging up in the hose bed.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-081",
+      "front": "What is the safe residual pressure for relay pumping, and at what point is Command notified?",
+      "back": "10 PSI is the safe residual. At 20 PSI the pump operator notifies Command that the supply engine is approaching capacity.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    },
+    {
+      "id": "opsgap-082",
+      "front": "What is the practical upper limit for charging an FDC when system information is unavailable?",
+      "back": "200 PSI, unless directed by Command.",
+      "section": "Other Source-Verified Facts",
+      "tier": 1,
+      "source": "Bryan Fire Department Operations & Tactics Manual (published 3-17-2026)"
+    }
+  ]
+}

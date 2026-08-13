@@ -1,0 +1,1338 @@
+{
+  "id": "ops-tier2",
+  "title": "BFD Operations Manual \u2014 Tier 2 Deck",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Tier 2 (all chapters)",
+  "cards": [
+    {
+      "id": "bfd-om-c01-006",
+      "front": "What is the Incident Commander's responsibility regarding risk assessment?",
+      "back": "To evaluate the level of risk in every situation.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-010",
+      "front": "What authority does Command have regarding Safety Officers?",
+      "back": "Command may establish as many Safety Officers as needed.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-013",
+      "front": "Who establishes and communicates perimeter changes?",
+      "back": "Command.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-014",
+      "front": "At what incidents should a Safety Officer be established?",
+      "back": "Structure fires, hazmat incidents, rescue incidents, and others deemed necessary.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-015",
+      "front": "What is Command's principal responsibility regarding structural collapse?",
+      "back": "Determine if the structure remains tenable for operations.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-031",
+      "front": "What is Command's responsibility regarding structural stability?",
+      "back": "Continuous evaluation of the structure.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c01-038",
+      "front": "What is one of the Incident Commander's most important responsibilities?",
+      "back": "Balancing operational objectives with firefighter safety.",
+      "tier": 2,
+      "chapter": "Section 1"
+    },
+    {
+      "id": "bfd-om-c02-008",
+      "front": "What is the basis of the local IMS used by BFD?",
+      "back": "NIMS.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-010",
+      "front": "What must be integrated into incident command?",
+      "back": "Risk Management.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-017",
+      "front": "When does incident management begin?",
+      "back": "With the first company on scene.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-027",
+      "front": "When should Command expand the command structure?",
+      "back": "As appropriate.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-034",
+      "front": "Name four positions that may be added to the command structure.",
+      "back": "Operations Officer, Safety Officer, Group/Division Officer, Staging Officer.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-035",
+      "front": "What is the role of the Operations Officer?",
+      "back": "Manage tactical operations so Command can focus on strategy and coordination.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-036",
+      "front": "What is the primary responsibility of the Safety Officer?",
+      "back": "Identify, evaluate, and mitigate hazards.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-040",
+      "front": "When should Command consider assigning a Group/Division Officer?",
+      "back": "When three or more units are working in the same area.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-048",
+      "front": "What is the designation for a single-story interior?",
+      "back": "Interior Division.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c02-053",
+      "front": "What is the responsibility of the Staging Officer?",
+      "back": "Manage resources assigned to staging.",
+      "tier": 2,
+      "chapter": "Section 2"
+    },
+    {
+      "id": "bfd-om-c03-004",
+      "front": "Who can modify, expand, or reduce resource assignments?",
+      "back": "The Incident Commander.",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-013",
+      "front": "How many Battalion Chiefs are assigned to a Box Alarm?",
+      "back": "1",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-014",
+      "front": "How many Safety Officer/EMS2 positions are assigned to a Box Alarm?",
+      "back": "1",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-022",
+      "front": "How many Battalion Chiefs are assigned to a Heavy Box Alarm?",
+      "back": "1",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-023",
+      "front": "How many Safety Officer/EMS2 positions are assigned to a Heavy Box Alarm?",
+      "back": "1",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-025",
+      "front": "When is a Second Alarm utilized?",
+      "back": "When a Box Alarm or Heavy Box Alarm is insufficient to mitigate the incident.",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c03-032",
+      "front": "What administrative action occurs on a Second Alarm?",
+      "back": "Recall of predetermined BFD administrative staff.",
+      "tier": 2,
+      "chapter": "Section 3"
+    },
+    {
+      "id": "bfd-om-c04-018",
+      "front": "What are the three goals of the guideline?",
+      "back": "Standardized, safe, and coordinated response.",
+      "tier": 2,
+      "chapter": "Section 4"
+    },
+    {
+      "id": "bfd-om-c05-024",
+      "front": "What are the standard functional responsibilities of engine companies?",
+      "back": "Initial radio report, command, rescue/search, extinguishment, confinement, exposure protection, evacuation, salvage, overhaul, and decontamination.",
+      "tier": 2,
+      "chapter": "Section 5"
+    },
+    {
+      "id": "bfd-om-c05-025",
+      "front": "What is the first standard responsibility of an engine company?",
+      "back": "Initial radio report and 360 size-up.",
+      "tier": 2,
+      "chapter": "Section 5"
+    },
+    {
+      "id": "bfd-om-c05-031",
+      "front": "What are the tactical objectives of engine companies?",
+      "back": "Water supply, attack lines, backup lines, exposure lines, pump pressure, nozzle operations, and victim rescue.",
+      "tier": 2,
+      "chapter": "Section 5"
+    },
+    {
+      "id": "bfd-om-c05-036",
+      "front": "What are the standard functional responsibilities of truck companies?",
+      "back": "Initial radio report, command, rescue/search, roof report, evacuation, ventilation, salvage, and decontamination.",
+      "tier": 2,
+      "chapter": "Section 5"
+    },
+    {
+      "id": "bfd-om-c05-038",
+      "front": "What are the tactical objectives of truck companies?",
+      "back": "Forcible entry, ladders, rescue, ventilation, access, utility control, lighting, water towers, salvage, and overhaul.",
+      "tier": 2,
+      "chapter": "Section 5"
+    },
+    {
+      "id": "bfd-om-c06-007",
+      "front": "What are the three operational strategies?",
+      "back": "Investigative, Offensive, and Defensive.",
+      "tier": 2,
+      "chapter": "Section 6"
+    },
+    {
+      "id": "bfd-om-c06-019",
+      "front": "When should Command initiate a Strategic Shift?",
+      "back": "When conditions change and the current strategy is no longer appropriate.",
+      "tier": 2,
+      "chapter": "Section 6"
+    },
+    {
+      "id": "bfd-om-c07-002",
+      "front": "What are the four strategic objectives for residential structure fires?",
+      "back": "Life Safety, Incident Stabilization, Property Conservation, and Firefighter Safety & Risk Management.",
+      "tier": 2,
+      "chapter": "Section 7"
+    },
+    {
+      "id": "bfd-om-c07-018",
+      "front": "What areas should be searched first when a life hazard exists?",
+      "back": "Bedrooms, bathrooms, hallways, exit pathways, and common living areas.",
+      "tier": 2,
+      "chapter": "Section 7"
+    },
+    {
+      "id": "bfd-om-c08-007",
+      "front": "What are the four strategic objectives for commercial structure fires?",
+      "back": "Life Safety, Fire Control & Confinement, Exposure & Opening Control, and Access/Egress & Structural Risk Management.",
+      "tier": 2,
+      "chapter": "Section 8"
+    },
+    {
+      "id": "bfd-om-c08-014",
+      "front": "What fireground functions must Command coordinate?",
+      "back": "Fire attack, search, ventilation, and exposure protection.",
+      "tier": 2,
+      "chapter": "Section 8"
+    },
+    {
+      "id": "bfd-om-c08-030",
+      "front": "Who establishes the overall strategic objectives at the incident?",
+      "back": "The Incident Commander.",
+      "tier": 2,
+      "chapter": "Section 8"
+    },
+    {
+      "id": "bfd-om-c10-003",
+      "front": "What are the four strategic objectives for high-rise incidents?",
+      "back": "Life Safety, Fire Control and Confinement, Exposure and Flow Path Control, and Access, Egress and System Control.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-012",
+      "front": "What assignments should Command coordinate in a high-rise incident?",
+      "back": "Fire attack, search, stairwell support, On-Deck crews, ventilation, and exposure protection.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-016",
+      "front": "How is the 3-4 Floor Check Rule performed?",
+      "back": "Elevator cars are stopped every three to four floors to assess smoke and heat conditions, observe smoke migration, and verify elevator responsiveness.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-042",
+      "front": "What is the purpose of the Interior Division?",
+      "back": "To serve as the tactical coordination point for interior high-rise operations.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-044",
+      "front": "Who may serve as the Interior Division Supervisor?",
+      "back": "Ideally EMS2 or the Safety Supervisor.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-047",
+      "front": "Where should the initial interior On-Deck position be established?",
+      "back": "Within the Interior Division.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-050",
+      "front": "What is the purpose of the Interior Staging Floor?",
+      "back": "To serve as the assembly point where personnel and equipment are held ready for assignment.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c10-052",
+      "front": "Who should ideally serve as the Staging Officer?",
+      "back": "The officer of the fifth engine company.",
+      "tier": 2,
+      "chapter": "Section 10"
+    },
+    {
+      "id": "bfd-om-c11-001",
+      "front": "What is the purpose of the Staging guideline?",
+      "back": "To establish a standardized system for the initial placement of responding apparatus, personnel, and equipment prior to tactical assignment at emergency incidents.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-004",
+      "front": "When is Level I Staging automatically implemented?",
+      "back": "When dispatched to a Box Alarm or Heavy Box Alarm following the initial radio report and establishment of Command.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-011",
+      "front": "When is Level II Staging implemented?",
+      "back": "At large or complex incidents when a greater alarm is requested.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-012",
+      "front": "What is Level II Staging?",
+      "back": "A formal staging area designated by Command away from the Command Post and immediate emergency scene.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-014",
+      "front": "Who coordinates identification of the Level II Staging area?",
+      "back": "Command coordinates with Dispatch.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-015",
+      "front": "What information does Dispatch provide when Level II Staging is implemented?",
+      "back": "The staging location and assigned tactical channel.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-018",
+      "front": "What is the radio designation of the Staging Officer?",
+      "back": "STAGING.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-019",
+      "front": "Who communicates directly with Command regarding staging operations?",
+      "back": "The Staging Officer.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-026",
+      "front": "What is the primary responsibility of the Staging Officer?",
+      "back": "Maintain a current list of available companies and apparatus.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-028",
+      "front": "What resource information must the Staging Officer provide?",
+      "back": "Periodic resource status updates.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-030",
+      "front": "Who may the Staging Officer coordinate with for traffic control and security?",
+      "back": "Law enforcement.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c11-032",
+      "front": "What is meant by 'In Transit'?",
+      "back": "The time it takes for a company to reach its assigned work area after receiving an order.",
+      "tier": 2,
+      "chapter": "Section 11"
+    },
+    {
+      "id": "bfd-om-c12-001",
+      "front": "What is the purpose of the Fire Stream Management guideline?",
+      "back": "To assist personnel in recognizing the characteristics of different hose loads and fire streams in order to determine the most effective applications for fire attack.",
+      "tier": 2,
+      "chapter": "Section 12"
+    },
+    {
+      "id": "bfd-om-c13-001",
+      "front": "What is the purpose of the Search and Rescue guideline?",
+      "back": "The purpose of the guideline is to establish clear procedures for prioritizing life safety by locating and occupying all searchable areas during structure fires. Search is a fundamental fireground priority that includes both locating victims and identifying the location of the fire.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-002",
+      "front": "What is the highest tactical priority on the fireground?",
+      "back": "Life safety is the highest tactical priority on the fireground and in all other hazard zones.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-013",
+      "front": "What is the first priority in the rescue order?",
+      "back": "The most endangered victims, meaning victims in immediate danger and closest to the fire.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-014",
+      "front": "What is the second priority in the rescue order?",
+      "back": "The largest group, meaning areas with the highest probability of multiple occupants.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-015",
+      "front": "What is the third priority in the rescue order?",
+      "back": "The remainder of the fire area or structure through systematic search.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-016",
+      "front": "What is the fourth priority in the rescue order?",
+      "back": "The exposures, meaning adjacent areas or structures threatened by fire spread.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-021",
+      "front": "What medical responsibility does Command have when victims are found?",
+      "back": "Command must request and provide the necessary medical resources for treatment and transport.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-024",
+      "front": "What responsibilities does the search company officer have?",
+      "back": "The officer must coordinate the crew, request resources, provide progress reports, and communicate search outcomes to Command.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-026",
+      "front": "Who ensures the All-Clear benchmark is transmitted to Dispatch?",
+      "back": "The Incident Commander.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-034",
+      "front": "What information must search crews communicate to Command?",
+      "back": "Which rooms, areas, or sections of the structure have completed primary or secondary searches.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-036",
+      "front": "What is expected when a company splits into two search teams?",
+      "back": "Each team should work independently, maximize search efficiency, and communicate directly with Command.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c13-038",
+      "front": "What is a primary search?",
+      "back": "A rapid, systematic search conducted by first-arriving companies to quickly locate victims.",
+      "tier": 2,
+      "chapter": "Section 13"
+    },
+    {
+      "id": "bfd-om-c14-003",
+      "front": "What are the primary objectives of ventilation?",
+      "back": "The primary objectives are to improve visibility, reduce heat, remove smoke and toxic gases, increase survivability, and improve firefighter safety and effectiveness.",
+      "tier": 2,
+      "chapter": "Section 14"
+    },
+    {
+      "id": "bfd-om-c14-004",
+      "front": "What should occur before ventilation is initiated?",
+      "back": "Ventilation must be coordinated with Command and interior operating crews to ensure it supports the Incident Action Plan.",
+      "tier": 2,
+      "chapter": "Section 14"
+    },
+    {
+      "id": "bfd-om-c14-006",
+      "front": "What are the three primary categories of ventilation?",
+      "back": "The three primary categories are Positive Pressure Ventilation (PPV), Vertical Ventilation, and Horizontal or Natural Ventilation.",
+      "tier": 2,
+      "chapter": "Section 14"
+    },
+    {
+      "id": "bfd-om-c14-011",
+      "front": "How far should a PPV fan be positioned from the entry point?",
+      "back": "The fan should generally be positioned 12 to 15 feet from the entry point to create a pressurized seal around the doorway.",
+      "tier": 2,
+      "chapter": "Section 14"
+    },
+    {
+      "id": "bfd-om-c15-006",
+      "front": "When may Command direct a tank dump operation?",
+      "back": "Command may direct a tank dump operation when additional water is needed to assist fire suppression or maintain fire flow while an uninterrupted water supply is being established.",
+      "tier": 2,
+      "chapter": "Section 15"
+    },
+    {
+      "id": "bfd-om-c15-016",
+      "front": "Why is the 10 mph speed limit important during hose lays?",
+      "back": "The 10 mph limit prevents excessive hose from being left on the roadway and reduces the risk of hose couplings becoming hung up in the hose bed.",
+      "tier": 2,
+      "chapter": "Section 15"
+    },
+    {
+      "id": "bfd-om-c15-022",
+      "front": "When may a second supply line be added from the hydrant?",
+      "back": "After water supply has been established, a second 5-inch supply line may be connected when additional water volume is needed.",
+      "tier": 2,
+      "chapter": "Section 15"
+    },
+    {
+      "id": "bfd-om-c15-029",
+      "front": "What are the three main components of a water shuttle operation?",
+      "back": "The three main components are the Dump Site, Travel Time, and Fill Site.",
+      "tier": 2,
+      "chapter": "Section 15"
+    },
+    {
+      "id": "bfd-om-c15-038",
+      "front": "What is the priority order for selecting fill sites?",
+      "back": "Fill sites should be prioritized as hydrants near the scene, well pumping stations near the scene, and drafting locations such as ponds, rivers, or lakes.",
+      "tier": 2,
+      "chapter": "Section 15"
+    },
+    {
+      "id": "bfd-om-c16-004",
+      "front": "When does effective apparatus placement begin?",
+      "back": "Effective apparatus placement begins with the arrival of the first units on the scene.",
+      "tier": 2,
+      "chapter": "Section 16"
+    },
+    {
+      "id": "bfd-om-c16-009",
+      "front": "Where should the Command Post be located?",
+      "back": "The Command Post should be positioned to provide maximum visibility of the incident scene, surrounding area, and the overall effect of operating companies.",
+      "tier": 2,
+      "chapter": "Section 16"
+    },
+    {
+      "id": "bfd-om-c17-004",
+      "front": "What are the primary objectives of salvage operations?",
+      "back": "To stop or reduce the source of damage and protect or remove contents at risk.",
+      "tier": 2,
+      "chapter": "Section 17"
+    },
+    {
+      "id": "bfd-om-c17-011",
+      "front": "What are the Four P's of salvage?",
+      "back": "People, Pets, Pictures, and Pills.",
+      "tier": 2,
+      "chapter": "Section 17"
+    },
+    {
+      "id": "bfd-om-c17-035",
+      "front": "What are the two major goals of overhaul?",
+      "back": "Prevent secondary fires and minimize additional property damage.",
+      "tier": 2,
+      "chapter": "Section 17"
+    },
+    {
+      "id": "bfd-om-c18-015",
+      "front": "What is the first-arriving engine's responsibility regarding the FDC?",
+      "back": "The first-arriving engine should identify the location of the FDC and, if necessary, assign incoming units to locate and connect to it.",
+      "tier": 2,
+      "chapter": "Section 18"
+    },
+    {
+      "id": "bfd-om-c18-017",
+      "front": "When may one inlet be charged before connecting the second line?",
+      "back": "On clappered Siamese connections, one inlet may be charged if the caps have been removed and the unused inlet is attended or connected prior to charging.",
+      "tier": 2,
+      "chapter": "Section 18"
+    },
+    {
+      "id": "bfd-om-c18-024",
+      "front": "When should the building fire pump be given priority?",
+      "back": "When it is functioning properly and providing adequate pressure and flow.",
+      "tier": 2,
+      "chapter": "Section 18"
+    },
+    {
+      "id": "bfd-om-c18-032",
+      "front": "When should Command request additional pumping resources for sprinkler systems?",
+      "back": "When demand exceeds the capability of a single engine company.",
+      "tier": 2,
+      "chapter": "Section 18"
+    },
+    {
+      "id": "bfd-om-c18-034",
+      "front": "When should a sprinkler system not be charged?",
+      "back": "A sprinkler system should not be charged if it is not flowing unless ordered by Command.",
+      "tier": 2,
+      "chapter": "Section 18"
+    },
+    {
+      "id": "bfd-om-c19-006",
+      "front": "What is the first step of the Standard Order Model?",
+      "back": "The sender contacts the receiver to determine readiness using the 'Hey you, this is me' communication model.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-010",
+      "front": "How is the response level determined by Dispatch?",
+      "back": "The response level is based on predetermined dispatch packages, although Command has the authority to adjust the response based on incident needs.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-028",
+      "front": "What happens if Command requests a tactical channel during an incident?",
+      "back": "Dispatch is notified, and Dispatch announces that all units need to switch to the assigned tactical channel.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-045",
+      "front": "When are standardized radio traffic reports designed to be used?",
+      "back": "Standardized radio traffic reports are designed for incidents involving IDLH conditions, but they may also be used at other emergency responses where structured radio communication improves situational awareness, Command decision-making, and crew safety.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-055",
+      "front": "What does Command do after Level I units announce their location?",
+      "back": "Command acknowledges Level I units on the tactical channel and then assigns them to the incident based on the Incident Action Plan.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-058",
+      "front": "What is a CAN report?",
+      "back": "A CAN report is a standardized method for crews to communicate conditions, actions taken, and operational needs to Command.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-060",
+      "front": "When should CAN reports be used?",
+      "back": "CAN reports are the standard format for tactical radio communications and are used for benchmarks, Personnel Accountability Reports, and Mayday transmissions.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-063",
+      "front": "What is a Roof Report?",
+      "back": "A Roof Report is given to Command after a visual size-up of the roof has been completed.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-066",
+      "front": "What are examples of Priority Traffic?",
+      "back": "Priority Traffic includes inability to complete a critical task, urgent need for reinforcement, victims encountered, concealed fires not easily controlled, dangerous roof report findings, flashover, backdraft, collapse, or other sudden significant incident events.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-067",
+      "front": "What is a Personnel Accountability Report?",
+      "back": "A Personnel Accountability Report is an accountability tool used by Command to verify personnel status and location during an incident.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-072",
+      "front": "What radio discipline is required during Emergency Traffic?",
+      "back": "All units operating at the incident must maintain radio discipline until Command clears the Emergency Traffic.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-089",
+      "front": "How does Bryan Police Department respond to assistance requests?",
+      "back": "Bryan Police Department responds by priority level.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-091",
+      "front": "When may a police response be upgraded to Priority 1?",
+      "back": "If life-threatening injuries are reported, fire department personnel or Dispatch may upgrade the police response to Priority 1.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c19-093",
+      "front": "What documentation is required for Priority 1 and Code 3 police requests?",
+      "back": "All Priority 1 and Code 3 requests must be documented with a reason.",
+      "tier": 2,
+      "chapter": "Section 19"
+    },
+    {
+      "id": "bfd-om-c20-001",
+      "front": "What is the purpose of the Personnel Accountability guideline?",
+      "back": "The purpose of the guideline is to establish the accountability system used during emergency incidents and ensure the safety and coordination of all personnel operating within a hazard zone.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-014",
+      "front": "How should Company Officers manage crew location?",
+      "back": "They must keep crews together and operating within their assigned Division or Group unless directed otherwise.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-023",
+      "front": "What updates must Division/Group Supervisors provide to Command?",
+      "back": "Crew locations, assignments, progress, and changing conditions.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-027",
+      "front": "What accountability changes must Division/Group Supervisors report?",
+      "back": "Changes in assignments, locations, or completion of tasks.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-046",
+      "front": "What is a PAT?",
+      "back": "A Personal Accountability Tag used for personnel identification and accountability.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-060",
+      "front": "How many SCBA identifier bands are required?",
+      "back": "Two bands.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-071",
+      "front": "When does accountability begin?",
+      "back": "Immediately upon arrival of the first unit.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-c20-075",
+      "front": "Who serves as the initial Accountability Officer?",
+      "back": "The operator of the attack apparatus until reassigned.",
+      "tier": 2,
+      "chapter": "Section 20"
+    },
+    {
+      "id": "bfd-om-chapter-21-013",
+      "front": "What is Rehab?",
+      "back": "Rehab is a formal assignment where crews undergo medical evaluation, rehydration, rest, and replenishment.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-014",
+      "front": "When should personnel be assigned to Rehab?",
+      "back": "After completing a typical work cycle or whenever the Company Officer determines it is necessary.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-015",
+      "front": "What is the primary purpose of Rehab?",
+      "back": "To reduce the risk of injury or illness caused by extended operations under adverse conditions.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-017",
+      "front": "When should Command establish a Rehab Group or Division?",
+      "back": "At working incidents or incidents involving extended operations.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-020",
+      "front": "Who coordinates Rehab operations?",
+      "back": "The Rehab Manager.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-021",
+      "front": "What is the Rehab Manager's role?",
+      "back": "The Rehab Manager coordinates all Rehab functions and serves as the gatekeeper for assigned companies.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-022",
+      "front": "How may Rehab be staffed on small-scale incidents?",
+      "back": "Rehab may consist only of the assigned Medic unit.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-033",
+      "front": "When may more than one Rehab site be established?",
+      "back": "When incident size, weather, or geography require multiple Rehab locations.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-21-034",
+      "front": "What are examples of multiple Rehab sites?",
+      "back": "Rehab North and Rehab South.",
+      "tier": 2,
+      "chapter": "Section 21"
+    },
+    {
+      "id": "bfd-om-chapter-22-008",
+      "front": "How long does the On-Deck company maintain its function?",
+      "back": "Until reassigned by Command.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-010",
+      "front": "When may Command assign a dedicated Rapid Intervention Team?",
+      "back": "Based on incident complexity, risk assessment, or operational need.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-021",
+      "front": "What types of assignments may Command give an On-Deck company?",
+      "back": "Reinforcing tactical positions, relieving operating crews, or supporting other tactical objectives.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-028",
+      "front": "What officer requirement exists for a dedicated RIT?",
+      "back": "At least one Officer or acting Officer must be assigned.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-029",
+      "front": "Must a dedicated RIT remain intact?",
+      "back": "Yes, the team shall remain intact.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-031",
+      "front": "When may additional personnel be assigned to the RIT?",
+      "back": "Based on incident complexity, building construction, or operational needs.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-22-036",
+      "front": "What is the primary mission of a dedicated RIT?",
+      "back": "To provide firefighter rescue capability throughout the incident.",
+      "tier": 2,
+      "chapter": "Section 22"
+    },
+    {
+      "id": "bfd-om-chapter-23-001",
+      "front": "What is the purpose of the Mayday Operations guideline?",
+      "back": "The purpose of the guideline is to establish operational procedures for managing Mayday incidents and firefighter self-rescue in IDLH environments while maximizing survivability, maintaining accountability, and ensuring disciplined Command and control.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-008",
+      "front": "What is the first strategic objective during a Mayday?",
+      "back": "Rapidly locate, support, and remove endangered firefighters while prioritizing rescuer safety.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-014",
+      "front": "What is the purpose of the Help Order Model?",
+      "back": "To provide a structured and prioritized sequence for firefighter rescue operations.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-015",
+      "front": "Who is the first level of assistance in the Help Order Model?",
+      "back": "The downed firefighter through self-rescue efforts.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-017",
+      "front": "Who is the second level of assistance in the Help Order Model?",
+      "back": "The firefighter's own company or crew.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-018",
+      "front": "Who is the third level of assistance in the Help Order Model?",
+      "back": "Nearby interior companies already operating in the hazard zone.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-032",
+      "front": "What type of radio announcement must Command initiate?",
+      "back": "Emergency Traffic.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-035",
+      "front": "What radio discipline must all units follow during Emergency Traffic?",
+      "back": "Maintain radio silence except for Mayday, priority traffic, or status updates.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-037",
+      "front": "Who retains ultimate responsibility during a Mayday?",
+      "back": "Command.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-050",
+      "front": "What is a No-PAR policy?",
+      "back": "Accountability information is not transmitted unless a crew cannot account for personnel.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-056",
+      "front": "What happens if a firefighter declares an emergency on another channel?",
+      "back": "Command must be redirected immediately to that channel.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-061",
+      "front": "What is the highest search priority during a Mayday?",
+      "back": "Locating the downed firefighter.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-23-068",
+      "front": "What wellness consideration exists after a Mayday?",
+      "back": "Company Officers and Command must evaluate mental and physical wellness before redeployment.",
+      "tier": 2,
+      "chapter": "Section 23"
+    },
+    {
+      "id": "bfd-om-chapter-24-009",
+      "front": "What radio discipline is required during Emergency Traffic?",
+      "back": "All units operating at the incident must maintain radio discipline until Command clears the Emergency Traffic.",
+      "tier": 2,
+      "chapter": "Section 24"
+    },
+    {
+      "id": "bfd-om-chapter-24-011",
+      "front": "What is Dispatch's first responsibility after receiving an Emergency Traffic request?",
+      "back": "Dispatch acknowledges the request.",
+      "tier": 2,
+      "chapter": "Section 24"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-004",
+      "front": "What does 'Abandon the Structure' mean?",
+      "back": "Abandon the Structure is an emergency retreat order requiring all personnel to exit immediately due to a life-threatening hazard, leaving tools, equipment, and hose lines in place.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-005",
+      "front": "What guideline is followed when initiating a strategic shift?",
+      "back": "Command shall follow the Emergency Traffic/Emergency Alert Tones guideline.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-007",
+      "front": "What announcement follows a switch to a defensive strategy?",
+      "back": "Command shall announce either 'All Units Exit the Structure' or 'All Units Abandon the Structure.'",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-008",
+      "front": "What accountability action is required after a strategic shift?",
+      "back": "A Personnel Accountability Report (PAR) shall be obtained for all units exiting the hot zone.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-010",
+      "front": "What radio discipline is required during a strategic shift?",
+      "back": "Units outside the hot zone shall maintain radio silence until all PARs have been obtained unless they have priority traffic.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-020",
+      "front": "What actions are required when a low-air alarm activates?",
+      "back": "Notify Command, immediately exit the IDLH atmosphere as a crew, and provide a PAR when outside.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-024",
+      "front": "What is the standard dispatch response for highway incidents?",
+      "back": "Two engines, with the second-arriving unit functioning as the blocking apparatus.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-025",
+      "front": "Where should the blocking apparatus be positioned?",
+      "back": "Approximately 150 feet prior to the incident scene.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-036",
+      "front": "When resources are limited, how should blocking priorities be determined?",
+      "back": "Start with the highest traffic volume and greatest hazard side first.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-039",
+      "front": "When should cone deployment begin?",
+      "back": "With the first-arriving company.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-046",
+      "front": "When may Command request law enforcement?",
+      "back": "For major intersections, high-volume roadways, and highway incidents.",
+      "tier": 2,
+      "chapter": "Section 25-27"
+    },
+    {
+      "id": "bfd-om-chapters-28-30-029",
+      "front": "Who establishes Command at a technical rescue incident?",
+      "back": "The first-arriving unit.",
+      "tier": 2,
+      "chapter": "Section 28-30"
+    },
+    {
+      "id": "bfd-om-chapters-28-30-036",
+      "front": "What must occur before entering around machinery hazards?",
+      "back": "Lock-out/tag-out.",
+      "tier": 2,
+      "chapter": "Section 28-30"
+    },
+    {
+      "id": "bfd-om-chapters-28-30-041",
+      "front": "Who is responsible for underwater recovery operations?",
+      "back": "Law enforcement.",
+      "tier": 2,
+      "chapter": "Section 28-30"
+    },
+    {
+      "id": "bfd-om-chapters-28-30-052",
+      "front": "What are the two hazardous materials classifications?",
+      "back": "Minor and Major incidents.",
+      "tier": 2,
+      "chapter": "Section 28-30"
+    },
+    {
+      "id": "bfd-om-chapters-28-30-076",
+      "front": "Who notifies TCEQ and regulatory agencies?",
+      "back": "Dispatch, based on information from Command.",
+      "tier": 2,
+      "chapter": "Section 28-30"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-008",
+      "front": "Which monitor is the primary life-safety monitor?",
+      "back": "The Q-RAE four-gas monitor.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-009",
+      "front": "Which monitor is the secondary confirmatory monitor?",
+      "back": "The Sensit Gold G2.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-024",
+      "front": "What actions are taken below 9 ppm?",
+      "back": "Inspect detector, attempt reset, confirm readings, and advise occupants to call again if it reactivates.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-025",
+      "front": "What actions are taken at 9-34 ppm?",
+      "back": "Ventilate, search for sources, and recommend a qualified technician.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-026",
+      "front": "What actions are taken at 35-100 ppm?",
+      "back": "Evacuate occupants, don SCBA, ventilate, isolate source, and recommend repairs.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-027",
+      "front": "What actions are taken above 100 ppm?",
+      "back": "Immediate evacuation, SCBA, aggressive ventilation, and ATMOS notification.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-028",
+      "front": "What actions are taken above 400 ppm?",
+      "back": "Mandatory evacuation, urgent medical treatment, SCBA, and immediate ATMOS notification.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-041",
+      "front": "Which monitor is primary?",
+      "back": "The Q-RAE.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-048",
+      "front": "Who must be notified on confirmed or suspected leaks?",
+      "back": "ATMOS Energy.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-049",
+      "front": "What is required in areas above 10% LEL?",
+      "back": "A hot zone and evacuation.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-057",
+      "front": "Who may manipulate supply-side infrastructure?",
+      "back": "ATMOS Energy only.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-074",
+      "front": "What are EOP activation objectives?",
+      "back": "Mobilize resources, establish Area Command, coordinate with EOC, and maintain continuity of services.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-076",
+      "front": "When is Area Command used?",
+      "back": "When multiple incident command posts exist.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-078",
+      "front": "When is Unified Command used?",
+      "back": "When multiple agencies or jurisdictions are involved.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-099",
+      "front": "Who is the primary Functional/Geographical Branch Director?",
+      "back": "Battalion Chief.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-103",
+      "front": "Who is the primary Communications Unit Leader?",
+      "back": "Battalion Chief.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-31-33-109",
+      "front": "Who directs demobilization?",
+      "back": "Area Commander or Incident Commander.",
+      "tier": 2,
+      "chapter": "Chapter 31-33"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-012",
+      "front": "When does incident termination begin?",
+      "back": "When Command determines hazards are controlled and operational objectives have been met.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-019",
+      "front": "What are the two types of after-action reviews?",
+      "back": "Tailboard Critiques and Post-Incident Analyses (PIA).",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-026",
+      "front": "What are the primary functions of an RTF?",
+      "back": "Treat, stabilize, and rapidly remove injured patients.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-041",
+      "front": "What additional assignment should the Battalion Chief make?",
+      "back": "A Staging Group Supervisor.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-043",
+      "front": "Who directs the formation of RTFs?",
+      "back": "The Staging Group Supervisor.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-049",
+      "front": "What is the primary goal of the first RTF?",
+      "back": "Locate and stabilize patients.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-077",
+      "front": "Who may authorize abandoning a station?",
+      "back": "The ranking officer or Incident Commander after consultation with law enforcement.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-082",
+      "front": "What is the top priority during firefighting operations in civil unrest?",
+      "back": "Life safety, including firefighter safety.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-34-36-085",
+      "front": "What are the primary objectives during civil unrest fires?",
+      "back": "Control and containment.",
+      "tier": 2,
+      "chapter": "Section 34-36"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-033",
+      "front": "What is a Mass Casualty Incident (MCI)?",
+      "back": "An event where the number of victims exceeds the capabilities of the first-arriving responders.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-035",
+      "front": "What are the goals of MCI management?",
+      "back": "Maximize survivability, resource utilization, responder safety, and coordination.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-036",
+      "front": "What is the responsibility of Incident Command during an MCI?",
+      "back": "Overall scene management and coordination of operations, planning, logistics, finance, safety, liaison, and public information.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-043",
+      "front": "What minimum certification is required for a Triage Officer?",
+      "back": "EMT.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-062",
+      "front": "What perfusion finding is Immediate/Critical?",
+      "back": "Capillary refill greater than 2 seconds or absent radial pulse.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    },
+    {
+      "id": "bfd-om-chapters-37-39-063",
+      "front": "What perfusion finding is Delayed?",
+      "back": "Capillary refill less than 2 seconds or radial pulse present.",
+      "tier": 2,
+      "chapter": "Section 37-39"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "id": "chapter-1",
+  "title": "Chapter 1 - General Apparatus Visual/Operational Checks",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 1 - General Apparatus Visual/Operational Checks",
+  "cards": [
+    {
+      "id": "c1-001",
+      "front": "Explain the difference between a visual check and an operational check, including examples.",
+      "back": "A visual check is an inspection by eyesight (leaks, cracks, damage, wear). An operational check verifies that a component or system actually functions (testing lights, steering, warning devices, pump)."
+    },
+    {
+      "id": "c1-002",
+      "front": "List the NFPA standards relevant to this chapter and what each covers.",
+      "back": "NFPA 1010: driver/operator (and firefighter) professional qualifications. NFPA 1910: inspection, maintenance, refurbishment, testing, and retirement of in-service emergency vehicles. NFPA 1581: fire department infection control program."
+    },
+    {
+      "id": "c1-003",
+      "front": "What are the four primary goals of the D/O related to apparatus readiness?",
+      "back": "Promote reliability of the apparatus, reduce the frequency and cost of repairs, limit out-of-service time, and eliminate unexpected/catastrophic failures."
+    },
+    {
+      "id": "c1-004",
+      "front": "What is the distinction between maintenance and repairs for a D/O?",
+      "back": "Maintenance is generally part of the D/O's duties; repairs are largely the purview of emergency vehicle technicians (EVTs)."
+    },
+    {
+      "id": "c1-005",
+      "front": "What four things should an AHJ's SOPs identify regarding checks?",
+      "back": "Which functions are to be performed, who performs them, when they are performed, and how to correct detected problems."
+    },
+    {
+      "id": "c1-006",
+      "front": "What should a D/O do before beginning an inspection if records are available?",
+      "back": "Review inspection records for previously noted problems and, when possible, speak with the last person who inspected or drove the apparatus."
+    },
+    {
+      "id": "c1-007",
+      "front": "What are the three levels of EVT (Emergency Vehicle Technician) certification?",
+      "back": "Level I, Level II, and Level III (also known as Master EVT)."
+    },
+    {
+      "id": "c1-008",
+      "front": "Define contamination versus exposure.",
+      "back": "Contamination is the transfer of a hazardous material to persons, equipment, or the environment in greater-than-acceptable quantities. Exposure means a hazardous material has entered or potentially entered the body via a route of entry (swallowing, breathing, skin/mucous membrane contact)."
+    },
+    {
+      "id": "c1-009",
+      "front": "Can a person be exposed without being contaminated? Give the chapter's example.",
+      "back": "Yes. Smelling diesel is exposure (inhalation route) but not necessarily contamination, since the molecules do not remain on the person. Contamination occurs if spilled diesel is stepped in and remains on shoes or clothing."
+    },
+    {
+      "id": "c1-010",
+      "front": "Describe proper apparatus decontamination procedures.",
+      "back": "Wear proper PPE including respiratory protection, wipe down interior hard surfaces with a mild soapy solution, vacuum the interior with a HEPA-level vacuum, and follow infection control practices."
+    },
+    {
+      "id": "c1-011",
+      "front": "Why should compressed shop air never be used to clean apparatus interiors?",
+      "back": "It makes hazardous particulate airborne, increasing the possibility of inhalation or skin absorption."
+    },
+    {
+      "id": "c1-012",
+      "front": "Why are alcohol-based cleaning wipes a concern (per the CAUTION)?",
+      "back": "Alcohol and alcohol derivatives can open skin pores, allowing more contaminants to enter the body."
+    },
+    {
+      "id": "c1-013",
+      "front": "What does the acronym CDLPMS stand for (engine compartment check)?",
+      "back": "Cracks, Dents, Leaks, Properly Mounted and Secured."
+    },
+    {
+      "id": "c1-014",
+      "front": "Define a walk-around inspection.",
+      "back": "An apparatus inspection method in which the inspector starts at one point and continues clockwise or counterclockwise in a 360-degree rotation to inspect the entire apparatus."
+    },
+    {
+      "id": "c1-015",
+      "front": "Describe the three general classes of liquid leakage.",
+      "back": "Class 1: seepage/wetness or discoloration, not great enough to form drops. Class 2: great enough to form drops, but not enough for them to fall. Class 3: great enough for drops to form and fall from the item."
+    },
+    {
+      "id": "c1-016",
+      "front": "Which specific leaks are considered out-of-service criteria?",
+      "back": "A Class 2 fuel line leak and a Class 3 oil leak are each out-of-service criteria."
+    },
+    {
+      "id": "c1-017",
+      "front": "What should a D/O note when fluid leakage is detected on the ground during approach?",
+      "back": "The color of the fluid, the amount on the ground, and any dripping. Fluid color helps identify the possible point of origin."
+    },
+    {
+      "id": "c1-018",
+      "front": "List the systems NFPA 1010 requires the D/O to visually and operationally check.",
+      "back": "Batteries, coolant, fuel, oil, steering, tools/appliances/equipment, braking, electrical, hydraulic fluids, tires, belts, and built-in safety systems."
+    },
+    {
+      "id": "c1-019",
+      "front": "What additional items must be checked specifically on pumping apparatus?",
+      "back": "Supply levels for water tanks and other extinguishing agents, pumping systems, and foam systems."
+    },
+    {
+      "id": "c1-020",
+      "front": "What should be inspected on apparatus batteries?",
+      "back": "Tight cable connections protected with film/petroleum jelly, corrosion, cracks or deformities in the casing, electrolyte (fluid) level on serviceable batteries, and secure mounting."
+    },
+    {
+      "id": "c1-021",
+      "front": "What hazards do apparatus batteries pose?",
+      "back": "They contain corrosive sulfuric acid and give off explosive hydrogen gas; an ignition source can cause an explosion or fire. A frozen battery (bulging sides) is also an explosion hazard."
+    },
+    {
+      "id": "c1-022",
+      "front": "How is battery terminal corrosion cleaned?",
+      "back": "Wash with a solution of baking soda and water, then dry the top with a shop towel or absorbent cloth."
+    },
+    {
+      "id": "c1-023",
+      "front": "What must be verified before jump-starting an apparatus?",
+      "back": "That the power-source vehicle has the same voltage electrical system, that cables connect to the battery specified in the operator's manual, and that a frozen battery is not present (explosion hazard)."
+    },
+    {
+      "id": "c1-024",
+      "front": "When should fluid level checks generally be performed, and why?",
+      "back": "Before the apparatus is started, so readings are taken on a cold engine. Most checks are done cold, and fluid levels should be confirmed visually rather than relying on warning lights or gauges alone."
+    },
+    {
+      "id": "c1-025",
+      "front": "Which fluid is the exception to the cold-check rule, and how is it checked?",
+      "back": "Transmission fluid. It should NOT be checked on a cold engine; per most manufacturers it is checked with the engine running/warm."
+    },
+    {
+      "id": "c1-026",
+      "front": "Why should a D/O not rely solely on warning lights or gauges for fluid levels?",
+      "back": "Fluids drop gradually as part of normal engine operation (coolant evaporates, oil burns slightly); gradual losses add up to needing adjustment and may not trigger a warning."
+    },
+    {
+      "id": "c1-027",
+      "front": "What precaution applies when checking oil level?",
+      "back": "Make sure the vehicle is on a level surface, and if the engine was running, shut it down and let it sit the manufacturer-specified time before checking the dipstick. Do not overfill."
+    },
+    {
+      "id": "c1-028",
+      "front": "What are the NFPA 1910 minimum tread depth requirements?",
+      "back": "No less than 4/32 inch (3.2 mm) on any steering axle tire, and 2/32 inch (1.6 mm) on any non-steering axle, measured at any two adjacent major tread grooves."
+    },
+    {
+      "id": "c1-029",
+      "front": "What is the maximum tire age per NFPA 1910, and how is age determined?",
+      "back": "A maximum of seven years, determined by the DOT code on the sidewall (date of manufacture)."
+    },
+    {
+      "id": "c1-030",
+      "front": "What does under-inflation cause versus over-inflation?",
+      "back": "Under-inflation (low pressure) causes the tire to cup and run on the outsides (edge wear), heating and excessive fuel consumption. Over-inflation (high pressure) bulges the tire and causes it to ride on the inside/center tread (center wear)."
+    },
+    {
+      "id": "c1-031",
+      "front": "Where is the recommended apparatus tire pressure found, and what limit must not be exceeded?",
+      "back": "On the permanent label in the driver's compartment. Pressure is based on actual vehicle weight and must never exceed the maximum recommended pressure imprinted on the tire's exterior/sidewall."
+    },
+    {
+      "id": "c1-032",
+      "front": "What is the difference between radial and bias-ply tire construction?",
+      "back": "A radial tire has belts running at a 90-degree angle to the tread center line. A bias-ply tire has belts running at a 30- to 45-degree angle to the tread center line. It is never acceptable to mix radial with bias-ply tires."
+    },
+    {
+      "id": "c1-033",
+      "front": "Define GVWR, GAWR, and curb weight.",
+      "back": "GVWR: maximum load capacity weight of the vehicle where tire and ground meet, per manufacturer. GAWR: maximum load capacity weight of an axle. Curb weight: weight of an empty apparatus fresh off the line with no tools, water, equipment, or passengers."
+    },
+    {
+      "id": "c1-034",
+      "front": "What other details can a D/O identify on tires during checks?",
+      "back": "Unusual wear such as tread separation, cupping, or excessive sidewall wear (indicating steering/suspension issues); no cracks/cuts in sidewalls; duals not touching; valve stems present, not cut/cracked/loose, with caps in place."
+    },
+    {
+      "id": "c1-035",
+      "front": "What is load shedding?",
+      "back": "When an overload condition occurs, the load monitor shuts down less important electrical equipment to support the overload."
+    },
+    {
+      "id": "c1-036",
+      "front": "What two devices make up an electrical load management system, and what does each do?",
+      "back": "A load sequencer turns on various lights/loads at specified intervals so startup loads do not occur at the same time; a load monitor 'watches' the system for added loads that threaten to overload it."
+    },
+    {
+      "id": "c1-037",
+      "front": "In a manual shift transmission, what is free play and why does it matter?",
+      "back": "Free play (free travel) is the distance the clutch pedal must be pushed before the throw-out bearing contacts the clutch release fingers. The pedal should have neither insufficient nor excessive free play; insufficient free play will cause the clutch to slip."
+    },
+    {
+      "id": "c1-038",
+      "front": "What is the maximum acceptable steering wheel play, and on what size wheel?",
+      "back": "No more than 10 degrees in either direction on a 20-inch (500 mm) diameter steering wheel, which is about 2 inches (50 mm) of play in either direction."
+    },
+    {
+      "id": "c1-039",
+      "front": "Why is excessive steering wheel play dangerous?",
+      "back": "Play beyond parameters can indicate a serious problem that may result in loss of vehicle control."
+    },
+    {
+      "id": "c1-040",
+      "front": "What is preventive maintenance?",
+      "back": "Scheduled, ongoing, routine inspection and maintenance intended to prolong the life of and prevent breakdown of apparatus, equipment, and facilities; it does NOT involve repairing or replacing damaged/worn-out components."
+    },
+    {
+      "id": "c1-041",
+      "front": "Define the clean cab concept.",
+      "back": "A fire service safety philosophy focused on specific objectives for maintaining a clean, safe apparatus by keeping combustion products and contaminants out of the crew cab."
+    },
+    {
+      "id": "c1-042",
+      "front": "What features does the clean cab concept typically include?",
+      "back": "Storage for multiple sets of PPE, carrying areas for contaminated PPE that are ventilated away from personnel areas, and similar storage for SCBA."
+    },
+    {
+      "id": "c1-043",
+      "front": "What should be inspected in the engine compartment during a visual check?",
+      "back": "Follow CDLPMS: check for cracks, dents, leaks, and that components are properly mounted and secured, including belts, hoses, wiring, and fluid leaks."
+    },
+    {
+      "id": "c1-044",
+      "front": "What signs indicate worn or damaged belts?",
+      "back": "Cracking, fraying, glazing, or looseness."
+    },
+    {
+      "id": "c1-045",
+      "front": "What should be checked on hoses?",
+      "back": "Cracks, bulges, leaks, and secure connections."
+    },
+    {
+      "id": "c1-046",
+      "front": "Why is coolant system inspection critical, and what precaution applies?",
+      "back": "It prevents engine overheating and failure. Never open pressurized caps while the system is hot; use gloved hands and eye protection, and use the correct antifreeze at the correct ratio per manufacturer."
+    },
+    {
+      "id": "c1-047",
+      "front": "What should be checked in the fuel system, and why are fuel leaks urgent?",
+      "back": "Fuel level, leaks, fuel lines, and cap security. Leaking fuel lines indicate serious trouble and a fire hazard; a Class 2 fuel line leak is an out-of-service criterion."
+    },
+    {
+      "id": "c1-048",
+      "front": "What type of braking systems are found on most large fire apparatus versus smaller/older ones?",
+      "back": "Most large modern pumping apparatus use air-actuated braking systems (air brakes). Smaller apparatus and some older vehicles may use hydraulic braking systems. Most commercial apparatus built since 1990 have anti-lock braking systems (ABS)."
+    },
+    {
+      "id": "c1-049",
+      "front": "Why is moisture dangerous in air brake systems, and what maintenance addresses it?",
+      "back": "Moisture can freeze in cold weather and cause air-operated devices to malfunction, and it corrodes components. An air dryer removes moisture, and air tanks should be drained daily; water in the wet tank indicates the dryer desiccant may be saturated."
+    },
+    {
+      "id": "c1-050",
+      "front": "Does ABS shorten stopping distance?",
+      "back": "No. ABS reduces the possibility of a slide, jackknife, or spin and helps keep the apparatus in a straight trajectory during hard braking, but it does not necessarily provide a faster stop."
+    },
+    {
+      "id": "c1-051",
+      "front": "How often must apparatus brakes be tested, and what test is required?",
+      "back": "Thoroughly tested at least annually per NFPA 1910. An air brake test is required by many states/provinces before road operation of a commercial vehicle, per AHJ definition."
+    },
+    {
+      "id": "c1-052",
+      "front": "What is a slack adjuster problem and what action does it require?",
+      "back": "Too much brake slack makes the apparatus difficult to stop. If slack adjusters are not within manufacturer specifications, the vehicle should not be driven until a certified mechanic has made repairs."
+    },
+    {
+      "id": "c1-053",
+      "front": "What are the six exhaust/emissions prove-out indicator lights?",
+      "back": "DPF light, DEF light, HEST light, yellow check-engine light, yellow malfunction indicator light (MIL), and red stop-engine light."
+    },
+    {
+      "id": "c1-054",
+      "front": "What is regeneration in a diesel exhaust system?",
+      "back": "A process in which trapped particulate (soot/ash) inside the diesel particulate filter (DPF) is burned off, passively or actively, by raising the exhaust temperature, in order to clean and empty the filter."
+    },
+    {
+      "id": "c1-055",
+      "front": "What is selective catalytic reduction (SCR), and which engines have it?",
+      "back": "An after-treatment system that injects DEF downstream of the DPF to reduce nitrogen oxide (NOx) emissions. Most engines produced after January 1, 2010 may be equipped with SCR."
+    },
+    {
+      "id": "c1-056",
+      "front": "What is the composition of diesel exhaust fluid (DEF)?",
+      "back": "A solution of 67.5% deionized water and 32.5% high-purity urea, used in SCR systems to reduce NOx."
+    },
+    {
+      "id": "c1-057",
+      "front": "Why must the DEF tank be kept full, and why never touch exhaust components during inspection?",
+      "back": "Keeping the DEF tank full eliminates the formation of crystals as the fluid is exposed to air. Exhaust components reach very high temperatures during regeneration and can cause severe burns and ignite surrounding materials."
+    },
+    {
+      "id": "c1-058",
+      "front": "What voltages and power ratings are typical for apparatus generators?",
+      "back": "Fixed vehicle-mounted generators are generally 110 and 220 volts with high capacity; portable generators are commonly 5,000 watts (5 kW)."
+    },
+    {
+      "id": "c1-059",
+      "front": "What does an inverter do?",
+      "back": "A step-up transformer that converts a vehicle's 12- or 24-volt DC current into 110- or 220-volt AC current for relatively small power supply capacities."
+    },
+    {
+      "id": "c1-060",
+      "front": "What should a D/O check on electric power generators?",
+      "back": "Proper fluid levels, proper power output and voltages by live load testing, no tripped breakers, and control head function."
+    },
+    {
+      "id": "c1-061",
+      "front": "What is a GFCI/GFI and what does it protect against?",
+      "back": "A ground fault circuit interrupter (also called a ground fault indicator receptacle) protects personnel against electrical shock; when grounding occurs it opens the circuit to shut off the flow of electricity. D/Os check it with the breaker reset button."
+    },
+    {
+      "id": "c1-062",
+      "front": "What should be checked on extrication tools?",
+      "back": "Fluid levels including tool-oil levels, battery-powered units and spare batteries, and proper power output."
+    },
+    {
+      "id": "c1-063",
+      "front": "What does the prove-out (self-check) stage do?",
+      "back": "A diagnostic check in which automotive gauges and indicators move through full range and/or illuminate when the apparatus is started, allowing the D/O to confirm indicators work. Turn the ignition on but do not start the engine to perform it."
+    },
+    {
+      "id": "c1-064",
+      "front": "What does an ammeter indicate?",
+      "back": "The amount of current flowing to or from the batteries. Positive readings indicate charging; negative readings indicate discharging."
+    },
+    {
+      "id": "c1-065",
+      "front": "What does a voltmeter warning indicate?",
+      "back": "High voltage that could cause system damage, or low voltage that may cause the vehicle to stall or fail to start."
+    },
+    {
+      "id": "c1-066",
+      "front": "Why is the engine (operation) hour gauge more important than mileage on a pumper/aerial?",
+      "back": "Engine hours better reflect wear from standby and pumping time, which mileage does not capture, so hours drive maintenance intervals on pumper/aerial apparatus."
+    },
+    {
+      "id": "c1-067",
+      "front": "What does the tachometer indicate, and how is it read?",
+      "back": "Engine speed in hundreds of revolutions per minute (rpm). It helps the D/O avoid exceeding the governed engine speed when downshifting."
+    },
+    {
+      "id": "c1-068",
+      "front": "At what level should the fuel tank generally be kept, per common practice?",
+      "back": "At least three-quarters full; the D/O may top off the fuel tank at the start of each shift."
+    },
+    {
+      "id": "c1-069",
+      "front": "What should be inspected on windows and mirrors?",
+      "back": "No cracks or defects obstructing the driver's view (potential out-of-service criterion per NFPA 1910), no clutter around the windshield, correct mirror position, secure brackets, and mirrors that do not flop away from the adjusted position while driving."
+    },
+    {
+      "id": "c1-070",
+      "front": "What should be checked on wheels and lug nuts weekly?",
+      "back": "Wheels checked for cracks, deformities, or corrosion and for structural integrity; if the AHJ allows, remove wheel covers for a thorough check; ensure lug nuts are secured properly per manufacturer recommendations."
+    },
+    {
+      "id": "c1-071",
+      "front": "What must be inspected on seatbelts and how must they operate?",
+      "back": "Seatbelts must be securely mounted and operate freely; webbing must be free of cuts and fraying; buckles must open and close freely and latch with a positive snap."
+    },
+    {
+      "id": "c1-072",
+      "front": "What should be inspected on miscellaneous mounted/stowed equipment?",
+      "back": "Ladder mounts, suction hoses, spanner wrenches, hydrant connection equipment, nozzles, and extinguishers, ensuring proper mounting, securing, and working order. Some equipment (e.g., ground ladders) must be stowed in a particular order on a rack for security."
+    },
+    {
+      "id": "c1-073",
+      "front": "In the cab, why does the manufacturer prohibit turning the battery switch on before the D/O is seated?",
+      "back": "Because on many apparatus the battery switch may not be easily reached once seated, so turning it to 'on' before entering the cab may be most convenient."
+    },
+    {
+      "id": "c1-074",
+      "front": "What are the D/O's four documented follow-up actions after checks?",
+      "back": "Conduct daily/weekly checks to find systems needing repair, document the defective system per local policy, notify the immediate supervisor, and follow up until repaired; NFPA 1910 out-of-service items require immediate action."
+    },
+    {
+      "id": "c1-075",
+      "front": "How long must apparatus inspection/maintenance records be maintained per NFPA 1910?",
+      "back": "Records must be established and maintained for each apparatus for the life of the apparatus and delivered with the vehicle upon transfer or change of ownership."
+    },
+    {
+      "id": "c1-076",
+      "front": "Who is responsible for declaring an apparatus out of service?",
+      "back": "The AHJ, not the D/O. The D/O identifies and reports a component meeting out-of-service criteria, but an AHJ-approved technician makes the determination; the apparatus should be kept out of service until then."
+    },
+    {
+      "id": "c1-077",
+      "front": "Define appliance (in the fire service hardware sense).",
+      "back": "A generic term for any nozzle, wye, siamese, deluge monitor, or other piece of hardware used with fire hose to deliver water."
+    },
+    {
+      "id": "c1-078",
+      "front": "Define hazard, and how is risk often expressed?",
+      "back": "A hazard is a condition, substance, or device that can directly cause injury or loss; it is the source of a risk. Risk is often expressed as high, moderate, or low based on the potential monetary losses associated with the hazard's intensity."
+    },
+    {
+      "id": "c1-079",
+      "front": "Define carcinogen, biohazard, pathogen, and particulate.",
+      "back": "Carcinogen: a cancer-producing substance. Biohazard: a biological substance that threatens the health of a living organism. Pathogen: a biological agent that causes disease or illness. Particulate: a very small particle of solid material suspended in the atmosphere."
+    },
+    {
+      "id": "c1-080",
+      "front": "Define chassis.",
+      "back": "The basic operating system of a motor vehicle, consisting of the frame, suspension system, wheels, and steering mechanism, but not the body."
+    },
+    {
+      "id": "c1-081",
+      "front": "Define PTO (power take-off) system.",
+      "back": "A mechanism that allows a vehicle engine to power equipment such as a pump, winch, or portable tool; it is typically attached to the transmission."
+    },
+    {
+      "id": "c1-082",
+      "front": "Define throw-out bearing.",
+      "back": "The component used to push on the internal clutch fingers connected to the clutch pedal which, when activated, disengages the clutch from the engine."
+    },
+    {
+      "id": "c1-083",
+      "front": "Scenario: You observe a Class 2 fuel line leak during inspection. What action should you take?",
+      "back": "A Class 2 fuel line leak is an out-of-service criterion. Report it immediately due to fire hazard and have the apparatus evaluated/removed from service per AHJ procedures."
+    },
+    {
+      "id": "c1-084",
+      "front": "Scenario: You find an oil drip forming but not falling from the component. What class is it and what action?",
+      "back": "Class 2 leak. Monitor and report per AHJ; a Class 2 oil leak is not automatically out-of-service, but a Class 3 oil leak is."
+    },
+    {
+      "id": "c1-085",
+      "front": "Scenario: You see oil actively dripping and falling from the engine. What is the classification and action?",
+      "back": "Class 3 leak. A Class 3 oil leak is an out-of-service criterion; the apparatus should be taken out of service."
+    },
+    {
+      "id": "c1-086",
+      "front": "Scenario: Steering axle tread is below 4/32 inch. What action is required?",
+      "back": "This is below the NFPA 1910 minimum for a steering axle tire; report it and have the apparatus removed from service per AHJ due to unsafe tire condition."
+    },
+    {
+      "id": "c1-087",
+      "front": "Scenario: You detect uneven wear on the sidewall of a tire. What might this indicate?",
+      "back": "Possible steering or suspension issues, alignment problems, or improper inflation."
+    },
+    {
+      "id": "c1-088",
+      "front": "Scenario: You find corrosion on battery terminals. What should you do?",
+      "back": "Wash the terminals with a baking soda and water solution, dry with an absorbent cloth, ensure tight connections protected with film/petroleum jelly, and report if severe. Wear eye protection and acid-resistant gloves."
+    },
+    {
+      "id": "c1-089",
+      "front": "Scenario: You are unsure whether a fluid drip is normal or a Class 3 leak. What is the correct action?",
+      "back": "When in doubt, report any leakage and have an AHJ-approved technician perform the evaluation; do not ignore the uncertainty."
+    },
+    {
+      "id": "c1-090",
+      "front": "What is the danger of overfilling versus underfilling fluids?",
+      "back": "Overfilling (e.g., oil) can cause pressure buildup and motor damage. Underfilling leads to overheating, friction, and component failure."
+    },
+    {
+      "id": "c1-091",
+      "front": "Why should tire pressure be checked when tires are cold?",
+      "back": "Heat from driving increases pressure and gives an inaccurate reading; cold readings reflect true inflation."
+    },
+    {
+      "id": "c1-092",
+      "front": "Why must warning devices, emergency lights, and DOT-regulated lighting be checked?",
+      "back": "They are critical for safe emergency response and visibility; a failed device increases collision risk. HVAC, wipers, washers, and the aerial PTO should also be verified during the running check."
+    },
+    {
+      "id": "c1-093",
+      "front": "Why does this handbook present a suggested walk-around order but not require it?",
+      "back": "Checking all items on the fire apparatus list is the most important consideration, not necessarily the order in which the actions are performed."
+    },
+    {
+      "id": "c1-094",
+      "front": "Why is documentation of checks legally important?",
+      "back": "Records provide proof maintenance was performed for warranty claims, are scrutinized by accident investigators after a collision, and may be subpoenaed in a lawsuit involving an apparatus accident."
+    },
+    {
+      "id": "c1-095",
+      "front": "What is the connection between inspection quality and firefighter safety?",
+      "back": "Close attention to daily/weekly checks and correction of deficiencies may prevent a breakdown or crash, directly reducing risk of mechanical failure and injury to firefighters and the public."
+    },
+    {
+      "id": "c1-096",
+      "front": "Why should a D/O follow a systematic method/check sheet during inspections?",
+      "back": "To ensure all items are checked, no critical components are missed, and the apparatus is prepared to respond when needed."
+    }
+  ]
+}

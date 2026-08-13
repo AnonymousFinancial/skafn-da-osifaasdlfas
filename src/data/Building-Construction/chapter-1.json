@@ -1,0 +1,573 @@
+{
+  "id": "bc-chapter-1",
+  "title": "Chapter 1",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 1 - Building Construction and the Fire Service",
+  "cards": [
+    {
+      "id": "bc1-001",
+      "front": "How does dimensional lumber in older buildings compare to nominal lumber used today?",
+      "back": "Dimensional lumber has greater structural mass than nominal lumber."
+    },
+    {
+      "id": "bc1-002",
+      "front": "Why do older buildings often perform better under fire conditions than newer ones?",
+      "back": "Because the greater mass of dimensional lumber provides increased structural stability under fire conditions."
+    },
+    {
+      "id": "bc1-003",
+      "front": "What organization published the BOCA Basic Building Code in 1950 and what was its significance?",
+      "back": "Building Officials and Code Administrators International (BOCA) published it, helping establish modern building code standards and improved building safety."
+    },
+    {
+      "id": "bc1-004",
+      "front": "How do modern construction structural members behave under fire conditions?",
+      "back": "They are structurally sound under normal climate and seismic conditions but may fail more quickly under fire than older, heavier supports."
+    },
+    {
+      "id": "bc1-005",
+      "front": "What factors drive code requirements for a building?",
+      "back": "The designed use of the structure and other design/construction variables, including building size, allowable materials, and specific code provisions."
+    },
+    {
+      "id": "bc1-006",
+      "front": "What does NFPA 241 require regarding fire protection in construction projects?",
+      "back": "Varying levels of active and passive fire protection must be provided during the design process. (Full title: Standard for Safeguarding Construction, Alteration, and Demolition Operations.)"
+    },
+    {
+      "id": "bc1-007",
+      "front": "What can an architect do if a building official rejects a proposed design?",
+      "back": "Appeal the decision to the Board of Appeals at the local, county, state, or provincial level."
+    },
+    {
+      "id": "bc1-008",
+      "front": "What is the purpose of the appeals process in building code decisions?",
+      "back": "To resolve differences in code interpretation or review alternative means of compliance."
+    },
+    {
+      "id": "bc1-009",
+      "front": "When must standpipes be installed during construction according to the IFC?",
+      "back": "Before construction exceeds 40 feet (12 192 mm) in height."
+    },
+    {
+      "id": "bc1-010",
+      "front": "What does the International Fire Code (IFC) require for stairways during construction?",
+      "back": "Stairways must extend within one floor of the highest point of construction, and if construction exceeds 40 feet (12 192 mm), secured decking or flooring must be provided."
+    },
+    {
+      "id": "bc1-011",
+      "front": "Which entities may perform inspections during the construction process?",
+      "back": "Building department\nFire inspector\nOwner's representative\nArchitect or architect's representative"
+    },
+    {
+      "id": "bc1-012",
+      "front": "What is the role of the building department during construction?",
+      "back": "To inspect the building throughout construction and through final inspection for occupancy compliance; upon compliance a certificate of occupancy is issued."
+    },
+    {
+      "id": "bc1-013",
+      "front": "What does a fire inspector focus on during construction inspections?",
+      "back": "Fire protection system installation and operation in new construction, with fire company surveys encouraged through all phases."
+    },
+    {
+      "id": "bc1-014",
+      "front": "What is the role of the owner's representative during construction?",
+      "back": "To inspect the building and communicate findings to the general contractor."
+    },
+    {
+      "id": "bc1-015",
+      "front": "What does an architect or architect's representative do during construction?",
+      "back": "Reviews the building construction and answers questions throughout the process."
+    },
+    {
+      "id": "bc1-016",
+      "front": "Who must perform structural modifications and even minor renovations?",
+      "back": "Licensed contractors. Structural engineers must design any structural modifications."
+    },
+    {
+      "id": "bc1-017",
+      "front": "Are plans always required for minor renovations?",
+      "back": "Not always—some jurisdictions may not require that plans be submitted for minor renovations."
+    },
+    {
+      "id": "bc1-018",
+      "front": "Who determines if construction or renovation work was completed acceptably?",
+      "back": "An inspector."
+    },
+    {
+      "id": "bc1-019",
+      "front": "What is a building code?",
+      "back": "A body of law that establishes the minimum standards buildings must meet in the interest of community health and safety."
+    },
+    {
+      "id": "bc1-020",
+      "front": "Why do jurisdictions adopt model building codes?",
+      "back": "To provide uniformity and avoid creating their own complex code documents."
+    },
+    {
+      "id": "bc1-021",
+      "front": "Why must model codes be modified by jurisdictions?",
+      "back": "Because they do not address all local conditions and must be adapted through legislation (the AHJ may amend a model code)."
+    },
+    {
+      "id": "bc1-022",
+      "front": "What organization publishes the most widely used model codes in the U.S.?",
+      "back": "The International Code Council (ICC)."
+    },
+    {
+      "id": "bc1-023",
+      "front": "What is the purpose of the International Code Council (ICC) code collection?",
+      "back": "To provide model codes (like the IBC, IRC, and IFC) that complement each other and work together to support building and fire safety."
+    },
+    {
+      "id": "bc1-024",
+      "front": "What are examples of NFPA codes that some jurisdictions adopt for building and fire safety?",
+      "back": "NFPA 1 – Fire Code\nNFPA 5000 – Building Construction and Safety Code\nNFPA 101 – Life Safety Code"
+    },
+    {
+      "id": "bc1-025",
+      "front": "What does the International Building Code (IBC) use to classify construction types?",
+      "back": "Numerical designations based on a building's construction features."
+    },
+    {
+      "id": "bc1-026",
+      "front": "What is Type I construction?",
+      "back": "Fire-resistive construction."
+    },
+    {
+      "id": "bc1-027",
+      "front": "What is Type II construction?",
+      "back": "Noncombustible or protected noncombustible construction."
+    },
+    {
+      "id": "bc1-028",
+      "front": "What is Type III construction?",
+      "back": "Ordinary construction."
+    },
+    {
+      "id": "bc1-029",
+      "front": "What is Type IV construction?",
+      "back": "Mass timber construction."
+    },
+    {
+      "id": "bc1-030",
+      "front": "What is Type V construction?",
+      "back": "Wood-frame construction."
+    },
+    {
+      "id": "bc1-031",
+      "front": "Which construction type has the highest fire resistance?",
+      "back": "Type I construction."
+    },
+    {
+      "id": "bc1-032",
+      "front": "Which construction type has the lowest fire resistance?",
+      "back": "Type V construction."
+    },
+    {
+      "id": "bc1-033",
+      "front": "Why is it important for firefighters to identify a structure's construction type?",
+      "back": "Because different building types react differently to fire conditions, affecting firefighter safety and tactics."
+    },
+    {
+      "id": "bc1-034",
+      "front": "How can firefighters determine the construction types and building materials in their jurisdiction?",
+      "back": "By conducting surveys within their response area before a fire incident."
+    },
+    {
+      "id": "bc1-035",
+      "front": "How is a building classified if it contains multiple construction types?",
+      "back": "It is assigned the lower classification."
+    },
+    {
+      "id": "bc1-036",
+      "front": "How would a building containing both Type III and Type V elements be classified?",
+      "back": "As Type V construction (the lower classification)."
+    },
+    {
+      "id": "bc1-037",
+      "front": "What is occupancy classification based on, and what does occupancy affect?",
+      "back": "Occupancy classification is based on the primary use/purpose of the building. Occupancy and use affect the fuel load, which in turn influences fire behavior within the structure."
+    },
+    {
+      "id": "bc1-038",
+      "front": "How do greater quantities of fuel or highly volatile fuels affect a fire?",
+      "back": "They generally produce a higher heat release rate (HRR)."
+    },
+    {
+      "id": "bc1-039",
+      "front": "What two factors can affect the features of a completed building?",
+      "back": "Natural terrain and site limitations."
+    },
+    {
+      "id": "bc1-040",
+      "front": "Why are natural terrain and site limitations important to firefighters?",
+      "back": "Because they can affect firefighting access and tactics, and must be identified before an incident so response can be planned."
+    },
+    {
+      "id": "bc1-041",
+      "front": "How can energy-efficient design affect fire dynamics and firefighting?",
+      "back": "Tightly-fitted doors and windows reduce the flow of air to a fire, resulting in an oxygen-poor environment. Under these circumstances, when ventilation does occur, rapid fire development can result."
+    },
+    {
+      "id": "bc1-042",
+      "front": "What is a primary hazard of energy-efficient building design?",
+      "back": "The tendency of its components to increase the combustibility of the overall building."
+    },
+    {
+      "id": "bc1-043",
+      "front": "Why may energy-efficient structural elements fail under fire conditions?",
+      "back": "Because they are often engineered to be more energy- and material-efficient, so they may have smaller dimensions and be more likely to fail under fire and fire suppression conditions."
+    },
+    {
+      "id": "bc1-044",
+      "front": "Why can energy-efficient structures make ventilation more difficult?",
+      "back": "Because they are designed to minimize heat loss and tend to hold heat inside the building."
+    },
+    {
+      "id": "bc1-045",
+      "front": "How can insulating properties in energy-efficient buildings affect firefighters?",
+      "back": "Materials such as energy-efficient window-glass coatings can negatively affect radio communication into and out of a building."
+    },
+    {
+      "id": "bc1-046",
+      "front": "What does the Stefan-Boltzmann law state about thermal radiation intensity?",
+      "back": "The intensity of thermal radiation is a function of the absolute temperature of the radiation source raised to the fourth power (T⁴)."
+    },
+    {
+      "id": "bc1-047",
+      "front": "What is NFPA 80A?",
+      "back": "NFPA 80A, Recommended Practice for Protection of Buildings from Exterior Fire Exposures, describes three levels of exposure based on the potential severity of the exposing fire."
+    },
+    {
+      "id": "bc1-048",
+      "front": "What are the three levels of exposure based on, and what are they?",
+      "back": "They are based on the fuel load and the flame spread rating of the wall and ceiling finishes of the burning building. The three levels are light, moderate, and severe."
+    },
+    {
+      "id": "bc1-049",
+      "front": "What is the purpose of Community Risk Reduction (CRR) programs?",
+      "back": "To assist communities in determining risks and prioritizing/reducing them; CRR drives positive public relations, helps build trust, and improves communication with the community."
+    },
+    {
+      "id": "bc1-050",
+      "front": "What are the six steps of the Vision 20/20 CRR development approach?",
+      "back": "1. Identify risks\n2. Assess and prioritize risks\n3. Develop strategies and tactics to mitigate risks\n4. Prepare a CRR plan\n5. Implement a CRR plan\n6. Monitor, evaluate, and update"
+    },
+    {
+      "id": "bc1-051",
+      "front": "What standard provides additional information on Community Risk Assessment (CRA) and Community Risk Reduction (CRR)?",
+      "back": "NFPA 1300, Standard on Community Risk Assessment and Community Risk Reduction Plan Development."
+    },
+    {
+      "id": "bc1-052",
+      "front": "What is a hazard?",
+      "back": "A condition, substance, or device that can directly cause injury, fatality, or property loss."
+    },
+    {
+      "id": "bc1-053",
+      "front": "What is risk?",
+      "back": "The exposure to a hazard, expressed as frequency and severity; the potential for a hazard to cause harm."
+    },
+    {
+      "id": "bc1-054",
+      "front": "What determines risk?",
+      "back": "The frequency of exposure (how often the exposure occurs) and the severity of the consequences of exposure."
+    },
+    {
+      "id": "bc1-055",
+      "front": "What are the \"Five E's\" used in Community Risk Reduction (CRR)?",
+      "back": "Education\nEconomic Incentives\nEngineering\nEnforcement\nEmergency Response"
+    },
+    {
+      "id": "bc1-056",
+      "front": "What is the purpose of Education in the \"Five E's\" of CRR?",
+      "back": "To inform the public, raise awareness, and apply fire safety information (e.g., free home inspections, alarm/extinguisher education)."
+    },
+    {
+      "id": "bc1-057",
+      "front": "What is the purpose of Economic Incentives in the \"Five E's\" of CRR?",
+      "back": "Monetary punishment or rewards used to influence fire-safety-related behaviors (e.g., tax breaks/deductions for installing sprinklers)."
+    },
+    {
+      "id": "bc1-058",
+      "front": "What is the purpose of Engineering in the \"Five E's\" of CRR?",
+      "back": "Changes to the physical environment to reduce the risk or hazard (e.g., installing and testing fire protection, detection, and suppression systems)."
+    },
+    {
+      "id": "bc1-059",
+      "front": "What is the purpose of Enforcement in the \"Five E's\" of CRR?",
+      "back": "Reducing risks/hazards through laws and codes (e.g., ensuring compliance with building codes and permits)."
+    },
+    {
+      "id": "bc1-060",
+      "front": "What is the purpose of Emergency Response in the \"Five E's\" of CRR?",
+      "back": "Using first-responder emergency response capabilities to mitigate risks and hazards (e.g., preplanning for occupant and firefighter safety)."
+    },
+    {
+      "id": "bc1-061",
+      "front": "How does the history of building construction help firefighters understand different types of buildings?",
+      "back": "It helps firefighters understand how building materials, construction methods, and fire behavior have changed over time."
+    },
+    {
+      "id": "bc1-062",
+      "front": "What are the key activities that occur during the building process?",
+      "back": "Design phase\nConstruction phase\nInspection and testing phases\nRenovation and remodeling"
+    },
+    {
+      "id": "bc1-063",
+      "front": "What are examples of engineering specialties required during building construction?",
+      "back": "Civil engineering\nStructural engineering\nMechanical engineering\nElectrical engineering\nFire protection engineering"
+    },
+    {
+      "id": "bc1-064",
+      "front": "What are some dangerous changes that can occur during renovation or remodeling?",
+      "back": "Removal/reorientation of bearing walls, modification of beams or trusses, structural overloading of roofs, creation of hidden voids or mezzanines, and changes affecting fire behavior or structural stability."
+    },
+    {
+      "id": "bc1-065",
+      "front": "How do most jurisdictions adopt building codes?",
+      "back": "By adopting model codes and modifying them for local conditions."
+    },
+    {
+      "id": "bc1-066",
+      "front": "What types of building elements are commonly designed to meet accessibility requirements?",
+      "back": "Building entrances, parking and passenger loading zones, elevators, alarms (visible and/or audible), and means of egress."
+    },
+    {
+      "id": "bc1-067",
+      "front": "How can economic variables influence building design?",
+      "back": "They can affect building size, materials used, construction methods, and overall design choices (funds determine appearance, size, and safety)."
+    },
+    {
+      "id": "bc1-068",
+      "front": "What are two ways to protect occupants during a hostile event?",
+      "back": "Lockdown procedures (used with an immediate threat) and shelter in place (used to shelter occupants until the all-clear)."
+    },
+    {
+      "id": "bc1-069",
+      "front": "What are the benefits of properly applied fire loss management activities?",
+      "back": "They generate benefits before and after a fire—minimizing damage, preventing reignition, reducing repair/reopen time, building goodwill, and minimizing financial loss."
+    },
+    {
+      "id": "bc1-070",
+      "front": "What are the ways that fire can spread between buildings?",
+      "back": "Through conduction, convection, thermal radiation, and flying embers/brands (direct flame contact)."
+    },
+    {
+      "id": "bc1-071",
+      "front": "What fire protection methods are used to protect buildings from exposing fires?",
+      "back": "Clearing space between buildings (including roadways), imposing limits on height and area of combustible construction, and eliminating/reducing openings in exterior walls."
+    },
+    {
+      "id": "bc1-072",
+      "front": "What steps are taken during a community risk assessment (CRA)?",
+      "back": "Identifying hazards, evaluating the probability and severity of risks, analyzing community/collected data, identifying target hazards, and prioritizing mitigation efforts."
+    },
+    {
+      "id": "bc1-073",
+      "front": "What are the reasons for building structural failure during a fire?",
+      "back": "Unplanned loads and design flaws, heat-weakened structural members, loss of structural integrity, and failure of building components or systems."
+    },
+    {
+      "id": "bc1-074",
+      "front": "What items should be included in preincident plans?",
+      "back": "Occupancy type, industrial processes conducted on site, hazardous materials in the vicinity, location and number of fire protection controls/outlets, building access routes, and utilities present."
+    },
+    {
+      "id": "bc1-075",
+      "front": "How is geographic information systems (GIS) technology used in building construction and fire protection?",
+      "back": "To obtain, analyze, and use data based on location—dividing large projects into sectors and providing mapping/geographic data for planning, risk assessment, and emergency response."
+    },
+    {
+      "id": "bc1-076",
+      "front": "What are the three primary fire suppression strategies used in structural fire incidents?",
+      "back": "Offensive attack\nTransitional attack\nDefensive attack"
+    },
+    {
+      "id": "bc1-077",
+      "front": "What was the purpose of the Americans with Disabilities Act (ADA) of 1990?",
+      "back": "To remove architectural barriers and add features that provide accessibility for persons with recognized impairments."
+    },
+    {
+      "id": "bc1-078",
+      "front": "What is a Board of Appeals?",
+      "back": "A group (usually up to seven) with experience in fire prevention, building construction, and/or code enforcement, legally constituted to arbitrate differences of opinion between fire inspectors/officials and property owners, occupants, or builders."
+    },
+    {
+      "id": "bc1-079",
+      "front": "What is a building permit?",
+      "back": "Authorization issued by the AHJ before new construction, addition, alteration, or demolition of buildings or structures occurs."
+    },
+    {
+      "id": "bc1-080",
+      "front": "What does combustibility mean?",
+      "back": "Describes how easily a substance ignites from fire or combustion."
+    },
+    {
+      "id": "bc1-081",
+      "front": "What is a Community Risk Assessment (CRA)?",
+      "back": "A comprehensive evaluation that identifies, defines, and prioritizes risks affecting a fire department's community."
+    },
+    {
+      "id": "bc1-082",
+      "front": "What is Community Risk Reduction (CRR)?",
+      "back": "The process of addressing the larger issue of preventable injury in a community by identifying leading risks and creating/implementing mitigation strategies through integrated prevention interventions."
+    },
+    {
+      "id": "bc1-083",
+      "front": "What is conduction?",
+      "back": "Physical flow or transfer of heat energy from one body to another through direct contact or an intervening medium, from a region of high temperature to a region of low temperature."
+    },
+    {
+      "id": "bc1-084",
+      "front": "What is a conflagration?",
+      "back": "A large, uncontrolled fire covering a considerable area, crossing barriers such as streets; usually involves buildings in more than one block and causes major fire loss."
+    },
+    {
+      "id": "bc1-085",
+      "front": "What is convection?",
+      "back": "Transfer of heat by the movement of heated fluids or gases, usually in an upward direction."
+    },
+    {
+      "id": "bc1-086",
+      "front": "What are design principles?",
+      "back": "Guidelines applied to basic units of a project that cause the items to work together as a unified, completely finished item that serves a purpose within established parameters."
+    },
+    {
+      "id": "bc1-087",
+      "front": "What is energy-efficient design?",
+      "back": "Innovative building techniques, materials, and technologies that minimize the use of energy in the built environment."
+    },
+    {
+      "id": "bc1-088",
+      "front": "What is exposure in fire behavior?",
+      "back": "(1) A structure or separate part of the fireground to which fire could spread; (2) the heat of an exterior fire that causes ignition of or damage to another building."
+    },
+    {
+      "id": "bc1-090",
+      "front": "What is fast-track construction?",
+      "back": "A strategy to reduce the overall time required for completion of a project by overlapping (merging) the design and construction phases; often used with design-build."
+    },
+    {
+      "id": "bc1-091",
+      "front": "What is a fire code?",
+      "back": "A set of regulations established and enforced by an AHJ for fire prevention and safety."
+    },
+    {
+      "id": "bc1-092",
+      "front": "What is fire spread?",
+      "back": "The movement of fire from one material (source) to another (exposure); may occur within a compartment or across a break."
+    },
+    {
+      "id": "bc1-093",
+      "front": "What is fuel load?",
+      "back": "The total quantity of combustible material in a compartment, expressed in heat units of the equivalent weight in wood. Similar to Fire Load."
+    },
+    {
+      "id": "bc1-094",
+      "front": "What is gentrification?",
+      "back": "The process of restoring rundown or deteriorated properties by more affluent people, often displacing poorer residents."
+    },
+    {
+      "id": "bc1-095",
+      "front": "What is Geographic Information Systems (GIS)?",
+      "back": "A computer software application that relates physical features on the earth to a database used for mapping and analysis—capturing, storing, analyzing, managing, and presenting data linked to a specific location."
+    },
+    {
+      "id": "bc1-097",
+      "front": "What is Heat Release Rate (HRR)?",
+      "back": "Heat released when a material burns, expressed in kilowatts (kW) or British Thermal Units (Btu)."
+    },
+    {
+      "id": "bc1-098",
+      "front": "What is heat transfer?",
+      "back": "The flow of heat from a hot substance to a cold substance; accomplished by conduction, convection, or radiation."
+    },
+    {
+      "id": "bc1-099",
+      "front": "What is the International Building Code (IBC)?",
+      "back": "A model code published by the ICC dedicated to providing safety regulations for life safety, structural, and fire protection issues over the life of a building."
+    },
+    {
+      "id": "bc1-100",
+      "front": "What is the International Fire Code (IFC)?",
+      "back": "A model code dedicated to fire prevention and public safety requirements adopted for city/county use."
+    },
+    {
+      "id": "bc1-101",
+      "front": "What is the National Fire Protection Association (NFPA)?",
+      "back": "A U.S. nonprofit educational and technical association devoted to protecting life and property from fire by developing fire protection standards and educating the public."
+    },
+    {
+      "id": "bc1-102",
+      "front": "What is preincident planning?",
+      "back": "The act of preparing to manage an incident at a particular location or a particular type of incident before one occurs."
+    },
+    {
+      "id": "bc1-103",
+      "front": "What is a preincident survey?",
+      "back": "Assessment of a facility or location made before an emergency occurs, in order to prepare for an appropriate emergency response. Also known as a preplan."
+    },
+    {
+      "id": "bc1-105",
+      "front": "What are seismic upgrades?",
+      "back": "Improvements made to a structure when construction is intended to improve the structure's ability to withstand earthquakes."
+    },
+    {
+      "id": "bc1-106",
+      "front": "What is setback?",
+      "back": "Distance from the street line to the front of a building."
+    },
+    {
+      "id": "bc1-107",
+      "front": "What is a target hazard?",
+      "back": "A facility where there is a great potential likelihood of life or property loss in the event of a fire, terrorist attack, or natural disaster."
+    },
+    {
+      "id": "bc1-108",
+      "front": "What is thermal radiation?",
+      "back": "Transmission or transfer of heat energy from one body to another body through intervening space by electromagnetic waves (e.g., X-rays)."
+    },
+    {
+      "id": "bc1-109",
+      "front": "What is the wildland/urban interface (WUI)?",
+      "back": "The line, area, or zone where an undeveloped wildland area meets a human development area."
+    },
+    {
+      "id": "bc1-110",
+      "front": "What three earlier model codes did the IBC succeed?",
+      "back": "The Uniform Building Code (UBC, published by ICBO), the Standard Building Code (SBCCI), and the BOCA National Building Code (BOCA)."
+    },
+    {
+      "id": "bc1-111",
+      "front": "How do the three classes of construction materials behave under fire conditions?",
+      "back": "Combustible — possess some initial fire resistance and act as a barrier, but are ultimately consumed. Noncombustible — may retain integrity at first but fail from the effects of heat. Fire-resistive — maintain structural integrity under fire conditions (though not necessarily under other conditions)."
+    },
+    {
+      "id": "bc1-112",
+      "front": "What factors can cause design deficiencies leading to structural failure?",
+      "back": "Oversights, incorrect assumptions, oversimplifications, and underestimations."
+    },
+    {
+      "id": "bc1-113",
+      "front": "Why are building codes limited in the level of fire safety they can provide?",
+      "back": "Codes cannot address every situation, are subject to political processes/competing interests/economic priorities, and can only provide a baseline level of protection for the most commonly encountered situations."
+    },
+    {
+      "id": "bc1-114",
+      "front": "What are the three methods of heat transfer that spread fire between buildings?",
+      "back": "Conduction (direct contact), convection (movement of hot smoke and fire gases), and thermal radiation (electromagnetic waves through space)."
+    },
+    {
+      "id": "bc1-115",
+      "front": "What are the common names for IBC/NFPA construction Types I–V?",
+      "back": "Type I – Fire-Resistive\nType II – Noncombustible (or protected noncombustible)\nType III – Ordinary\nType IV – Mass Timber\nType V – Wood Frame"
+    },
+    {
+      "id": "bc1-116",
+      "front": "What are examples of passive barriers used to protect buildings from exposure fires?",
+      "back": "Self-supporting barrier walls, blank walls of noncombustible construction, parapets on exterior masonry walls, glass block panels in openings, wired glass in steel sash windows, and fire-rated glazing."
+    }
+  ]
+}

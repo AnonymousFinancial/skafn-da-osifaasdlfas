@@ -1,0 +1,556 @@
+{
+  "id": "bfd-operations-manual-chapter-12-rev",
+  "title": "Operations Manual - Chapter 12 Fire Stream Management (Revised)",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 12 - Fire Stream Management",
+  "cards": [
+    {
+      "id": "bfd-om-c12-001",
+      "front": "What is the purpose of the Fire Stream Management guideline?",
+      "back": "To assist in recognizing the characteristics of different hose loads and fire streams in order to determine the most effective applications for fire attack."
+    },
+    {
+      "id": "bfd-om-c12-002",
+      "front": "What is the overall goal of Fire Stream Management?",
+      "back": "To get water on the fire as quickly as possible while maintaining the safety of all personnel."
+    },
+
+    {
+      "id": "bfd-om-c12-010",
+      "front": "How many 1¾-inch attack lines shall each apparatus carry, and at what length?",
+      "back": "Four (4) 200-foot preconnected 1¾-inch attack lines."
+    },
+    {
+      "id": "bfd-om-c12-011",
+      "front": "In what hose load are the 1¾-inch attack lines configured?",
+      "back": "The minute-man hose load."
+    },
+    {
+      "id": "bfd-om-c12-012",
+      "front": "What is the typical minimum flow of a 1¾-inch attack line?",
+      "back": "150 GPM."
+    },
+    {
+      "id": "bfd-om-c12-013",
+      "front": "What is the preferred attack line for standard structure fires?",
+      "back": "The 1¾-inch attack line."
+    },
+    {
+      "id": "bfd-om-c12-014",
+      "front": "What are the two cross-lay/speed-lay 1¾-inch line colors, and what nozzle do they carry?",
+      "back": "One yellow and one red 200-foot section, each with a smooth bore nozzle."
+    },
+    {
+      "id": "bfd-om-c12-015",
+      "front": "What are the two rear-load 1¾-inch line colors, how are they connected, and what nozzle do they carry?",
+      "back": "One blue and one orange 200-foot section, connected at the rear by a gated wye, each with an automatic fog nozzle."
+    },
+    {
+      "id": "bfd-om-c12-016",
+      "front": "How are 1¾-inch attack lines configured on post-2025 apparatus?",
+      "back": "All four sections are preconnected and deployed from the rear. Hose colors and nozzle configurations remain the same."
+    },
+
+    {
+      "id": "bfd-om-c12-020",
+      "front": "How many 2½-inch attack lines shall each apparatus carry, at what length, and from where is it deployed?",
+      "back": "One preconnected 200-foot 2½-inch line in a minute-man load, deployed from the rear of the apparatus."
+    },
+    {
+      "id": "bfd-om-c12-021",
+      "front": "What color is the 2½-inch attack line and what nozzle does it carry?",
+      "back": "Green, with a smooth bore nozzle."
+    },
+    {
+      "id": "bfd-om-c12-022",
+      "front": "What is the advantage of the 2½-inch attack line?",
+      "back": "Greater flow, typically around 300 GPM."
+    },
+    {
+      "id": "bfd-om-c12-023",
+      "front": "What is the disadvantage of the 2½-inch attack line?",
+      "back": "It is heavier and more difficult to maneuver."
+    },
+
+    {
+      "id": "bfd-om-c12-030",
+      "front": "What are the two components of the high-rise pack?",
+      "back": "A hose load and a high-rise bag, used together during high-rise or standpipe operations."
+    },
+    {
+      "id": "bfd-om-c12-031",
+      "front": "What does the high-rise hose pack consist of?",
+      "back": "200 feet of 2½-inch tan hose divided into four (4) 50-foot bundles."
+    },
+    {
+      "id": "bfd-om-c12-032",
+      "front": "How shall each high-rise hose bundle be configured?",
+      "back": "Using the New York Fold method, with all couplings oriented in the same direction."
+    },
+    {
+      "id": "bfd-om-c12-033",
+      "front": "What nozzle arrangement is required on the high-rise hose bundles?",
+      "back": "One bundle shall have a pre-attached smooth bore nozzle. All bundles are secured with high-rise straps."
+    },
+    {
+      "id": "bfd-om-c12-034",
+      "front": "List the eight items carried in the high-rise bag.",
+      "back": "Pipe wrench; two spanner wrenches; 2½-inch inline pressure gauge on a 2½-inch ball valve; two 45-degree elbows; Knox cap wrench; two 2½-inch rubber gaskets; sprinkler shutoff tool; wooden wedges."
+    },
+    {
+      "id": "bfd-om-c12-035",
+      "front": "What gauge is in the high-rise bag and what is it attached to?",
+      "back": "A 2½-inch inline pressure gauge attached to a 2½-inch ball valve."
+    },
+    {
+      "id": "bfd-om-c12-036",
+      "front": "How many 45-degree elbows and rubber gaskets are in the high-rise bag?",
+      "back": "Two 45-degree elbows and two 2½-inch rubber gaskets."
+    },
+
+    {
+      "id": "bfd-om-c12-040",
+      "front": "What are the specifications of the bumper line?",
+      "back": "100 feet of preconnected 1½-inch hose in a flat/accordion load, green in color."
+    },
+    {
+      "id": "bfd-om-c12-041",
+      "front": "What is the bumper line used for, and what is it prohibited from?",
+      "back": "Used for vehicle, grass and trash fires. It shall not be used as an interior attack line on structure fires."
+    },
+    {
+      "id": "bfd-om-c12-042",
+      "front": "What are the specifications of the booster line/hose reel?",
+      "back": "200 feet or 100 feet of preconnected 1-inch hose on a reel, red in color."
+    },
+    {
+      "id": "bfd-om-c12-043",
+      "front": "What are the restrictions and pairing for the booster line?",
+      "back": "It shall not be used as an interior attack line on structure fires. It is used with the Foam-Pro pack."
+    },
+
+    {
+      "id": "bfd-om-c12-050",
+      "front": "What must be done before operating an engine-mounted master stream?",
+      "back": "The operator and/or firefighter shall inspect the mounting bracket to ensure the appliance is secure for safe operation."
+    },
+    {
+      "id": "bfd-om-c12-051",
+      "front": "What nozzle shall all apparatus-mounted master streams be equipped with?",
+      "back": "A 2-inch smooth bore nozzle, for maximum reach and flow when water supply and pressure are adequate."
+    },
+    {
+      "id": "bfd-om-c12-052",
+      "front": "What master stream nozzle changes are permitted?",
+      "back": "A smaller tip may be used when water supply is insufficient. A fog nozzle may be deployed when needed for exposure protection."
+    },
+    {
+      "id": "bfd-om-c12-053",
+      "front": "Where is the Blitz Fire mounted, what supplies it, and what flow does it produce?",
+      "back": "Mounted on the rear of the apparatus; supplied by a 2½-inch preconnect or 3-inch hose; produces approximately 500 GPM."
+    },
+    {
+      "id": "bfd-om-c12-054",
+      "front": "Where is the deck gun/ground monitor (Crossfire) mounted and how is it relocated?",
+      "back": "Mounted on top of the apparatus; can be relocated to the ground using the base and spike."
+    },
+    {
+      "id": "bfd-om-c12-055",
+      "front": "What supplies the Crossfire when used as a ground monitor, and what flow does it produce?",
+      "back": "5-inch hose; approximately 1,000 GPM."
+    },
+    {
+      "id": "bfd-om-c12-056",
+      "front": "What is the maximum operating pressure when pumping 5-inch hose to a ground monitor?",
+      "back": "185 psi."
+    },
+
+    {
+      "id": "bfd-om-c12-060",
+      "front": "What is a leader line and what is its length limitation?",
+      "back": "Attaching 1¾-inch hose to the preconnected rear 2½-inch line. Quicker because the 2½-inch is already preconnected, but limited to only an additional 200 feet."
+    },
+    {
+      "id": "bfd-om-c12-061",
+      "front": "What is an apartment lay and what is its reach?",
+      "back": "Attaching 1¾-inch hose via a gated wye to 3-inch hose. Slower because the 3-inch is not preconnected, but reaches up to an additional 400 feet."
+    },
+    {
+      "id": "bfd-om-c12-062",
+      "front": "Leader line vs. apartment lay: which is faster and which reaches farther?",
+      "back": "The leader line is faster (200 ft additional). The apartment lay reaches farther (400 ft additional)."
+    },
+
+    {
+      "id": "bfd-om-c12-070",
+      "front": "What are the characteristics of a solid stream?",
+      "back": "More penetration, reach and striking power, with less steam conversion."
+    },
+    {
+      "id": "bfd-om-c12-071",
+      "front": "What are the characteristics of a fog stream?",
+      "back": "More gross heat absorption and steam production/expansion, with shorter reach."
+    },
+    {
+      "id": "bfd-om-c12-072",
+      "front": "What are the characteristics of a master stream?",
+      "back": "Mostly stationary, slow to set up if not operated on the apparatus, and provides the greatest amount of GPM."
+    },
+
+    {
+      "id": "bfd-om-c12-080",
+      "front": "What minimum flow shall initial attack lines for structure fires deliver, and what applies to additional lines?",
+      "back": "A minimum of 150 GPM. Additional attack lines shall be of equal or greater GPM capacity than the initial line."
+    },
+    {
+      "id": "bfd-om-c12-081",
+      "front": "What stream type should be used for interior fire attack, and why?",
+      "back": "Straight/solid streams whenever possible, to avoid atmosphere disruption."
+    },
+    {
+      "id": "bfd-om-c12-082",
+      "front": "What is the rule on uncharged hose lines?",
+      "back": "No uncharged hose lines past the entry point of the structure."
+    },
+    {
+      "id": "bfd-om-c12-083",
+      "front": "What protection is required for members working in the hot zone?",
+      "back": "All members must be operating under the protection of a charged hose line."
+    },
+    {
+      "id": "bfd-om-c12-084",
+      "front": "What is the maximum interior advancement distance for initial attack hose lines?",
+      "back": "200 feet."
+    },
+    {
+      "id": "bfd-om-c12-085",
+      "front": "What is the rule on gated wyes inside a structure?",
+      "back": "No gated wyes shall be brought in past the entry point of the structure."
+    },
+    {
+      "id": "bfd-om-c12-086",
+      "front": "If a gated wye is used, what requirement applies to the nozzles?",
+      "back": "The nozzles must be of the same type (fog/smooth)."
+    },
+    {
+      "id": "bfd-om-c12-087",
+      "front": "What must Command avoid regarding additional hand lines?",
+      "back": "Deploying additional hand lines when they are not requested by interior crews."
+    },
+    {
+      "id": "bfd-om-c12-088",
+      "front": "What should be done with hose lines that have operated in the same position for long periods?",
+      "back": "They should be evaluated for effectiveness."
+    },
+    {
+      "id": "bfd-om-c12-089",
+      "front": "What GPM flow may be used after initial knockdown?",
+      "back": "After initial knockdown the Company Officer may utilize any GPM flow for overhaul operations."
+    },
+    {
+      "id": "bfd-om-c12-090",
+      "front": "Who is responsible for the effectiveness of fire streams?",
+      "back": "Company officers, who must predict where the fire is going and place hose lines ahead of the fire."
+    },
+
+    {
+      "id": "bfd-om-c12-100",
+      "front": "What is the National Fire Academy Needed Fire Flow formula?",
+      "back": "(Length × Width) ÷ 3 = NFF in GPM, for one floor at 100% involvement."
+    },
+    {
+      "id": "bfd-om-c12-101",
+      "front": "Using the NFF formula, what flow is needed for a fully involved 60 ft × 20 ft floor?",
+      "back": "60 × 20 = 1,200 sq ft; 1,200 ÷ 3 = 400 GPM."
+    },
+    {
+      "id": "bfd-om-c12-102",
+      "front": "How is the NFF adjusted for partial involvement and multiple floors?",
+      "back": "Multiply the NFF by the percentage of involvement, and multiply by the number of floors involved."
+    },
+
+    {
+      "id": "bfd-om-c12-110",
+      "front": "When is Class A foam used?",
+      "back": "On all fire attacks except Class B fires."
+    },
+    {
+      "id": "bfd-om-c12-111",
+      "front": "What is the standard apparatus foam proportioner setting for typical operations?",
+      "back": "0.5%."
+    },
+    {
+      "id": "bfd-om-c12-112",
+      "front": "How is batch mixing performed if the onboard foam pump malfunctions?",
+      "back": "Add 2½ gallons of Class A foam directly into the 500-gallon onboard water tank to produce a 0.5% concentration."
+    },
+    {
+      "id": "bfd-om-c12-113",
+      "front": "What flow must each engine's foam eductor be capable of?",
+      "back": "95 GPM."
+    },
+    {
+      "id": "bfd-om-c12-114",
+      "front": "What is the required foam eductor inlet pressure?",
+      "back": "200 psi."
+    },
+    {
+      "id": "bfd-om-c12-115",
+      "front": "Where is the foam eductor placed?",
+      "back": "Connected directly to the pump panel, or placed after the first 50 feet of hose from the engine."
+    },
+    {
+      "id": "bfd-om-c12-116",
+      "front": "What is the maximum allowable hose length after the foam eductor?",
+      "back": "300 feet."
+    },
+    {
+      "id": "bfd-om-c12-117",
+      "front": "What line and inlet pressure does the PROpak use, and what flow does it produce?",
+      "back": "The 1-inch booster line, ideal inlet pressure 100 psi, optimal flow rate 12 GPM."
+    },
+    {
+      "id": "bfd-om-c12-118",
+      "front": "What size foam tank supplies the PROpak, and what is the operational implication?",
+      "back": "A 2.5-gallon onboard foam tank, which limits operational duration. Reach is also restricted by the booster line."
+    },
+    {
+      "id": "bfd-om-c12-119",
+      "front": "What is the PROpak intended and not intended for?",
+      "back": "Intended for small to moderate incidents needing a compact, maneuverable option. Not intended for sustained or large-scale foam operations."
+    },
+    {
+      "id": "bfd-om-c12-120",
+      "front": "What is the foam proportioning setting for all Class B fires and vapor suppression?",
+      "back": "3%, regardless of whether the eductor or PROpak is used."
+    },
+    {
+      "id": "bfd-om-c12-121",
+      "front": "What is the composition of E-85 fuel?",
+      "back": "85% ethanol and 15% gasoline."
+    },
+    {
+      "id": "bfd-om-c12-122",
+      "front": "What foam concentration is used on ethanol fuel fires or spills?",
+      "back": "3%."
+    },
+
+    {
+      "id": "bfd-om-c12-130",
+      "front": "PUMP CHART: 200' of 1¾\" (TRU ID) with a 15/16\" smooth bore.",
+      "back": "130 PSI."
+    },
+    {
+      "id": "bfd-om-c12-131",
+      "front": "PUMP CHART: 200' of 1¾\" (Combat) with a 75 PSI fog nozzle.",
+      "back": "135 PSI."
+    },
+    {
+      "id": "bfd-om-c12-132",
+      "front": "PUMP CHART: 200' of 1¾\" (Combat) with a 15/16\" smooth bore.",
+      "back": "110 PSI."
+    },
+    {
+      "id": "bfd-om-c12-133",
+      "front": "PUMP CHART: 200' of 2½\" with a 15/16\" smooth bore (High Rise with tip attached).",
+      "back": "65 PSI."
+    },
+    {
+      "id": "bfd-om-c12-134",
+      "front": "PUMP CHART: 200' of 2½\" with a 1⅛\" smooth bore (High Rise without tip).",
+      "back": "80 PSI."
+    },
+    {
+      "id": "bfd-om-c12-135",
+      "front": "PUMP CHART: 200' of 2½\" with a 1 3/16\" smooth bore (Pre-Connect).",
+      "back": "85 PSI."
+    },
+    {
+      "id": "bfd-om-c12-136",
+      "front": "PUMP CHART: 200' of 2½\" with a Blitz fog nozzle.",
+      "back": "180 PSI."
+    },
+    {
+      "id": "bfd-om-c12-137",
+      "front": "PUMP CHART: 200' of 2½\" with a Blitz 1½\" smooth bore.",
+      "back": "165 PSI."
+    },
+    {
+      "id": "bfd-om-c12-138",
+      "front": "PUMP CHART: 200' of 3\" with a Blitz fog nozzle.",
+      "back": "135 PSI."
+    },
+    {
+      "id": "bfd-om-c12-139",
+      "front": "PUMP CHART: 200' of 3\" with a Blitz 1½\" smooth bore.",
+      "back": "115 PSI."
+    },
+    {
+      "id": "bfd-om-c12-140",
+      "front": "PUMP CHART: 100' of 1½\" with a 100 PSI automatic nozzle.",
+      "back": "125 PSI, flowing 100 GPM."
+    },
+    {
+      "id": "bfd-om-c12-141",
+      "front": "PUMP CHART: 200' booster line with a 100 PSI automatic nozzle.",
+      "back": "175 PSI, flowing 50 GPM."
+    },
+    {
+      "id": "bfd-om-c12-142",
+      "front": "Which two pump chart entries call for the HIGHEST pump pressures, and what are they?",
+      "back": "200' of 2½\" Blitz fog at 180 PSI, and 200' booster line at 175 PSI."
+    },
+    {
+      "id": "bfd-om-c12-143",
+      "front": "Which pump chart entry calls for the LOWEST pump pressure?",
+      "back": "200' of 2½\" with a 15/16\" smooth bore (High Rise with tip attached), at 65 PSI."
+    },
+
+    {
+      "id": "bfd-om-c12-150",
+      "front": "3\" FRICTION LOSS supplying a handline — what do you do with the value from the chart?",
+      "back": "Add it to the handline pressure."
+    },
+    {
+      "id": "bfd-om-c12-151",
+      "front": "3\" FRICTION LOSS at 150 GPM: 100'–400', and 500'–800'?",
+      "back": "5 psi for 100' through 400'; 10 psi at 500'–600'; 15 psi at 700'–800'."
+    },
+    {
+      "id": "bfd-om-c12-152",
+      "front": "3\" FRICTION LOSS at 200 GPM for 100', 300', 500', and 800'?",
+      "back": "5 psi at 100'; 10 psi at 300'; 15 psi at 500'; 25 psi at 800'."
+    },
+    {
+      "id": "bfd-om-c12-153",
+      "front": "3\" FRICTION LOSS at 300 GPM for 100', 300', 500', and 800'?",
+      "back": "10 psi at 100'; 20 psi at 300'; 40 psi at 500'; 60 psi at 800'."
+    },
+    {
+      "id": "bfd-om-c12-154",
+      "front": "3\" FRICTION LOSS at 400 GPM for 100', 300', 500', and 800'?",
+      "back": "15 psi at 100'; 40 psi at 300'; 65 psi at 500'; 105 psi at 800'."
+    },
+
+    {
+      "id": "bfd-om-c12-160",
+      "front": "LEADER LINE: 200' of 2½\" + 200' of 1¾\" with a fog nozzle (Combat) — pump pressure?",
+      "back": "155 psi."
+    },
+    {
+      "id": "bfd-om-c12-161",
+      "front": "LEADER LINE: 200' of 2½\" + 200' of 1¾\" with a smooth bore (TruID) — pump pressure?",
+      "back": "150 psi."
+    },
+    {
+      "id": "bfd-om-c12-162",
+      "front": "LEADER LINE: 200' of 2½\" + 200' of 1¾\" with a smooth bore (Combat) — pump pressure?",
+      "back": "130 psi."
+    },
+
+    {
+      "id": "bfd-om-c12-170",
+      "front": "FRICTION LOSS CONSTANT: master stream appliance.",
+      "back": "25 psi."
+    },
+    {
+      "id": "bfd-om-c12-171",
+      "front": "FRICTION LOSS CONSTANT: standpipe.",
+      "back": "25 psi."
+    },
+    {
+      "id": "bfd-om-c12-172",
+      "front": "FRICTION LOSS CONSTANT: gated wye.",
+      "back": "15 psi."
+    },
+    {
+      "id": "bfd-om-c12-173",
+      "front": "State all three friction loss constants from memory.",
+      "back": "Master stream appliance 25 psi; standpipe 25 psi; gated wye 15 psi."
+    },
+
+    {
+      "id": "bfd-om-c12-180",
+      "front": "STANDPIPE: what attack line pressures are used?",
+      "back": "80 psi / 65 psi."
+    },
+    {
+      "id": "bfd-om-c12-181",
+      "front": "STANDPIPE: what is added for standpipe friction loss?",
+      "back": "+25 psi."
+    },
+    {
+      "id": "bfd-om-c12-182",
+      "front": "STANDPIPE: how is elevation calculated?",
+      "back": "5 psi per floor, not counting the 1st floor."
+    },
+    {
+      "id": "bfd-om-c12-183",
+      "front": "STANDPIPE: build the full pressure calculation.",
+      "back": "Attack line pressure (80/65 psi) + 25 psi standpipe friction loss + elevation (5 psi per floor not counting the 1st) + 3-inch friction loss."
+    },
+    {
+      "id": "bfd-om-c12-184",
+      "front": "What can standpipe control do in the stairwell?",
+      "back": "Standpipe control can gate the pressure in the stairwell."
+    },
+
+    {
+      "id": "bfd-om-c12-190",
+      "front": "What pressure is maintained for sprinkler systems?",
+      "back": "150 PSI."
+    },
+    {
+      "id": "bfd-om-c12-191",
+      "front": "At what pressure does relay pump operation start?",
+      "back": "100 PSI."
+    },
+    {
+      "id": "bfd-om-c12-192",
+      "front": "What is the maximum operating pressure for 5-inch hose?",
+      "back": "185 PSI."
+    },
+
+    {
+      "id": "bfd-om-c12-200",
+      "front": "GPM for straight tips at 80 PSI NP: 1¼\" tip.",
+      "back": "400 GPM."
+    },
+    {
+      "id": "bfd-om-c12-201",
+      "front": "GPM for straight tips at 80 PSI NP: 1⅜\" tip.",
+      "back": "500 GPM."
+    },
+    {
+      "id": "bfd-om-c12-202",
+      "front": "GPM for straight tips at 80 PSI NP: 1½\" tip.",
+      "back": "600 GPM."
+    },
+    {
+      "id": "bfd-om-c12-203",
+      "front": "GPM for straight tips at 80 PSI NP: 1¾\" tip.",
+      "back": "800 GPM."
+    },
+    {
+      "id": "bfd-om-c12-204",
+      "front": "GPM for straight tips at 80 PSI NP: 2\" tip.",
+      "back": "1,000 GPM."
+    },
+    {
+      "id": "bfd-om-c12-205",
+      "front": "Recite the full straight tip GPM table at 80 PSI NP (1¼\" through 2\").",
+      "back": "1¼\" = 400; 1⅜\" = 500; 1½\" = 600; 1¾\" = 800; 2\" = 1,000 GPM."
+    },
+
+    {
+      "id": "bfd-om-c12-210",
+      "front": "For remote master stream operations, where is pressure monitored?",
+      "back": "At the appliance."
+    },
+    {
+      "id": "bfd-om-c12-211",
+      "front": "Remote master stream operating pressures: straight tip vs. fog nozzle?",
+      "back": "80 PSI for a straight tip; 100 PSI for a fog nozzle."
+    }
+  ]
+}

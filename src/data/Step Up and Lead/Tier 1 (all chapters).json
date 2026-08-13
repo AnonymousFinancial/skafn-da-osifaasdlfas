@@ -1,0 +1,1303 @@
+{
+  "id": "sul-tier1",
+  "title": "Step Up and Lead \u2014 Tier 1 Deck",
+  "bookTitle": "Step Up and Lead",
+  "chapterTitle": "Tier 1 (all chapters)",
+  "cards": [
+    {
+      "id": "sul-c1-007",
+      "front": "What is the Peter Principle?",
+      "back": "Employees tend to rise to their level of incompetence, meaning they are often promoted until they reach a position where they can no longer perform competently.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-009",
+      "front": "What are the two steps to overcoming the excuse \"No one trained me\"?",
+      "back": "First, realize you are using the excuse. Second, stop making excuses and take corrective action to make progress.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-018",
+      "front": "What two qualities does the author believe Corporate America would like to emulate from the fire service?",
+      "back": "The brotherhood of the fire service and the respect of the public.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-020",
+      "front": "What two purposes did the author have for writing Step Up and Lead?",
+      "back": "(1) To introduce firefighters to the essential traits and skills that every effective fire service leader should possess, and (2) to teach those outside the fire service the secrets of effective leadership from one of the most respected organizations in the world.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c1-047",
+      "front": "Who formulated the Peter Principle?",
+      "back": "Dr. Laurence J. Peter and Raymond Hull in their 1969 book The Peter Principle.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "sul-c2-012",
+      "front": "What does the acronym LEADERS TEACH stand for?",
+      "back": "Loyal, Educated, Adaptable, Determined, Enthusiastic, Reliable, Selfless, Tough, Empathetic, Assertive, Courageous, Honorable.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-013",
+      "front": "What three questions should readers ask themselves while studying the leadership traits?",
+      "back": "Which traits do I possess? Are others aware I possess these traits? Which ones do I need to work on?",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-017",
+      "front": "What are the two families of a firefighter?",
+      "back": "The family at home and the family at the firehouse.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-024",
+      "front": "What is the key to customer service according to the author?",
+      "back": "Connecting with people.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-039",
+      "front": "What are the three best ways to learn in any profession?",
+      "back": "Reading books, attending seminars, and on-the-job training.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-040",
+      "front": "What fourth method of learning does the author identify for the fire service?",
+      "back": "Post-incident analysis.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-048",
+      "front": "What two opportunities did seminar attendance provide the author?",
+      "back": "Expanding knowledge and networking with like-minded people.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-097",
+      "front": "What is the key to accomplishing a goal?",
+      "back": "Developing a mechanism for evaluating progress.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-103",
+      "front": "What are the author\u2019s suggestions for improving determination?",
+      "back": "Never give up, set goals, build work ethic, create habits, understand risk assessment, and complete the mission safely.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-149",
+      "front": "What is the Lane Theory?",
+      "back": "Everyone has a specialty, strength, or talent that can be used for the good of the team.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-150",
+      "front": "What is a leader\u2019s job under the Lane Theory?",
+      "back": "Identify a person\u2019s strength and utilize that strength often.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-155",
+      "front": "What is the key to success according to the figure?",
+      "back": "Work less as an individual and more as a team.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-160",
+      "front": "What are the suggestions for improving selflessness?",
+      "back": "Think more about others, avoid using rank for personal gain, play a role in others\u2019 success, and give credit where it is due.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-223",
+      "front": "What are the three types of courage that serve firefighters well?",
+      "back": "Moral courage, physical courage, and courageous communication.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-254",
+      "front": "What two principles did General Norman Schwarzkopf say effective leaders must always do?",
+      "back": "Take charge and do the right thing.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-263",
+      "front": "What are the suggestions for improving honor?",
+      "back": "Be honest and truthful, stand up for what you believe is right, do the right thing, and avoid anything not legal, moral, or ethical.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-264",
+      "front": "Why does the final trait create the phrase \u201cLeaders Teach\u201d?",
+      "back": "The first letters of the 12 traits spell \u201cLeaders Teach.\u201d",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-265",
+      "front": "What does the author say might be the most important trait?",
+      "back": "Leaders Teach.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-270",
+      "front": "According to the author, what are the three best ways to learn in any profession?",
+      "back": "Reading books\nAttending seminars\nOn-the-job training",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-271",
+      "front": "According to the author, what is the fourth best way of learning?",
+      "back": "Conducting a post-incident analysis after a call.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-272",
+      "front": "According to the author, what are the only two ways to put out a fire?",
+      "back": "Out-resource it or out-think it.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-274",
+      "front": "According to the Lane Theory, what is a fire service leader's job?",
+      "back": "To identify a person's strength and utilize that strength often.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-275",
+      "front": "According to the author, what is one caveat to the Lane Theory?",
+      "back": "More time is wasted trying to motivate people with \"potential\" than is spent trying to inspire people with \"passion.\"",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-279",
+      "front": "What three other types of courage does the author say will serve you well?",
+      "back": "Moral courage, physical courage, and courageous communication.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c2-284",
+      "front": "According to the author, what two things must you always do if you want to be an effective leader?",
+      "back": "(1) Take charge and (2) do the right thing.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "sul-c3p1-005",
+      "front": "What are the three things everybody has?",
+      "back": "Talents, skills, and abilities.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-014",
+      "front": "What does the Fireproof Tip say about superior team members?",
+      "back": "Strong leaders surround themselves with people who are superior in some ways.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-024",
+      "front": "What is Step 1 of delegation?",
+      "back": "Establish and maintain an environment favorable to delegating.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-028",
+      "front": "What is Step 2 of delegation?",
+      "back": "Select the right person for the job.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-036",
+      "front": "What is Step 3 of delegation?",
+      "back": "Assure the person understands the assignment.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-040",
+      "front": "What is Step 4 of delegation?",
+      "back": "Keep an open-door policy.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-043",
+      "front": "What is the main focus of follow-up meetings?",
+      "back": "Progress, obstacles, and future actions.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-044",
+      "front": "What is Step 5 of delegation?",
+      "back": "Accept and deal with consequences if expectations are not met.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-047",
+      "front": "What is Step 6 of delegation?",
+      "back": "Always reward performance.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-057",
+      "front": "Step 1 of subordinate interview?",
+      "back": "Gather facts.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-058",
+      "front": "Step 2 of subordinate interview?",
+      "back": "Get it in writing.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-059",
+      "front": "Step 3 of subordinate interview?",
+      "back": "Schedule a meeting.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-060",
+      "front": "Step 4 of subordinate interview?",
+      "back": "Conduct the meeting.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-061",
+      "front": "Step 5 of subordinate interview?",
+      "back": "Get the individual's side of the story.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-062",
+      "front": "Step 6 of subordinate interview?",
+      "back": "Look for an underlying problem.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-063",
+      "front": "Step 7 of subordinate interview?",
+      "back": "Determine which of the 3Us applies.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-064",
+      "front": "Step 8 of subordinate interview?",
+      "back": "Discuss progressive discipline.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-065",
+      "front": "What are the five levels of progressive discipline?",
+      "back": "Verbal reprimand, written reprimand, suspension, fines, termination.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-066",
+      "front": "Step 9 of subordinate interview?",
+      "back": "Develop and implement a solution together.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-067",
+      "front": "Step 10 of subordinate interview?",
+      "back": "Summarize key points.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-068",
+      "front": "Step 11 of subordinate interview?",
+      "back": "Set a follow-up meeting.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-069",
+      "front": "Step 12 of subordinate interview?",
+      "back": "Inform the individual of the appeal process.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-070",
+      "front": "Step 13 of subordinate interview?",
+      "back": "Close on a positive note.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-071",
+      "front": "Step 14 of subordinate interview?",
+      "back": "Document and report.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-072",
+      "front": "Step 15 of subordinate interview?",
+      "back": "Monitor and evaluate progress.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-073",
+      "front": "What is the main reason for a subordinate interview?",
+      "back": "Determine which of the 3Us applies.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-074",
+      "front": "What does Unaware mean?",
+      "back": "Not aware or conscious of what is going on.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-075",
+      "front": "What does Unable mean?",
+      "back": "Lacking capability or efficiency; incompetent.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-076",
+      "front": "What does Unwilling mean?",
+      "back": "Resisting authority; insubordinate.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-077",
+      "front": "What is the key word when dealing with an unaware employee?",
+      "back": "Awareness.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-081",
+      "front": "What should leaders do first?",
+      "back": "Determine if the issue is unaware, unable, or unwilling.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-084",
+      "front": "What is Step 1 of critiquing others?",
+      "back": "Begin on a positive.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-085",
+      "front": "What is Step 2 of critiquing others?",
+      "back": "Criticize the act, not the person.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-086",
+      "front": "What is Step 3 of critiquing others?",
+      "back": "Clearly explain expectations.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-087",
+      "front": "What is Step 4 of critiquing others?",
+      "back": "Develop a solution together.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-088",
+      "front": "What is Step 5 of critiquing others?",
+      "back": "End on a positive note.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-109",
+      "front": "What is the Fireproof Tip about freelancing?",
+      "back": "Many freelancing issues result from poor communication; clarity is everything.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-116",
+      "front": "What is the key to motivation?",
+      "back": "Desire.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-117",
+      "front": "What is the key to change?",
+      "back": "Motivation.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-120",
+      "front": "What is the second characteristic to look for in a mentee?",
+      "back": "Willing to invest time.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-123",
+      "front": "What is the third characteristic to look for in a mentee?",
+      "back": "A positive attitude.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-125",
+      "front": "What is the fourth characteristic to look for in a mentee?",
+      "back": "Respectful.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-127",
+      "front": "What is the fifth characteristic to look for in a mentee?",
+      "back": "Purposeful.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-129",
+      "front": "What is the sixth characteristic to look for in a mentee?",
+      "back": "Confident.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-131",
+      "front": "What is the seventh characteristic to look for in a mentee?",
+      "back": "Loyal.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p1-135",
+      "front": "What is the eighth characteristic to look for in a mentee?",
+      "back": "Willing to be accountable.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-001",
+      "front": "What are the three top reasons a person works?",
+      "back": "Money, security, and self-esteem.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-004",
+      "front": "Recognition must be what three things to be effective?",
+      "back": "Positive, sincere, and timely.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-005",
+      "front": "What two ways can leaders show appreciation?",
+      "back": "Acknowledge accomplishments early and establish a formal recognition process.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-008",
+      "front": "What are the two main benefits of performance evaluations?",
+      "back": "Recognition and accountability.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-011",
+      "front": "What is the key to conducting meetings?",
+      "back": "Being effective.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-014",
+      "front": "Meeting strategy #1",
+      "back": "Start on time.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-015",
+      "front": "Meeting strategy #2",
+      "back": "Don't sit down.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-016",
+      "front": "Meeting strategy #3",
+      "back": "Be prepared.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-017",
+      "front": "Meeting strategy #4",
+      "back": "Be clear and specific.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-018",
+      "front": "Meeting strategy #5",
+      "back": "Stick to the agenda.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-019",
+      "front": "Meeting strategy #6",
+      "back": "Separate and subjugate (divide and conquer).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-020",
+      "front": "Meeting strategy #7",
+      "back": "Never end late.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-021",
+      "front": "What does P-R-DIE stand for?",
+      "back": "Plan, Research, Develop, Implement, Evaluate.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-022",
+      "front": "What is Step 1 of P-R-DIE?",
+      "back": "Plan.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-023",
+      "front": "What is Step 2 of P-R-DIE?",
+      "back": "Research.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-024",
+      "front": "What is Step 3 of P-R-DIE?",
+      "back": "Develop.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-025",
+      "front": "What is Step 4 of P-R-DIE?",
+      "back": "Implement.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-026",
+      "front": "What is Step 5 of P-R-DIE?",
+      "back": "Evaluate.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-041",
+      "front": "Speaking tip #1",
+      "back": "Speak clearly and naturally.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-042",
+      "front": "Speaking tip #2",
+      "back": "Don't shout or whisper.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-043",
+      "front": "Speaking tip #3",
+      "back": "Don't rush or speak too slowly.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-044",
+      "front": "Speaking tip #4",
+      "back": "Keep hand movements to a minimum.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-045",
+      "front": "Speaking tip #5",
+      "back": "Make eye contact.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-046",
+      "front": "Speaking tip #6",
+      "back": "Avoid nervous body movements.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-047",
+      "front": "Speaking tip #7",
+      "back": "Don't ramble.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-048",
+      "front": "What are the three keys to preparing for a promotional presentation?",
+      "back": "Practice, practice, and practice.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-049",
+      "front": "What is the first daily presentation preparation step?",
+      "back": "Study your topic.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-050",
+      "front": "What is the second daily presentation preparation step?",
+      "back": "Practice your delivery.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-051",
+      "front": "What is the third daily presentation preparation step?",
+      "back": "Make adjustments.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-052",
+      "front": "What is the fourth daily presentation preparation step?",
+      "back": "Repeat the process daily.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-053",
+      "front": "What two things must leaders do well on the fireground?",
+      "back": "Give precise directions and listen.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-066",
+      "front": "What six questions should reports answer?",
+      "back": "Who, what, where, when, why, and how.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-075",
+      "front": "What does RER stand for?",
+      "back": "Revisit, Review, and Revise.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-077",
+      "front": "According to the Fireproof Tip, what should you use as a guideline when assigned an administrative task or asked to create a new program?",
+      "back": "The proven five-step P-R-DIE format.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c3p2-078",
+      "front": "According to the Fireproof Tip, if you show strength in what three areas are you ready to step up and lead?",
+      "back": "The firehouse, the training ground, and routine calls.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "sul-c4-005",
+      "front": "What leadership concept is especially important to customer service?",
+      "back": "Layered leadership.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-006",
+      "front": "What does layered leadership mean?",
+      "back": "The need for leaders throughout an entire organization.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-016",
+      "front": "First responsibility of fire officers?",
+      "back": "Provide leadership and guidance on what is acceptable and what is not.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-017",
+      "front": "Second responsibility of fire officers?",
+      "back": "Set a good example for others to learn from.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-018",
+      "front": "Third responsibility of fire officers?",
+      "back": "Clearly communicate the mission of the organization.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-019",
+      "front": "Fourth responsibility of fire officers?",
+      "back": "Support field members who are in daily contact with customers.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-020",
+      "front": "Fifth responsibility of fire officers?",
+      "back": "Publicly recognize outstanding effort and make a big deal out of the right activity.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-023",
+      "front": "What does Customer-KARE stand for?",
+      "back": "Knowledge, Attitude, Respect, Excellence.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-031",
+      "front": "What is the first bit of advice given in the chapter?",
+      "back": "Make the decision that you are going to exceed expectations.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-038",
+      "front": "Who greatly influenced customer service in the fire service?",
+      "back": "Chief Alan Brunacini.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-040",
+      "front": "Second lesson from the dryer-fire story?",
+      "back": "Chief Brunacini personally expressed appreciation.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-042",
+      "front": "First rule of Brunacini's customer service model?",
+      "back": "Always be nice.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-043",
+      "front": "Second rule?",
+      "back": "Always provide the best possible service to customers.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-044",
+      "front": "Third rule?",
+      "back": "Regard everyone you come in contact with as a customer.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-045",
+      "front": "Fourth rule?",
+      "back": "Treat people the way you would want others to treat you or your family.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-046",
+      "front": "Fifth rule?",
+      "back": "Don't disqualify the customer with your personal qualifications.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-047",
+      "front": "Sixth rule?",
+      "back": "Consider how what you are doing looks to others.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-048",
+      "front": "Seventh rule?",
+      "back": "Always work on improving customer service.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-049",
+      "front": "Eighth rule?",
+      "back": "Everyone plays a part and is responsible for behavior.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-050",
+      "front": "Ninth rule?",
+      "back": "To the customer, you are your organization.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-051",
+      "front": "What is the Golden Rule of customer service?",
+      "back": "The customer is always right.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-053",
+      "front": "What technique is recommended for upset customers?",
+      "back": "Feel, Felt, Found.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-054",
+      "front": "Feel, Felt, Found validates what?",
+      "back": "The customer's feelings.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-060",
+      "front": "Seven simple customer actions #1?",
+      "back": "Be friendly.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-061",
+      "front": "Seven simple customer actions #2?",
+      "back": "Make eye contact.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-062",
+      "front": "Seven simple customer actions #3?",
+      "back": "Give your full attention.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-063",
+      "front": "Seven simple customer actions #4?",
+      "back": "Say please and thank you.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-064",
+      "front": "Seven simple customer actions #5?",
+      "back": "Address adults as ma'am or sir.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-065",
+      "front": "Seven simple customer actions #6?",
+      "back": "Avoid confrontation.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-066",
+      "front": "Seven simple customer actions #7?",
+      "back": "Be professional.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-067",
+      "front": "Ethical question #1?",
+      "back": "Is it legal, moral, and ethical?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-068",
+      "front": "Ethical question #2?",
+      "back": "Is it at my level of expertise/training?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-069",
+      "front": "Ethical question #3?",
+      "back": "Does it align with the overall mission of my organization?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-070",
+      "front": "Ethical question #4?",
+      "back": "Is it something my family would be proud of?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-085",
+      "front": "Who forms the first impression of an organization?",
+      "back": "Dispatchers and those answering phones.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-086",
+      "front": "Dispatchers must understand what two things?",
+      "back": "How important they are and how to do their job correctly.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-089",
+      "front": "What three things impress the public?",
+      "back": "Rapid response, professionalism, and kind/caring service.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-102",
+      "front": "Benefit of excellent customer service #1?",
+      "back": "Professional reputation.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-103",
+      "front": "Benefit #2?",
+      "back": "Turn negatives into positives.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-104",
+      "front": "Benefit #3?",
+      "back": "Positive public image.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-105",
+      "front": "Benefit #4?",
+      "back": "Community support.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-106",
+      "front": "Benefit #5?",
+      "back": "Improved morale.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-107",
+      "front": "Benefit #6?",
+      "back": "Customer satisfaction.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-109",
+      "front": "Another consequence of poor customer service?",
+      "back": "Legal issues.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-110",
+      "front": "Another consequence?",
+      "back": "Disciplinary action.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-111",
+      "front": "Another consequence?",
+      "back": "Bad reputation.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-112",
+      "front": "Another consequence?",
+      "back": "Lower morale.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-113",
+      "front": "Example of unacceptable service #1?",
+      "back": "Failure to provide promised service.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-114",
+      "front": "Example of unacceptable service #2?",
+      "back": "Unpleasant surprises.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-115",
+      "front": "Example of unacceptable service #3?",
+      "back": "Unrealistic customer expectations.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-116",
+      "front": "Example of unacceptable service #4?",
+      "back": "Delayed responses.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-117",
+      "front": "Example of unacceptable service #5?",
+      "back": "Ignoring or minimizing concerns.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-118",
+      "front": "Example of unacceptable service #6?",
+      "back": "Bad manners.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-119",
+      "front": "What is the ripple effect?",
+      "back": "One angry customer spreading negative experiences widely.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-124",
+      "front": "What is the key to getting customers talking positively?",
+      "back": "Wow them with service.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-132",
+      "front": "Stand Out Question #1?",
+      "back": "What can I give this customer they cannot get elsewhere?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-133",
+      "front": "Stand Out Question #2?",
+      "back": "How can I make them feel we went above and beyond?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c4-134",
+      "front": "Stand Out Question #3?",
+      "back": "What can I give that is totally unexpected?",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "sul-c5-009",
+      "front": "What are the five components of high-pressure decision making?",
+      "back": "Situational awareness, set a goal, risk vs reward, input from others, take action.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-017",
+      "front": "What six traits characterize mature team players?",
+      "back": "Thankful, humble, edifying, patient, skillful, and strong people skills.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-034",
+      "front": "What are the three constant fireground goals?",
+      "back": "Protect life, stabilize the incident, conserve property.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-044",
+      "front": "What are short-range goals?",
+      "back": "Goals completed within 30 days.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-045",
+      "front": "What are mid-range goals?",
+      "back": "Goals completed between 30 days and one year.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-048",
+      "front": "Goal-setting tip #1?",
+      "back": "Be decisive.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-049",
+      "front": "Goal-setting tip #2?",
+      "back": "Stay focused.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-050",
+      "front": "Goal-setting tip #3?",
+      "back": "Put it on paper.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-051",
+      "front": "Goal-setting tip #4?",
+      "back": "Plan as a team.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-052",
+      "front": "Goal-setting tip #5?",
+      "back": "Take action with specific intent.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-053",
+      "front": "Goal-setting tip #6?",
+      "back": "Be encouraging.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-054",
+      "front": "Goal-setting tip #7?",
+      "back": "Uphold integrity.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-055",
+      "front": "Goal-setting tip #8?",
+      "back": "Suspend reality.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-056",
+      "front": "Goal-setting tip #9?",
+      "back": "Reward your team.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-057",
+      "front": "Goal-setting tip #10?",
+      "back": "Repeat the process.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "sul-c5-063",
+      "front": "What are the 3 Cs of communication?",
+      "back": "Clear, Confident, Consistent.",
+      "tier": 1,
+      "chapter": 5
+    }
+  ]
+}

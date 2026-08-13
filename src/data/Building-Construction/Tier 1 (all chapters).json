@@ -1,0 +1,2647 @@
+{
+  "id": "bc-tier1",
+  "title": "Building Construction \u2014 Tier 1 Deck",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Tier 1 (all chapters)",
+  "cards": [
+    {
+      "id": "bc1-009",
+      "front": "When must standpipes be installed during construction according to the IFC?",
+      "back": "Before construction exceeds 40 feet (12 192 mm) in height.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-010",
+      "front": "What does the International Fire Code (IFC) require for stairways during construction?",
+      "back": "Stairways must extend within one floor of the highest point of construction, and if construction exceeds 40 feet (12 192 mm), secured decking or flooring must be provided.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-023",
+      "front": "What is the purpose of the International Code Council (ICC) code collection?",
+      "back": "To provide model codes (like the IBC, IRC, and IFC) that complement each other and work together to support building and fire safety.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-026",
+      "front": "What is Type I construction?",
+      "back": "Fire-resistive construction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-027",
+      "front": "What is Type II construction?",
+      "back": "Noncombustible or protected noncombustible construction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-029",
+      "front": "What is Type IV construction?",
+      "back": "Mass timber construction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-031",
+      "front": "Which construction type has the highest fire resistance?",
+      "back": "Type I construction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-032",
+      "front": "Which construction type has the lowest fire resistance?",
+      "back": "Type V construction.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-037",
+      "front": "What is occupancy classification based on, and what does occupancy affect?",
+      "back": "Occupancy classification is based on the primary use/purpose of the building. Occupancy and use affect the fuel load, which in turn influences fire behavior within the structure.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-042",
+      "front": "What is a primary hazard of energy-efficient building design?",
+      "back": "The tendency of its components to increase the combustibility of the overall building.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-048",
+      "front": "What are the three levels of exposure based on, and what are they?",
+      "back": "They are based on the fuel load and the flame spread rating of the wall and ceiling finishes of the burning building. The three levels are light, moderate, and severe.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-050",
+      "front": "What are the six steps of the Vision 20/20 CRR development approach?",
+      "back": "1. Identify risks\n2. Assess and prioritize risks\n3. Develop strategies and tactics to mitigate risks\n4. Prepare a CRR plan\n5. Implement a CRR plan\n6. Monitor, evaluate, and update",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-052",
+      "front": "What is a hazard?",
+      "back": "A condition, substance, or device that can directly cause injury, fatality, or property loss.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-058",
+      "front": "What is the purpose of Engineering in the \"Five E's\" of CRR?",
+      "back": "Changes to the physical environment to reduce the risk or hazard (e.g., installing and testing fire protection, detection, and suppression systems).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-060",
+      "front": "What is the purpose of Emergency Response in the \"Five E's\" of CRR?",
+      "back": "Using first-responder emergency response capabilities to mitigate risks and hazards (e.g., preplanning for occupant and firefighter safety).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-073",
+      "front": "What are the reasons for building structural failure during a fire?",
+      "back": "Unplanned loads and design flaws, heat-weakened structural members, loss of structural integrity, and failure of building components or systems.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-076",
+      "front": "What are the three primary fire suppression strategies used in structural fire incidents?",
+      "back": "Offensive attack\nTransitional attack\nDefensive attack",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-093",
+      "front": "What is fuel load?",
+      "back": "The total quantity of combustible material in a compartment, expressed in heat units of the equivalent weight in wood. Similar to Fire Load.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-099",
+      "front": "What is the International Building Code (IBC)?",
+      "back": "A model code published by the ICC dedicated to providing safety regulations for life safety, structural, and fire protection issues over the life of a building.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-100",
+      "front": "What is the International Fire Code (IFC)?",
+      "back": "A model code dedicated to fire prevention and public safety requirements adopted for city/county use.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-107",
+      "front": "What is a target hazard?",
+      "back": "A facility where there is a great potential likelihood of life or property loss in the event of a fire, terrorist attack, or natural disaster.",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-111",
+      "front": "How do the three classes of construction materials behave under fire conditions?",
+      "back": "Combustible \u2014 possess some initial fire resistance and act as a barrier, but are ultimately consumed. Noncombustible \u2014 may retain integrity at first but fail from the effects of heat. Fire-resistive \u2014 maintain structural integrity under fire conditions (though not necessarily under other conditions).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-114",
+      "front": "What are the three methods of heat transfer that spread fire between buildings?",
+      "back": "Conduction (direct contact), convection (movement of hot smoke and fire gases), and thermal radiation (electromagnetic waves through space).",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc1-115",
+      "front": "What are the common names for IBC/NFPA construction Types I\u2013V?",
+      "back": "Type I \u2013 Fire-Resistive\nType II \u2013 Noncombustible (or protected noncombustible)\nType III \u2013 Ordinary\nType IV \u2013 Mass Timber\nType V \u2013 Wood Frame",
+      "tier": 1,
+      "chapter": 1
+    },
+    {
+      "id": "bc2-001",
+      "front": "What are the five building construction types?",
+      "back": "Type I \u2014 Fire-Resistive\nType II \u2014 Noncombustible or Protected Noncombustible\nType III \u2014 Ordinary\nType IV \u2014 Mass Timber\nType V \u2014 Wood Frame",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-002",
+      "front": "What is the structural frame material in Type II construction?",
+      "back": "Noncombustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-003",
+      "front": "What are the bearing walls and floor/ceiling assemblies made of in Type II construction?",
+      "back": "Noncombustible materials.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-004",
+      "front": "What type of structural frame is used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-005",
+      "front": "What type of bearing walls are used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-006",
+      "front": "What type of floor/ceiling assemblies are used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-007",
+      "front": "What type of bearing walls are used in Type III ordinary construction?",
+      "back": "Exterior noncombustible walls and interior combustible walls.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-010",
+      "front": "What type of structural frame is used in Type IV mass timber construction?",
+      "back": "Combustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-011",
+      "front": "What type of bearing walls are used in Type IV mass timber construction?",
+      "back": "Combustible/mass timber.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-012",
+      "front": "What type of floor/ceiling assemblies are used in Type IV mass timber construction?",
+      "back": "Combustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-017",
+      "front": "Which construction type has the highest fire-resistance requirements?",
+      "back": "Type I construction.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-025",
+      "front": "In the Type I designation 4-4-2, what does each digit represent?",
+      "back": "4 = exterior bearing walls fire-resistance rating (hours)\n4 = structural frame / columns / girders fire-resistance rating (hours)\n2 = floor construction fire-resistance rating (hours)\n(The book gives Type I as either 4-4-2 or 3-3-2.)",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-026",
+      "front": "What is a hazard associated with dropped ceilings in older buildings?",
+      "back": "They may be installed without proper permits after occupancy and conceal combustible materials.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-032",
+      "front": "How do noncombustible and limited-combustible materials behave in Type I buildings?",
+      "back": "They do not support combustion / do not contribute to the combustible materials in the building.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-034",
+      "front": "What do the fire-resistive components in Type I construction do with heat from a fire?",
+      "back": "They collect heat from the fire and give off radiant heat.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-036",
+      "front": "How is steel protected in Type I construction?",
+      "back": "By using it in combination with a fire-resistive material.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-037",
+      "front": "What combustible materials may be permitted in Type I construction?",
+      "back": "Limited amounts of combustible materials, such as fire-retardant-treated wood (FRTW).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-038",
+      "front": "Where may fire-retardant-treated wood (FRTW) be allowed in Type I construction?",
+      "back": "In roofs or interior partitions.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-039",
+      "front": "What minimum fire-resistance rating is required for structural components in protected noncombustible (Type II) construction?",
+      "back": "A minimum one-hour fire-resistance rating.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-040",
+      "front": "How does Type II protected noncombustible construction compare to Type I fire-resistive construction?",
+      "back": "It provides a degree of structural fire protection similar to Type I, but with a lower requirement for fire resistance.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-041",
+      "front": "What is a major hazard of unprotected noncombustible construction?",
+      "back": "Structural components have no fire resistance.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-044",
+      "front": "What roof-construction exception may building codes allow in Type II noncombustible construction?",
+      "back": "Codes may omit the fire-resistive rating for the roof construction when the roof is located more than 20 feet (6.1 m) above the floor.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-045",
+      "front": "Why can Type II noncombustible buildings be dangerous to firefighters during a fire?",
+      "back": "Because they may appear similar to Type I fire-resistive buildings even though they have lower fire resistance.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-046",
+      "front": "How can a high fuel load affect the roof construction in a Type II noncombustible building?",
+      "back": "The roof construction can fail if a fire breaks out when the building contains a higher fuel load.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-049",
+      "front": "What are the two subclassifications of Type III construction?",
+      "back": "Protected and unprotected.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-050",
+      "front": "What does the IBC call protected Type III construction?",
+      "back": "Type III-A construction.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-051",
+      "front": "What does the IBC call unprotected Type III construction?",
+      "back": "Type III-B construction.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-052",
+      "front": "What does the NFPA call protected Type III construction?",
+      "back": "Type III (211).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-053",
+      "front": "What does the NFPA call unprotected Type III construction?",
+      "back": "Type III (200).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-055",
+      "front": "What combustible material may the IBC permit in Type III construction exterior wall assemblies?",
+      "back": "Fire-retardant-treated wood framing and sheathing.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-056",
+      "front": "What fire-resistance rating must fire-retardant-treated wood framing and sheathing have to comply in Type III exterior wall assemblies?",
+      "back": "A two-hour fire-resistance rating or less.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-060",
+      "front": "What are common collapse hazards in legacy Type III construction?",
+      "back": "Fire cuts in beams and girders supporting floors and ceilings\nUnsupported ornamental parapet walls",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-061",
+      "front": "What is another name for Type IV construction?",
+      "back": "Mass timber or heavy timber (HT) construction.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-062",
+      "front": "What size lumber characterizes Type IV mass timber construction?",
+      "back": "Large-dimension timber greater than 4 inches (100 mm) on all sides.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-063",
+      "front": "What materials are exterior walls made of in Type IV construction?",
+      "back": "Noncombustible materials.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-064",
+      "front": "What type of wood framing is permitted within interior wall assemblies in Type IV construction?",
+      "back": "Fire-retardant-treated wood framing.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-067",
+      "front": "Why are Type IV structures considered stable and resistant to collapse during fire conditions?",
+      "back": "Because the heavy timber structural elements have an insulating effect \u2014 the timbers' char slows/reduces heat penetration to the inside of the beam.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-068",
+      "front": "What is glulam lumber?",
+      "back": "A structural member created by gluing together large-dimension lumber into a glued laminated (glulam) beam.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-070",
+      "front": "What Type IV construction subclassifications has the IBC added?",
+      "back": "Type IV-A\nType IV-B\nType IV-C\nType IV-HT",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-071",
+      "front": "What are the Type IV construction subclassifications based on?",
+      "back": "The required fire-resistance rating and the size of the timber elements, including cross-laminated timber.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-074",
+      "front": "What provides fire resistance to noncombustible coverings in Type V construction?",
+      "back": "Gypsum board or other fire-resistive materials.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-075",
+      "front": "What is the primary structural support method in Type V construction?",
+      "back": "Using a wood frame.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-085",
+      "front": "What do NFPA 101 and NFPA 5000 require for openings in a fire wall?",
+      "back": "Protective assemblies, such as doors and windows, able to withstand fire conditions under a standardized fire test.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-086",
+      "front": "What is the purpose of fire tests such as NFPA 252 and NFPA 257?",
+      "back": "To determine a fire protection rating.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-090",
+      "front": "What are the only standardized fire test methods universally accepted by building codes?",
+      "back": "ASTM E119, Standard Test Methods for Fire Tests of Building Construction and Materials, and ANSI/UL 263.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-092",
+      "front": "What is the purpose of a calorimeter in fire resistance testing?",
+      "back": "To measure the heat during a fire resistance rating test in a controlled lab.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-095",
+      "front": "What is the purpose of the ASTM E119 test?",
+      "back": "To quantify the performance of building materials under controlled conditions of heat and flame.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-096",
+      "front": "What does ASTM E119 provide relative to fire resistance ratings, and what is its limitation?",
+      "back": "It provides a relative comparison between fire-resistant products and assemblies, but it cannot incorporate all factors that may be present under actual fire conditions.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-098",
+      "front": "What is the primary means used to determine a fire resistance rating in ASTM E119?",
+      "back": "Subjecting the component to the heat of a fire.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-099",
+      "front": "What is the first protocol involved in ASTM E119 testing?",
+      "back": "Exposing a test specimen to a calibrated standard fire.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-102",
+      "front": "What is the ASTM E119 fire load based solely on?",
+      "back": "Wood and paper products.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-103",
+      "front": "What has remained unchanged in ASTM E119 testing?",
+      "back": "The fire load based on wood and paper products.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-105",
+      "front": "What is the acceptance criteria at the end of the first ASTM E119 protocol?",
+      "back": "Heat and smoke must not penetrate through or past the assembly.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-106",
+      "front": "When is an ASTM E119 fire test considered a failure?",
+      "back": "If either of the specified failure conditions occurs.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-108",
+      "front": "How far from the surface is the dry cotton pad placed during ASTM E119 testing?",
+      "back": "1 inch (25 mm).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-110",
+      "front": "What temperature increase on the unexposed surface causes failure in ASTM E119 testing?",
+      "back": "More than 250\u00b0F (121\u00b0C).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-114",
+      "front": "What nozzle pressure is used during the ASTM E119 hose stream test?",
+      "back": "30 psi (207 kPa).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-115",
+      "front": "How far from the specimen is the hose stream nozzle positioned during ASTM E119 testing?",
+      "back": "20 ft (6 m).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-118",
+      "front": "What is an occupancy classification?",
+      "back": "The primary purpose of a building or portion of a building.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-129",
+      "front": "What type of construction is most commonly associated with educational occupancies?",
+      "back": "Noncombustible construction, Type II.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-131",
+      "front": "What types of construction are most commonly associated with business occupancies?",
+      "back": "Noncombustible Type II and Ordinary Type III.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-133",
+      "front": "What types of construction are most commonly associated with industrial occupancies?",
+      "back": "Fire-Resistive Type I and Noncombustible Type II.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-154",
+      "front": "What is fuel load?",
+      "back": "The total quantity of combustible material in a compartment.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-158",
+      "front": "What is fire load?",
+      "back": "The maximum amount of heat that can be released if the fuel is consumed.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-165",
+      "front": "What is the most commonly used test for determining combustibility?",
+      "back": "ASTM E136, Standard Test Method for Behavior of Materials in a Vertical Tube Furnace at 750\u00b0C.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-166",
+      "front": "At what temperature is the ASTM E136 combustibility test conducted?",
+      "back": "750\u00b0C.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-175",
+      "front": "What does the interdependency between fuel load and fire load mean?",
+      "back": "That a higher fuel load yields a higher fire load.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-180",
+      "front": "What are the five major types of building construction?",
+      "back": "Type I Fire-Resistive, Type II Noncombustible, Type III Ordinary, Type IV Heavy Timber, and Type V Wood-Frame.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-181",
+      "front": "What are the differences between Type I and Type II construction?",
+      "back": "Type I construction has fire-resistance-rated structural elements, while Type II construction uses noncombustible materials with little or no fire-resistance protection.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-182",
+      "front": "What are characteristics of Type III construction?",
+      "back": "Exterior walls are noncombustible while interior structural members may be combustible.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-183",
+      "front": "What characterizes Type IV construction?",
+      "back": "Heavy timber structural members (greater than 4 in. / 100 mm on all sides) and limited concealed spaces.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-184",
+      "front": "Which building construction type permits all major structural components to be combustible?",
+      "back": "Type V construction.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-186",
+      "front": "How does the ASTM E119 test determine fire resistance?",
+      "back": "By exposing a specimen to a standardized fire and evaluating its ability to prevent heat, smoke, flame, and water penetration.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-188",
+      "front": "What are the International Building Code (IBC) occupancy classifications?",
+      "back": "Assembly (A), Business (B), Educational (E), Factory and Industrial (F), High Hazard (H), Institutional (I), Mercantile (M), Residential (R), Storage (S), and Utility and Miscellaneous (U).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-189",
+      "front": "What are the 12 major NFPA occupancy classifications?",
+      "back": "Ambulatory health care, Assembly, Business, Day care, Detention and correctional, Educational, Health care, Industrial, Mercantile, Residential, Residential board and care, and Storage.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-196",
+      "front": "What is a fire resistance rating?",
+      "back": "A rating assigned to a material or assembly after standardized testing indicating the amount of time it will resist a typical fire as measured on a standard time-temperature curve.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-198",
+      "front": "What is a fire stop?",
+      "back": "Solid materials used to prevent or limit the vertical and horizontal spread of fire and products of combustion.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-206",
+      "front": "What is a noncombustible material?",
+      "back": "A material incapable of supporting combustion under normal circumstances.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-208",
+      "front": "What are the two example fire-resistance designations the book gives for Type I construction?",
+      "back": "Type I can be either 4-4-2 or 3-3-2 (exterior bearing walls \u2013 structural frame \u2013 floor construction, in hours).",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-209",
+      "front": "Under the IBC/NFPA, how is a two-story (educational) school classified?",
+      "back": "Type I-A in the IBC, or Type I (442) in the NFPA standards.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-210",
+      "front": "Under the IBC/NFPA, how is a 15-story apartment building classified?",
+      "back": "Type I-A in the IBC, or Type I (442) in the NFPA standards.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-211",
+      "front": "Under the IBC/NFPA, how is an 11-story-or-lower apartment building classified?",
+      "back": "Type I-B in the IBC, or Type I (332) in the NFPA standards.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-214",
+      "front": "What is fire load (glossary definition) and its units?",
+      "back": "The total energy content of the fuel (combustible material) in a compartment, expressed in megajoules (MJ). Similar to fuel load or heat of combustion.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-215",
+      "front": "What is fuel load (glossary definition) and its units?",
+      "back": "The total quantity of fuel (combustible material) in a compartment \u2014 including structural elements, furnishings, and trim \u2014 expressed in heat units of the equivalent weight in wood. Similar to fire load.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-216",
+      "front": "What is the primary fire hazard associated with Type IV (mass timber) construction?",
+      "back": "The relatively large amount of fuel in the structural supports; the interior may also have traces of oils and residues from previous industrial use.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-217",
+      "front": "What is the fundamental problem with Type V construction regarding fire spread?",
+      "back": "The presence of extensive concealed voids, which provide avenues for fire to extend within a building; combined with its inherent combustibility, a Type V building can become fully involved and destroyed.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc2-220",
+      "front": "What are the material properties that fire resistance depends on?",
+      "back": "Combustibility, chemical composition, dimension, thermal conductivity, and density.",
+      "tier": 1,
+      "chapter": 2
+    },
+    {
+      "id": "bc3-018",
+      "front": "How much does water weigh?",
+      "back": "62.4 pounds per cubic foot (1 g/cm\u00b3), or 8.33 lbs per gallon (1 kg/L).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-019",
+      "front": "What is the impact force of a stream discharging 250 gallons per minute (946 L/min)?",
+      "back": "2,082 pounds of water per minute (944.3 kg/min).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-020",
+      "front": "What is a dead load?",
+      "back": "A load that is fixed in location and quantifiable.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-021",
+      "front": "What is an example of a dead load?",
+      "back": "A building's permanent structural elements.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-025",
+      "front": "What is a live load?",
+      "back": "A load that is not fixed or permanent.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-032",
+      "front": "What is ponding?",
+      "back": "Water accumulation that can occur on large flat roofs that are not uniformly level.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-044",
+      "front": "What is the most common base isolation method?",
+      "back": "A shear system that places elastomeric bearings in a layer between the building and the foundation.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-046",
+      "front": "What is the sliding system method of base isolation?",
+      "back": "A system that uses special plates that slide on each other to isolate the building from horizontal shear force.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-051",
+      "front": "What is soil liquefaction?",
+      "back": "A condition in which relatively loose saturated sandy soil tries to quickly consolidate due to seismic vibrations, reducing the soil's ability to support a structure.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-058",
+      "front": "What is a simply supported beam?",
+      "back": "A beam supported beneath both ends and free to rotate.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-059",
+      "front": "What is a restrained beam?",
+      "back": "A beam rigidly supported at each end.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-061",
+      "front": "What is a cantilever beam?",
+      "back": "A beam supported at one end that must be able to resist a vertical load, in addition to resisting flexural or bending stresses.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-063",
+      "front": "What is an overhanging beam?",
+      "back": "A beam similar to a cantilever beam but with additional support.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-064",
+      "front": "What is a continuous beam?",
+      "back": "A beam that may span several supports.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-070",
+      "front": "What is an arch in structural design?",
+      "back": "A curved structural member with primarily interior compressive stresses.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-077",
+      "front": "What does the lack of redundancy in trusses mean?",
+      "back": "There is no alternative load path in most cases, so a structural failure of the entire truss can occur when a single member fails.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-082",
+      "front": "What are the two common types of surface systems?",
+      "back": "Membrane structures and shell structures.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-086",
+      "front": "What is one design advantage of membrane structures over traditional construction?",
+      "back": "Fabrics weigh less than other roof systems \u2014 about 2 pounds per square foot (0.1 kPa).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-092",
+      "front": "What are the classifications of stresses?",
+      "back": "Tensile, compressive, shear, flexure, and torsional stresses.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-104",
+      "front": "What is bending moment?",
+      "back": "A reaction within a structural component that opposes a vertical load; when the bending moment is exceeded, the component fails.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-106",
+      "front": "What is a bowstring truss?",
+      "back": "A lightweight truss design noted by the bow shape or curve of the top chord.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-108",
+      "front": "What is a chord in a truss?",
+      "back": "The top or bottom longitudinal member of a truss (main members, as distinguished from diagonals).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-109",
+      "front": "What is a concentrated load?",
+      "back": "A load applied at one point or over a small area.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-112",
+      "front": "What is a distributed load?",
+      "back": "A load applied evenly over a large area.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-116",
+      "front": "What is factor of safety?",
+      "back": "The ratio of the failure point of a material to the maximum design stress.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-117",
+      "front": "What is a failure point?",
+      "back": "The point at which material ceases to perform satisfactorily.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-126",
+      "front": "What is post and beam construction?",
+      "back": "Construction using vertical supports (posts) to support horizontal members (beams), associated with heavy beams and columns.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-128",
+      "front": "What is a rigid frame?",
+      "back": "A load-bearing system constructed with a skeletal frame and reinforcement between beam and column.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-130",
+      "front": "What is seismic load?",
+      "back": "Application of forces caused by earthquakes.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-131",
+      "front": "What is a shell structure?",
+      "back": "A rigid, three-dimensional structure with an outer \"skin\" thickness small compared to its other dimensions.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-133",
+      "front": "What is a static load?",
+      "back": "A steady, motionless, constant, or gradually applied load.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-136",
+      "front": "What is a torsional load?",
+      "back": "A load applied off-center from the cross-section of a structural component, creating a twisting effect.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-137",
+      "front": "What is a transient load?",
+      "back": "A structural load that exerts force temporarily, such as rain or snow accumulation.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-138",
+      "front": "What is a transverse load?",
+      "back": "A structural load exerting force perpendicular to structural members.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-139",
+      "front": "What static load does water at a depth of 3 inches (75 mm) add?",
+      "back": "15.6 pounds per square foot (1 kPa).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-141",
+      "front": "What is an eccentric load?",
+      "back": "A load applied at some distance from the center of gravity of a member, producing a stress that varies at different points in the member.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-142",
+      "front": "What is flexural stress?",
+      "back": "A combination of tension on one side of a member and compression on the other side, causing the material to bend.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-143",
+      "front": "What is torsional stress?",
+      "back": "A form of stress that occurs from twisting.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-144",
+      "front": "Per the IBC, how far apart should steel studs be placed?",
+      "back": "12 to 24 inches (300 to 610 mm) apart.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-145",
+      "front": "What are common steel stud wall dimensions?",
+      "back": "2 x 4-inch (50 x 100 mm) or 2 x 6-inch (50 x 152 mm) studs.",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-146",
+      "front": "What size are posts in post and beam construction when supporting roofs?",
+      "back": "6 x 8 inches (150 x 200 mm).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-147",
+      "front": "What are typical truss spans versus modern truss spans?",
+      "back": "Typical trusses span 22 to 70 feet (7 to 21 m); modern construction spans may exceed 100 feet (30 m).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "bc3-153",
+      "front": "What is a web in a beam or truss?",
+      "back": "(1) The wide vertical part of a beam between the flanges at the top and bottom; (2) the secondary member of a truss contained between the chords (also known as diagonals).",
+      "tier": 1,
+      "chapter": 3
+    },
+    {
+      "id": "building-construction-chapter-4-card-47",
+      "front": "What are the two main elevator types classified by power source?",
+      "back": "Hydraulic elevators and traction elevators.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-60",
+      "front": "What are the two examples of newer hydraulic elevators?",
+      "back": "Hole-less hydraulic elevators and telescopic hole-less hydraulic elevators.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-83",
+      "front": "What is the practical height limitation of geared elevators?",
+      "back": "250 feet (76.2 m).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-110",
+      "front": "What are electrical shunt trips?",
+      "back": "Breakers that de-energize electrical components serving the elevator before a sprinkler activates in the elevator hoistway or machine room.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-135",
+      "front": "What standard contains procedures for evacuating passengers from stalled elevator cars?",
+      "back": "ASME Standard A17.4, Guide for Emergency Personnel.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-139",
+      "front": "According to the International Fire Code (IFC), what can trigger Phase I elevator operation?",
+      "back": "Activation of automatic smoke detectors, activation of automatic sprinkler waterflow alarms, or activation of a manual keyed switch in the terminal floor lobby.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-140",
+      "front": "What is the purpose of Phase I elevator operation?",
+      "back": "To prevent civilians from being carried to the fire floor.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-166",
+      "front": "What standard contains requirements affecting horizontal and vertical HVAC ducts that penetrate a fire-rated assembly or smoke barrier?",
+      "back": "NFPA 90A, Standard for the Installation of Air-Conditioning and Ventilating Systems.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-169",
+      "front": "What does NFPA 90A require for buildings fewer than four stories?",
+      "back": "A one-hour fire-rated shaft enclosure.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-170",
+      "front": "What does NFPA 90A require for buildings four stories or higher?",
+      "back": "A two-hour fire-rated shaft enclosure.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-215",
+      "front": "What are the two main types of fire suppression systems?",
+      "back": "Water-based suppression and special agent systems.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-219",
+      "front": "What NFPA standard governs sprinkler installation rules?",
+      "back": "NFPA 13, Standard for the Installation of Sprinkler Systems.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-221",
+      "front": "What are the four basic types of automatic sprinkler systems?",
+      "back": "Wet-pipe, dry-pipe, deluge, and preaction sprinkler systems.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-222",
+      "front": "What is a wet-pipe sprinkler system?",
+      "back": "A system continually charged with water under pressure.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-224",
+      "front": "What is a dry-pipe sprinkler system?",
+      "back": "A system continually charged with compressed air.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-227",
+      "front": "What is a deluge sprinkler system?",
+      "back": "A system consisting of open sprinklers attached to unpressurized dry pipes.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-230",
+      "front": "What is a preaction sprinkler system?",
+      "back": "A system similar to a dry system but continually charged with air that may or may not be under pressure.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-237",
+      "front": "What are the types of elevator emergency exits?",
+      "back": "Top emergency exits and side emergency exits (plus hatches used in blind hoistways).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-239",
+      "front": "What are the main system components of an HVAC system?",
+      "back": "Fans, ducts, dampers, vents, filters, and air handling equipment.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-241",
+      "front": "What are the two ways that photovoltaic systems can be set up?",
+      "back": "Grid-tied systems and off-grid (stand-alone) systems.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-246",
+      "front": "What is an area of refuge?",
+      "back": "A place protected from fire in the normal means of egress where persons unable to use stairs can temporarily wait for instructions or assistance during evacuation.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-251",
+      "front": "What is a fire damper?",
+      "back": "A device that automatically restricts airflow through part of an air-handling system.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-258",
+      "front": "What is a shear wall?",
+      "back": "Wall panels braced against lateral loads that may be load bearing or non-load bearing.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-267",
+      "front": "What is the minimum width of the run usually required for curved stairs?",
+      "back": "10 inches (250 mm).",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-271",
+      "front": "What is the typical slope of a ship\u2019s stairs or ladder?",
+      "back": "50 to 70 degrees.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-4-card-295",
+      "front": "What are the three basic building systems components of moving stairways (escalators)?",
+      "back": "Each step rides a track, the steps are linked by a step chain that moves around the escalator frame, and continuous handrails move at the same speed as the steps.",
+      "tier": 1,
+      "chapter": 4
+    },
+    {
+      "id": "building-construction-chapter-5-card-4",
+      "front": "What is an example of a fire wall that is not readily identifiable from the exterior?",
+      "back": "A two-hour fire wall constructed of materials other than masonry.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-11",
+      "front": "What does the International Building Code (IBC) permit regarding combustible structural members and masonry or concrete fire walls?",
+      "back": "Combustible structural members may be framed into a masonry or concrete fire wall from opposite sides if there is a four-inch (102 mm) separation between the ends of the structural members.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-17",
+      "front": "What determines the material chosen for a fire partition?",
+      "back": "The required fire resistance and the building\u2019s construction type.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-24",
+      "front": "Do some curtain wall assemblies have fire resistance?",
+      "back": "No, some are noncombustible but have no fire resistance.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-88",
+      "front": "What is the maximum glass area allowed for fire doors with ratings of 1 to 3 hours?",
+      "back": "100 square inches (64 500 mm\u00b2) per door.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-96",
+      "front": "What is the main criterion for the acceptability of fire doors in NFPA 252 testing?",
+      "back": "The fire door must remain securely in its frame during the flame test.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-97",
+      "front": "What may occur and still be considered acceptable during NFPA 252 fire door testing?",
+      "back": "Some warping, intermittent passage of flames after the first 30 minutes, unregulated surface temperature on the unexposed side, and metal doors glowing red from heat.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-98",
+      "front": "After how much time may intermittent passage of flames occur during NFPA 252 testing and still be acceptable?",
+      "back": "After the first 30 minutes of the test.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-105",
+      "front": "According to what standard are horizontal fire door assemblies tested?",
+      "back": "NFPA 288, Standard Methods of Fire Tests of Horizontal Fire Door Assemblies Installed in Horizontal Fire Resistance-Rated Assemblies.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-106",
+      "front": "What is flame spread?",
+      "back": "The rate and distance of flame travel over a surface in a specified time.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-107",
+      "front": "How is flame spread rating measured?",
+      "back": "As part of the Steiner Tunnel test.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-109",
+      "front": "Where is the Flame Spread Index referenced?",
+      "back": "In NFPA 101, Life Safety Code, and Section 803.1 of the IBC.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-110",
+      "front": "What thickness of surface treatments do building codes usually exclude from reference?",
+      "back": "Surface treatments that are 1/28 inch (1 mm) or less thick.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-120",
+      "front": "What is the difference between freestanding walls and tied walls?",
+      "back": "Freestanding walls remain structurally independent during collapse, while tied walls are connected to structural components for support.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-132",
+      "front": "What is a fire partition?",
+      "back": "A fire barrier that extends from one floor to the bottom of the floor above or the underside of a fire-rated ceiling assembly.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-138",
+      "front": "What is smoke developed rating?",
+      "back": "The measure of the relative visual obscurity created during testing by a known material.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-139",
+      "front": "What is a curtain wall?",
+      "back": "A non-load-bearing exterior wall attached to the outside of a building with a rigid steel frame, usually intended to provide a certain appearance.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-143",
+      "front": "What is a parapet wall?",
+      "back": "A vertical extension of an exterior wall above the roofline.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-144",
+      "front": "What is a rated assembly?",
+      "back": "Assemblies of building components required by code to have a minimum fire resistance rating from an independent testing agency.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-145",
+      "front": "What is a tied wall?",
+      "back": "A fire wall connected to a line of columns or steel structural supports with the same degree of fire resistance.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-148",
+      "front": "How does an interior finish attached to studs with air space behind it behave compared to one attached directly to a noncombustible material?",
+      "back": "A thin finish (1/4 inch [6.5 mm] or less) attached to studs with air space behind it propagates flame quicker than the same material attached directly to a noncombustible material like gypsum board.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-152",
+      "front": "What are the dimensions of the Steiner Tunnel test furnace?",
+      "back": "A horizontal test furnace 25 feet (7.5 m) long, 17 1/2 inches (440 mm) wide, and 12 inches (300 mm) high.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-154",
+      "front": "How is material judged in the NFPA 286 room corner test?",
+      "back": "As either satisfactory or unsatisfactory depending on the extent of fire growth in the test room upon exposure to two differently sized gas flames, rather than by a numerical flame spread rating.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-158",
+      "front": "What is a smoke developed rating?",
+      "back": "A measure of one component's tested performance against a set standard or criteria, not against similar components or assemblies.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-5-card-159",
+      "front": "What is the Flame Spread Index?",
+      "back": "A numerical rating assigned to a material based on the speed and extent to which flame travels over its surface.",
+      "tier": 1,
+      "chapter": 5
+    },
+    {
+      "id": "building-construction-chapter-6-card-19",
+      "front": "What is the typical diameter range for caissons?",
+      "back": "Approximately 24 inches (610 mm) or greater.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-21",
+      "front": "What is the typical diameter range for mini-piles or micro-piles?",
+      "back": "Approximately 8\u201318 inches (203\u2013457 mm).",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-30",
+      "front": "What is settlement of foundations?",
+      "back": "The sinking or shifting of a building as it settles into the ground.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-31",
+      "front": "What are the two common categories of settlement?",
+      "back": "Uniform settlement and differential settlement.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-35",
+      "front": "What is a major cause of differential settlement?",
+      "back": "Soils of differing composition.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-49",
+      "front": "What is a column footing?",
+      "back": "A square pad of concrete that supports a column.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-52",
+      "front": "What is a frost line?",
+      "back": "The common depth at which ground water in soil will freeze.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-53",
+      "front": "What is heaving?",
+      "back": "Upward deformation of a building\u2019s structural elements.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-57",
+      "front": "What is a mat slab foundation?",
+      "back": "A thick slab beneath the entire area of a building that is thicker and more reinforced than a simple slab-on-grade foundation.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-59",
+      "front": "What is a footing?",
+      "back": "The part of a building in contact with the bearing soil.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-63",
+      "front": "What is settlement?",
+      "back": "Downward deformation of a building\u2019s structural elements.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-67",
+      "front": "What is a wall footing?",
+      "back": "A type of shallow foundation with a wide, thick area used to distribute the weight of a wall onto the bearing soil.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-68",
+      "front": "What is the water table?",
+      "back": "The highest level of ground water saturation of subsurface materials.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-73",
+      "front": "What is a wall footing?",
+      "back": "A continuous strip of concrete that supports a bearing wall, extending the full length of the wall and wider than the wall to distribute the load to the soil.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-74",
+      "front": "What is a mat slab foundation?",
+      "back": "A thick, heavily reinforced slab beneath the entire area of a building, several feet thick.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-76",
+      "front": "What are the four types of piles and piers shown in the text?",
+      "back": "Friction pile, end contact pile, socketed pier, and belled pier.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-77",
+      "front": "What is a pile cap?",
+      "back": "A concrete footing that connects a group of two or more piles at one column location, spreading the load between the piles and connecting them for stability.",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-6-card-80",
+      "front": "What are the three ways a building can shift during settlement?",
+      "back": "Settling (downward movement), heaving (upward movement), and lateral displacement (outward movement).",
+      "tier": 1,
+      "chapter": 6
+    },
+    {
+      "id": "building-construction-chapter-7-card-6",
+      "front": "What lengths is dimensional lumber typically available in?",
+      "back": "Lengths from 8 to 24 feet (2.5 to 7 m) in 2-foot (600 mm) increments.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-23",
+      "front": "What is I-joist failure directly linked to?",
+      "back": "Failure of the web or some fire-resistant coating system.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-42",
+      "front": "What is a structural insulated panel (SIP)?",
+      "back": "A composite panel consisting of outer wood panels with a plastic foam core between them.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-47",
+      "front": "How can SIPs increase energy efficiency?",
+      "back": "The inner core can provide up to 1 foot (300 mm) thick insulation capability, or R-values.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-70",
+      "front": "What type of construction are small wood frame buildings without interior finishes typically classified as?",
+      "back": "Type V-B construction.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-71",
+      "front": "What may a wood frame building with interior finish and ceilings be classified as?",
+      "back": "Type V-A construction.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-76",
+      "front": "What is the ignition source for wood?",
+      "back": "A source of sufficient intensity, such as a flame, hot enough to raise the wood's temperature to the point where pyrolysis begins.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-77",
+      "front": "At what temperature does pyrolysis begin in wood?",
+      "back": "Approximately 392\u00b0F (200\u00b0C).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-78",
+      "front": "What is pyrolysis?",
+      "back": "The thermal decomposition of a material.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-86",
+      "front": "In what types of construction do building codes permit fire-retardant-treated wood for certain applications?",
+      "back": "Type I and Type II construction.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-87",
+      "front": "When is fire-retardant-treated wood permitted in non-load-bearing partitions where the required fire resistance is two hours or less?",
+      "back": "In Type III structures.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-88",
+      "front": "What does the IBC allow fire-retardant-treated wood to be used for in Type III structures?",
+      "back": "Sheathing and framing within exterior wall assemblies of a 2-hour rating or less.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-91",
+      "front": "What are the two main methods of fire-retardant treatment for wood?",
+      "back": "Surface coating and pressure impregnation.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-98",
+      "front": "What is a limitation regarding approved usage compliance of fire-retardant-treated wood?",
+      "back": "Compliance cannot be proven after application.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-105",
+      "front": "What is an example of ignition-resistant construction required by the IWUIC?",
+      "back": "Fire-resistive roof coverings that protect against flaming embers.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-106",
+      "front": "What has been tested with the standard ASTM E119 fire resistance test?",
+      "back": "The fire resistance of mass timber columns and beams.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-107",
+      "front": "What are the two most common wood framing systems?",
+      "back": "Lightweight wood framing and mass timber framing.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-123",
+      "front": "What size members do mass timber trusses use?",
+      "back": "Members up to 8 or 10 inches (200 to 250 mm).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-142",
+      "front": "What is cross-laminated timber (CLT)?",
+      "back": "A prefabricated solid engineered panel made from layers of kiln-dried boards stacked in alternating directions and bonded with structural adhesives.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-147",
+      "front": "What is a gusset plate?",
+      "back": "A metal or wooden plate used to connect and strengthen joints of two or more separate components.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-153",
+      "front": "What is oriented strand board (OSB)?",
+      "back": "A wooden structural panel formed by gluing and compressing wood strands together under pressure.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-160",
+      "front": "What is structural insulated panel (SIP)?",
+      "back": "A composite panel used in structural applications made of plastic foam between two outer wood panels.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-164",
+      "front": "By how many degrees is the wood grain direction alternated between laminations in cross-laminated timber (CLT)?",
+      "back": "90 degrees between laminations.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-165",
+      "front": "What thickness range do individual laminations have in cross-laminated timber (CLT), and what maximum panel thickness can CLT reach?",
+      "back": "Laminations range from 5/8 to 2 inches (16 to 51 mm); panel thicknesses can reach up to 20 inches (508 mm).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-172",
+      "front": "At what interval must brick or stone veneer be tied to the wood frame wall?",
+      "back": "At intervals of 16 inches (400 mm).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-176",
+      "front": "What are the minimum dimensions for internal support columns and beams (except roof beams) in mass timber (Type IV) framing?",
+      "back": "Internal support columns are not less than 8 x 8 inches (200 x 200 mm), and beams (except roof beams) are not less than 6 x 10 inches (150 x 250 mm).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-179",
+      "front": "What is the most common connector style used when mass timber members are steel gusset plates?",
+      "back": "Steel gusset plates with through-bolts.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-180",
+      "front": "What is post and beam framing?",
+      "back": "A form of wood-frame construction using columns (posts) and beams with dimensions smaller than mass timber framing but greater than lightweight wood frame construction, spaced according to the loads they support.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-184",
+      "front": "What is a glue-laminated (glulam) beam?",
+      "back": "A wooden structural member composed of many relatively short pieces of lumber glued and laminated together under pressure to form a long, extremely strong beam.",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-7-card-190",
+      "front": "What common depths and lengths are available for wood I-joists?",
+      "back": "Common depths range from 9\u00bd to 16 inches (241.3 to 406.4 mm) or more, with lengths such as 48 feet (14.6 m) and 60 feet (18.2 m).",
+      "tier": 1,
+      "chapter": 7
+    },
+    {
+      "id": "building-construction-chapter-8-card-6",
+      "front": "What compressive strengths are common for mortar in basic masonry wall types?",
+      "back": "Approximately 75 psi (525 kPa) to 2,500 psi (17,500 kPa).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-15",
+      "front": "What is the modern equivalent of a cinder block?",
+      "back": "A concrete masonry unit (CMU).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-18",
+      "front": "What is the most commonly used CMU?",
+      "back": "The hollow concrete block.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-19",
+      "front": "What are the nominal dimensions of a standard CMU in the United States?",
+      "back": "8 \u00d7 8 \u00d7 16 inches (203 \u00d7 203 \u00d7 406 mm).",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-25",
+      "front": "Can a building with masonry exterior walls always be assumed to be Type III construction?",
+      "back": "No. Masonry construction can be found in any construction type.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-55",
+      "front": "What is a corbel?",
+      "back": "A bracket or ledge made of stone, wood, brick, or other material projecting from a wall or column to support a beam, cornice, or arch.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-56",
+      "front": "What is a lintel?",
+      "back": "A beam over an opening in a masonry wall that supports the weight of the masonry immediately above it.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-59",
+      "front": "What is a parapet?",
+      "back": "The portion of the exterior walls of a building that extends above the roof; also, any required fire wall that continues through the roof or surrounds roof openings such as light or ventilation shafts.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-85",
+      "front": "What is flexural strength?",
+      "back": "The measurement of a material's ability to bend while resisting deformation under a load.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-87",
+      "front": "What is a cornice?",
+      "back": "A concealed space near the eave of a building, usually overhanging the area adjacent to exterior walls.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-94",
+      "front": "What is spalling?",
+      "back": "Expansion of excess moisture within masonry materials due to heat or fire, resulting in surface deterioration and loss of material.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-101",
+      "front": "What is a beam pocket?",
+      "back": "An indentation several inches deep in a masonry wall into which a wood joist or beam simply rests to provide an adequate bearing surface; a metal strap may tie the beam to the masonry.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-102",
+      "front": "What is a fire cut?",
+      "back": "The end of a joist or beam cut at a slight angle so the beam can fall away freely in the case of structural collapse without acting as a lever to push against the masonry; however, it does not completely preclude collapse of a masonry wall.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-109",
+      "front": "What are the steps used to stabilize a masonry wall that bulges or leans outward using tie rods?",
+      "back": "Extend a series of steel tie rods inside the building through the masonry walls parallel to the joists, secure the rods in place outside the wall with bearing plates or structural washers, and adjust the tie rod tension with the turnbuckle.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-8-card-113",
+      "front": "Besides Type III, what construction types can a building with masonry exterior walls be?",
+      "back": "It can also be Type I (fire-resistive) or Type II (noncombustible or protected noncombustible); masonry construction can be found in any construction type.",
+      "tier": 1,
+      "chapter": 8
+    },
+    {
+      "id": "building-construction-chapter-9-card-26",
+      "front": "How much can an unrestrained steel beam measuring 20 feet (6 m) long expand during a fire?",
+      "back": "Approximately 1.4 inches (35 mm).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-28",
+      "front": "What is the approximate density of steel?",
+      "back": "490 pounds per cubic foot (7,850 kg/m\u00b3).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-31",
+      "front": "At approximately what temperature does A36 steel retain only 40% of its load-bearing (yield) capacity?",
+      "back": "1100\u00b0F (600\u00b0C).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-32",
+      "front": "At approximately what temperature does A36 steel retain only 20% of its load-bearing capacity?",
+      "back": "1300\u00b0F (700\u00b0C).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-34",
+      "front": "How and at what temperature does A36 steel begin to lose strength?",
+      "back": "Gradually (not suddenly), beginning at approximately 570\u00b0F (300\u00b0C).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-36",
+      "front": "What is the theoretical minimum temperature at which a steel beam may fail?",
+      "back": "Approximately 1,100\u00b0F (600\u00b0C).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-45",
+      "front": "What are the two common types of gypsum board used for fire protection?",
+      "back": "Regular gypsum board and Type X gypsum board.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-65",
+      "front": "What is a steel truss?",
+      "back": "A structural member that can carry loads across greater spans more economically than individual members.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-69",
+      "front": "What is a joist girder?",
+      "back": "A heavy steel truss used in place of steel beams as part of the primary structural frame.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-70",
+      "front": "What is an open web joist?",
+      "back": "A mass-produced steel truss available in depths up to 6 feet (2 m) and spans up to 144 feet (45 m).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-71",
+      "front": "What are the top and bottom chords of an open web joist commonly made from?",
+      "back": "Two angles, two bars, or a T-shaped member.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-72",
+      "front": "What are the diagonal members of an open web joist commonly made from?",
+      "back": "Flat bars welded to the top and bottom chords, or a continuous round bar bent back and forth and welded to the chords.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-73",
+      "front": "What is a bar joist?",
+      "back": "An open web joist that uses round bars for the diagonal members.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-75",
+      "front": "What is the top of a rigid frame called?",
+      "back": "The crown or ridge.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-81",
+      "front": "What is commonly poured over corrugated steel decking in steel-frame buildings?",
+      "back": "A minimum thickness of 2 inches (50 mm) of concrete.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-89",
+      "front": "Table 9.1: What are the yield-strength retention values for A36 steel from ambient to 1300\u00b0F?",
+      "back": "68\u00b0F (20\u00b0C): 100% | 212\u00b0F (100\u00b0C): 98% | 390\u00b0F (200\u00b0C): 95% | 570\u00b0F (300\u00b0C): 88% | 750\u00b0F (400\u00b0C): 77% | 860\u00b0F (460\u00b0C): 68% | 930\u00b0F (500\u00b0C): 60% | 970\u00b0F (520\u00b0C): 58% | 1100\u00b0F (600\u00b0C): 40% | 1300\u00b0F (700\u00b0C): 20%. (Values are load-bearing / yield strength.)",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-95",
+      "front": "According to UL FSRI, what are the two causes of steel truss roof collapse with masonry walls and open web steel trusses?",
+      "back": "(1) Joists weaken when heated to more than 1,000\u00b0F (538\u00b0C); and (2) exposed members elongate from heat, then contract as they cool and separate from the load-bearing masonry walls, leading to collapse.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-96",
+      "front": "At what temperature do open web steel bar joists become weakened enough to be a collapse hazard?",
+      "back": "More than 1,000\u00b0F (538\u00b0C).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-97",
+      "front": "What is the primary purpose of a gusset plate?",
+      "back": "To strengthen a connection and increase the steel mass at that connection, decreasing the possibility of failure.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-101",
+      "front": "What distances can steel arches span, and what are the two types?",
+      "back": "Steel arches can span over 300 feet (100 m); the two types are the girder arch (built up from angles and webs with a beam-like cross-section) and the trussed arch (a truss shape with pin connections that allow slight movement).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-103",
+      "front": "What are the depth and spacing ranges for light-gauge steel joists?",
+      "back": "Depths of 6 to 12 inches (150 to 300 mm); spacing from 16 to 48 inches (400 to 1,200 mm), depending on span and load.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-104",
+      "front": "What code modification applies to roof construction more than 20 feet (6 m) above the floor below?",
+      "back": "The fire-resistance rating may be eliminated for roof construction more than 20 feet (6 m) above the floor below.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-105",
+      "front": "What are the three connectors commonly used with steel trusses?",
+      "back": "Steel gusset plates, rivets, and welds.",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-9-card-107",
+      "front": "What are the three most common steel column cross-sections?",
+      "back": "Hollow cylinder, rectangular tube, and wide flange (similar to the cross-section of an I-beam).",
+      "tier": 1,
+      "chapter": 9
+    },
+    {
+      "id": "building-construction-chapter-10-card-10",
+      "front": "What are the primary advantages of concrete?",
+      "back": "It is fundamentally noncombustible, performs well under fire conditions, and has good insulating properties.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-12",
+      "front": "What are the three states of concrete?",
+      "back": "Plastic state, curing state, and hardened state.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-16",
+      "front": "What is a limitation of ordinary reinforced concrete?",
+      "back": "Concrete in the tension portion of a beam or slab does essentially no work.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-51",
+      "front": "What temperature range is generally ideal for curing concrete?",
+      "back": "Between 50\u00b0F and 70\u00b0F (10\u00b0C and 21\u00b0C).",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-52",
+      "front": "How does curing concrete above 100\u00b0F (37.7\u00b0C) affect its strength?",
+      "back": "It will not reach its proper strength.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-60",
+      "front": "What is the typical thickness range of a concrete slab in a flat-slab concrete frame?",
+      "back": "6 to 12 inches (150 to 300 mm).",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-65",
+      "front": "What is the typical slab thickness in slab and beam construction?",
+      "back": "As thin as 2 inches (50 mm).",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-75",
+      "front": "What is concentric stress in a reinforced concrete member?",
+      "back": "Stress that occurs when the reinforcing tendon is located through the center of gravity of the concrete member.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-76",
+      "front": "What is eccentric stress in a reinforced concrete member?",
+      "back": "Stress that occurs when the reinforcing tendon is placed some distance from the center of gravity of the concrete member.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-78",
+      "front": "What is a curtain wall?",
+      "back": "A non-load-bearing exterior wall that conceals the structural details of a building.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-87",
+      "front": "What is tilt-up construction?",
+      "back": "A type of construction in which concrete wall sections are cast on the floor slab and then tilted into a vertical position.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-88",
+      "front": "What is spalling in concrete construction?",
+      "back": "The breakdown of concrete that results in sections of the concrete chipping off the main body.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-89",
+      "front": "What is the primary cause of spalling?",
+      "back": "Expansion of moisture within the concrete when it is heated or frozen; the expansion of water as steam or ice creates tensile forces that break off small pieces.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-94",
+      "front": "What is two-way slab (waffle) construction?",
+      "back": "A slab-and-beam system with concrete framing beams running in two directions, known as waffle construction because of the waffle-like pattern of the bottom of the slab; reinforcing steel is placed in the bottom of the formwork in two directions.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-95",
+      "front": "When is two-way slab construction preferred over a flat slab?",
+      "back": "For spans longer than 40 feet (12 m) or when heavy loads are anticipated, because two-way slabs are stronger than flat slabs.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-96",
+      "front": "What is the range of standard rebar sizes, and what do the numbers represent?",
+      "back": "Rebar sizes range from #3 to #18; the number is a standardized designation instead of the rebar's actual diameter. #3 = 3/8 inch (9.525 mm), #18 = 2 1/4 inches (57.3 mm); a commonly used size is #5 = 5/8 inch (15.875 mm).",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-98",
+      "front": "Key Term: What are reinforcing bars (rebar)?",
+      "back": "Steel bars placed in concrete to reinforce it before the concrete is poured; when the concrete sets (hardens), the rebar within adds considerable strength and reinforcement.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-99",
+      "front": "What standard shapes are precast concrete slabs cast in, and their span ranges?",
+      "back": "Solid slabs (short spans up to about 30 feet / 9 m), hollow-core slabs, single tee slabs, and double tee slabs (spans up to about 120 feet / 35 m).",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-101",
+      "front": "What is a precast concrete sandwich panel?",
+      "back": "A panel produced with a polystyrene core sandwiched between two layers of concrete to improve the insulating properties of the structural panel.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-104",
+      "front": "What is the primary structural risk during tilt-up construction?",
+      "back": "This type of construction requires the roof assembly to maintain structural integrity; failure of the roof connection can result in the walls failing from outward horizontal forces. Failures are common during the construction/installation phase.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-105",
+      "front": "What are the advantages of using precast concrete?",
+      "back": "A higher degree of quality control than cast-in-place (forms under shelter, ingredients controlled, mechanized mixing/pouring), and faster job-site work because on-site forms are unnecessary and the concrete is already hardened.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-10-card-106",
+      "front": "What is a major disadvantage of using precast concrete?",
+      "back": "The finished components must be transported to the job site, and transportation costs and limitations restrict the dimensions of the shapes that can be precast.",
+      "tier": 1,
+      "chapter": 10
+    },
+    {
+      "id": "building-construction-chapter-11-card-17",
+      "front": "What is a butterfly roof?",
+      "back": "A roof style that slopes in two directions, with two shed roofs meeting at their lower eaves to form a valley.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-18",
+      "front": "What is a gable roof?",
+      "back": "A roof style consisting of two inclined surfaces that meet at their high side to form a ridge.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-19",
+      "front": "What is a gambrel roof?",
+      "back": "A roof that slopes in two directions and has a break in the slope on each side.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-21",
+      "front": "What is a hip roof?",
+      "back": "A roof style that slopes in four directions and has a degree of slope similar to a gable roof.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-22",
+      "front": "What is a mansard roof?",
+      "back": "A roof style that has a break in the slope on all four sides.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-23",
+      "front": "What is a monitor roof?",
+      "back": "A roof style designed to provide light and ventilation, featuring a raised central section above the surrounding roof surface.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-26",
+      "front": "What is a sawtooth roof?",
+      "back": "A roof style with a series of parallel ridges used on industrial buildings for light and ventilation.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-28",
+      "front": "What is a shed roof?",
+      "back": "A roof style that slopes in only one direction.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-31",
+      "front": "What additional collapse hazards are associated with false mansard fronts?",
+      "back": "Fastener failure and the false mansard pulling down parapet walls.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-41",
+      "front": "How should lightweight open web truss joists be expected to perform in a fire?",
+      "back": "They should be expected to fail quickly, depending on the fuel load within the occupancy.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-42",
+      "front": "What are the primary components of conventional roof framing?",
+      "back": "Rafters, collar ties, ridge boards, ceiling joists, and rafter ties.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-44",
+      "front": "What is the purpose of a collar tie?",
+      "back": "To help resist separation of opposing rafters and provide stability to the roof structure.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-45",
+      "front": "What is a ridge board?",
+      "back": "A board located at the peak of a roof that provides a connection point for opposing rafters.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-46",
+      "front": "What is the purpose of a rafter tie?",
+      "back": "To resist the outward thrust of rafters and help keep exterior walls from spreading.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-47",
+      "front": "What roof styles are most commonly constructed with conventional framing?",
+      "back": "Shed, hip, mansard, gable, and gambrel roofs.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-55",
+      "front": "What are the three general categories of membrane roof coverings?",
+      "back": "Built-up membranes, single-ply membranes, and fluid-applied membranes.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-59",
+      "front": "What is the typical thickness range of single-ply roofing membranes?",
+      "back": "Approximately 0.03 to 0.10 inches (0.75 to 2.5 mm).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-74",
+      "front": "What is the expected service life of a slate roof?",
+      "back": "Approximately 150 years.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-87",
+      "front": "What additional dead load can a green roof add to a roof system?",
+      "back": "Approximately 20 to 150 pounds per square foot (110 to 830 kg/m\u00b2), depending on the depth of the growing medium.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-88",
+      "front": "What are the hazards presented by translucent corrugated roof panels?",
+      "back": "They may appear capable of supporting weight but are often fragile and can fail under firefighters, creating a fall hazard.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-90",
+      "front": "What is a collar tie?",
+      "back": "A horizontal roof framing member in the top third of the framing system that braces the roof framing against uplift forces. (Note: the chapter body also describes collar ties as resisting separation of opposing rafters.)",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-97",
+      "front": "Key Term: What is a purlin?",
+      "back": "A horizontal member between trusses that supports the roof.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-100",
+      "front": "What NIOSH-documented hazard do translucent corrugated roof panels present?",
+      "back": "They are made from lightweight thermoplastic and cannot be walked or stood on; a NIOSH report documented a line-of-duty death (LODD) from falling through such panels. They are difficult to identify \u2014 firefighters should notify incident commanders and other firefighters when they identify them. Do not stand or walk on them.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-102",
+      "front": "What is a penthouse (roof structure)?",
+      "back": "A structure erected on the main roof of a building for purposes such as a stairway enclosure, elevator machinery enclosure, mechanical equipment storage, or additional living space; a rooftop penthouse with a stairwell can give firefighters rapid access to the roof from inside the building.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-105",
+      "front": "What is a geodesic dome?",
+      "back": "A curved roof created using spherical triangulation, in which triangles are arranged in three dimensions to form a nearly spherical surface; it can be built from various materials.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-106",
+      "front": "How do the structural forces in a dome roof differ from an arch?",
+      "back": "A dome can be thought of as an arch rotated 360 degrees on its top point (keystone); the forces in a dome are exerted around a complete circle instead of just one plane.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-107",
+      "front": "What is a bowstring truss and why is it dangerous under fire?",
+      "back": "A truss with a curved top chord connected to a flat horizontal bottom chord through web members; the top chord works in compression and the bottom chord in tension. Failure of any single element can lead to catastrophic collapse; a failed wood bowstring truss may only partially fall, creating outward horizontal force that can collapse the supporting wall. Common in buildings from 1900\u20131950 for large open spans.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-108",
+      "front": "What are the two common truss styles used for pitched roofs?",
+      "back": "Fink-style and Pratt-style trusses (fabricated from steel as well as wood).",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-109",
+      "front": "What is the purpose of a tie rod in a roof arch, and why is it a fire concern?",
+      "back": "A steel tie rod runs between the two ends of the arch to resist the outward thrust; failure of the tie rod allows the arches to spread outward and the roof to collapse. The tie rods extend through the interior of the building and are usually unprotected.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-11-card-115",
+      "front": "What is the most common size of asphalt shingle, and how do asphalt shingles behave in fire?",
+      "back": "The most common size is 12 x 36 inches (300 x 900 mm); modern asphalt shingles are fiberglass-based and tend to drip and run when they burn, producing heavy black smoke.",
+      "tier": 1,
+      "chapter": 11
+    },
+    {
+      "id": "building-construction-chapter-12-card-1",
+      "front": "What is a high-rise building?",
+      "back": "A building with an occupied floor more than 75 feet (23 m) above the lowest level of fire department vehicle access.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-2",
+      "front": "What are the specific challenges of high-rise buildings?",
+      "back": "Exterior access is not possible beyond the reach of aerial equipment; access to staging and fire floors takes more time; incidents require more resources/personnel and greater operational coordination; and larger buildings have more exposures, occupants, and activities, increasing the probability of emergency calls.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-8",
+      "front": "Why were open stairwells and elevator shafts a hazard in early high-rise buildings?",
+      "back": "They allowed smoke and fire to travel vertically throughout the building.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-9",
+      "front": "What construction type are high-rise buildings typically classified as?",
+      "back": "Type I construction.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-15",
+      "front": "How does NFPA 14 address excessive pressure in standpipe systems?",
+      "back": "It mandates the use of pressure-reducing valves that can be set according to the jurisdiction's needs.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-33",
+      "front": "What document does NFPA 101 require high-rise buildings to maintain?",
+      "back": "Building plans on the work table in the fire command center/control station.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-34",
+      "front": "What does ASME A17, Safety Code for Elevators and Escalators, require when an elevator hoistway or elevator room is protected by automatic sprinklers?",
+      "back": "A shunt trip that shuts down power to the elevator before a sprinkler discharges water on the elevator equipment.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-35",
+      "front": "What are the characteristics and advantages of underground buildings?",
+      "back": "Underground buildings have occupancy areas 30 feet (9 m) or lower than their primary exit and offer the advantages of security, relatively constant temperatures, and smaller visual impact.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-40",
+      "front": "What construction type is typically required for the underground portion of a building?",
+      "back": "Type I construction.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-61",
+      "front": "What construction type do current codes require for covered malls?",
+      "back": "Type I construction.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-74",
+      "front": "What is a cable-membrane structure?",
+      "back": "A freestanding structure that uses suspension cables for support. Also known as a cable-covered structure.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-75",
+      "front": "What is a frame-membrane structure?",
+      "back": "A structure supported primarily by a frame or skeleton rather than by load-bearing walls. Also known as a frame-covered structure.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-81",
+      "front": "What is phased (zoned) evacuation in a high-rise building?",
+      "back": "A model-code approach where the alarm system evacuates only the floor of origin, the floor above, and the floor below (rather than the entire building at once) to avoid creating congestion and backup in the stairwells.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-83",
+      "front": "What is a central core floor plan in a high-rise building?",
+      "back": "A configuration in which building services such as elevators, stairwells, and service shafts are grouped in the center of the floor, maximizing the amount of space available for development around the periphery.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-84",
+      "front": "How are storage racks configured, and what are the typical rack/aisle dimensions?",
+      "back": "Racks may be single-row or arranged back-to-back (double-row); they are usually arranged with several horizontal tiers. Racks can be wider than 12 feet (3.5 m), with aisles narrower than 3.5 feet (1 m).",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-89",
+      "front": "What is a blast wave, and how high can explosion pressure reach?",
+      "back": "The blast wave is the sudden release of energy from an explosion that spreads faster than sound and can burn fuel and air as it propagates; the maximum pressure reached during an explosion may exceed ten times atmospheric pressure.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-90",
+      "front": "What is an area of refuge and what does it require?",
+      "back": "A space (often at a stairway landing or adjacent vestibule) designed to accommodate one or two wheelchairs where occupants awaiting rescue can wait; it must have a two-way communication system, be well identified, and (where a vestibule is used) be separated by a minimum 1-hour fire-rated enclosure.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-93",
+      "front": "Key Term: What are institutional sprinklers?",
+      "back": "Low-profile sprinkler systems (and pendant units) with concealed piping used in correctional facilities and institutions where tampering with the system should be discouraged or prevented; if broken, they are designed not to trigger water flow.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-94",
+      "front": "Key Term: What is a shunt trip?",
+      "back": "A circuit breaker used as a safety device in an elevator system; when electrical current surges, the device disconnects the power source.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-95",
+      "front": "Key Term: What is a pressure-reducing valve?",
+      "back": "A valve installed at the standpipe connection designed to reduce the amount of water pressure at that discharge to a specific pressure, usually about 100 psi (700 kPa).",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-96",
+      "front": "Key Term: What is a standpipe system?",
+      "back": "A wet or dry system of pipes in a large single-story or multistory building, with fire hose outlets installed in different areas or on different levels, used by firefighters and/or building occupants; it provides for the rapid deployment of hoselines during firefighting operations.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-12-card-101",
+      "front": "What is a key element of the shelter-in-place concept in correctional facilities?",
+      "back": "The creation of one or more compartments on each floor, separated by a fire-rated smoke barrier, so inmates can be moved horizontally from the compartment of fire origin to an adjacent compartment on the same floor \u2014 meaning stairs are usually unnecessary for evacuation.",
+      "tier": 1,
+      "chapter": 12
+    },
+    {
+      "id": "building-construction-chapter-13-card-5",
+      "front": "What is the reference datum for the 40-foot (12 m) standpipe requirement during construction?",
+      "back": "The lowest level of fire department access.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-13-card-23",
+      "front": "What is a Fire Department Connection (FDC)?",
+      "back": "The point at which the fire department can connect to a sprinkler or standpipe system to boost the water pressure and flow in the system. The connection consists of a clappered siamese with two or more 2\u00bd-inch (65 mm) intakes or one large-diameter (4-inch [100 mm] or larger) intake. Also known as a Fire Department Sprinkler Connection.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-13-card-30",
+      "front": "What is a construction elevator?",
+      "back": "A temporary elevator usually erected on the outside of a building, typically only manually operated during working hours; the car and stability may not be suitable for firefighter access or operations.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-13-card-31",
+      "front": "What is the difference between a material hoist and a construction elevator? (Review Question 2)",
+      "back": "Material hoists are intended only to transport material and do not have the same safety features as a construction elevator; they should never be used to transport personnel.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-13-card-48",
+      "front": "What items are frequently removed before demolition during scavenging?",
+      "back": "Portions of the fire protection system (standpipe hose valves and fire department connections); architectural artifacts such as ornate elevator shaft gates, bathtubs, stair railings, and marble slabs; and copper elements including wiring and decorative facades and panels.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-13-card-50",
+      "front": "What is the best firefighting tactic at a building undergoing demolition?",
+      "back": "Taking a defensive posture using exterior firefighting from a safe distance, because of the risk of structural collapse\u2014unless lives are endangered and firefighters must enter to rescue victims.",
+      "tier": 1,
+      "chapter": 13
+    },
+    {
+      "id": "building-construction-chapter-14-card-7",
+      "front": "What are the ways that collapse can occur due to construction defects?",
+      "back": "Poor design, substandard materials, improper construction techniques, inadequate inspections, or failure to follow plans and specifications.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "building-construction-chapter-14-card-8",
+      "front": "What is the difference between piecemeal demolition and controlled-collapse demolition?",
+      "back": "Piecemeal demolition uses hand tools and machines to gradually decrease the height of the structure; controlled-collapse demolition uses large machinery and equipment to reduce an entire structure to ground level.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "building-construction-chapter-14-card-23",
+      "front": "What are the human-related causes of building collapse?",
+      "back": "Inadequate structural designs, change in building use, substandard construction management and techniques, unsafe demolition methods, explosions, vacant and abandoned buildings, neglected buildings, and other human causes.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "building-construction-chapter-14-card-25",
+      "front": "What is a breakaway (shear) bolt and what does it do?",
+      "back": "A safeguard designed to shear under excess force, such as high winds, which reduces the severity of the forces' impact on the structure.",
+      "tier": 1,
+      "chapter": 14
+    },
+    {
+      "id": "building-construction-chapter-14-card-44",
+      "front": "What is a seismic event (Key Term)?",
+      "back": "A sudden release of energy in the Earth's crust that creates seismic forces that shake and sometimes disrupt the ground. Seismic events are associated with volcanic activity, landslides, and tsunamis.",
+      "tier": 1,
+      "chapter": 14
+    }
+  ]
+}
